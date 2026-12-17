@@ -26,7 +26,7 @@ create table if not exists questions (
   options     jsonb not null,             -- array of 5 HTML strings
   answer      smallint not null check (answer between 0 and 4),
   difficulty  smallint not null default 2 check (difficulty between 1 and 3),
-  source      text not null default 'claude', -- 'claude' or 'import'
+  source      text not null default 'claude', -- 'claude', 'import' (pasted on the site) or 'book' (added by Claude via /api/import)
   active      boolean not null default true,
   created_at  timestamptz not null default now()
 );
