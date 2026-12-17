@@ -1467,9 +1467,9 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>QS, RT, TV, XZ, EG, ?</b></p>",
 "options": [
+"NP",
 "RR",
 "OR",
-"NP",
 "PR",
 "QS"
 ],
@@ -1486,10 +1486,10 @@
 "stem": "<p>Which letter group should come next in the series?</p><p><b>J, K, M, Q, X, ?</b></p>",
 "options": [
 "I",
-"H",
-"G",
 "J",
-"K"
+"K",
+"G",
+"H"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -1503,10 +1503,10 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>H, M, Q, T, V, ?</b></p>",
 "options": [
-"Z",
+"U",
 "Y",
 "W",
-"U",
+"Z",
 "V"
 ],
 "answer": 2,
@@ -1521,11 +1521,11 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>ED, JI, NM, QP, SR, ?</b></p>",
 "options": [
-"RS",
-"WV",
+"VU",
 "WS",
+"RS",
 "TS",
-"VU"
+"WV"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -1539,11 +1539,11 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>JK, IJ, GH, DE, ZA, ?</b></p>",
 "options": [
-"WV",
-"WX",
-"UV",
+"TV",
 "SV",
-"TV"
+"UV",
+"WV",
+"WX"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -1557,11 +1557,11 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>F, H, K, P, X, ?</b></p>",
 "options": [
-"H",
-"J",
-"M",
 "L",
-"I"
+"J",
+"I",
+"M",
+"H"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -1577,9 +1577,9 @@
 "options": [
 "W",
 "T",
-"U",
 "R",
-"S"
+"S",
+"U"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -1593,11 +1593,11 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>JI, LK, NM, PO, RQ, ?</b></p>",
 "options": [
-"WV",
 "VU",
-"RQ",
+"WV",
+"VS",
 "TS",
-"VS"
+"RQ"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -1611,11 +1611,11 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>PQ, OP, MN, JK, FG, ?</b></p>",
 "options": [
-"BB",
+"CB",
 "AB",
+"BB",
 "DB",
-"BC",
-"CB"
+"BC"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -1631,9 +1631,9 @@
 "options": [
 "D",
 "A",
-"B",
 "Y",
-"C"
+"C",
+"B"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -1647,11 +1647,11 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>O, P, R, V, C, ?</b></p>",
 "options": [
-"M",
+"L",
 "N",
 "O",
 "P",
-"L"
+"M"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -1665,10 +1665,10 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>I, J, L, P, W, ?</b></p>",
 "options": [
-"G",
 "I",
-"F",
 "J",
+"F",
+"G",
 "H"
 ],
 "answer": 4,
@@ -1684,9 +1684,9 @@
 "stem": "<p>Which letter group should come next in the series?</p><p><b>Z, A, C, F, J, ?</b></p>",
 "options": [
 "O",
-"Q",
 "R",
 "P",
+"Q",
 "N"
 ],
 "answer": 0,
@@ -1703,9 +1703,9 @@
 "options": [
 "RT",
 "TV",
-"PR",
+"TT",
 "UW",
-"TT"
+"PR"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -1720,10 +1720,10 @@
 "stem": "<p>Which letter group should come next in the series?</p><p><b>R, S, U, Y, F, ?</b></p>",
 "options": [
 "R",
+"O",
 "S",
-"P",
 "Q",
-"O"
+"P"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -1738,10 +1738,10 @@
 "stem": "<p>Which letter group should come next in the series?</p><p><b>TV, UW, WY, ZB, DF, ?</b></p>",
 "options": [
 "IK",
+"LK",
 "GI",
-"HK",
 "GK",
-"LK"
+"HK"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -1756,10 +1756,10 @@
 "stem": "<p>Which letter group should come next in the series?</p><p><b>AC, DF, GI, JL, MO, ?</b></p>",
 "options": [
 "PR",
-"OQ",
+"RR",
 "OR",
 "QR",
-"RR"
+"OQ"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -1773,11 +1773,11 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>A, F, J, M, O, ?</b></p>",
 "options": [
-"N",
-"R",
 "S",
+"R",
+"O",
 "P",
-"O"
+"N"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -1791,8 +1791,8 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>L, M, O, S, Z, ?</b></p>",
 "options": [
-"N",
 "I",
+"N",
 "M",
 "K",
 "J"
@@ -1809,9 +1809,9 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>M, L, J, G, C, ?</b></p>",
 "options": [
-"Y",
-"X",
 "A",
+"X",
+"Y",
 "W",
 "V"
 ],
@@ -1827,10 +1827,10 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>WV, YX, AZ, CB, ED, ?</b></p>",
 "options": [
-"JI",
-"IH",
-"IF",
 "HF",
+"JI",
+"IF",
+"IH",
 "GF"
 ],
 "answer": 4,
@@ -1846,10 +1846,10 @@
 "stem": "<p>Which letter group should come next in the series?</p><p><b>KN, LO, NQ, QT, UX, ?</b></p>",
 "options": [
 "ZC",
-"XC",
 "XA",
-"YC",
-"AD"
+"AD",
+"XC",
+"YC"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -1864,8 +1864,8 @@
 "stem": "<p>Which letter group should come next in the series?</p><p><b>MO, RT, VX, YA, AC, ?</b></p>",
 "options": [
 "DF",
-"ZD",
 "ED",
+"ZD",
 "AD",
 "BD"
 ],
@@ -1881,11 +1881,11 @@
 "seq": 0,
 "stem": "<p>Which letter group should come next in the series?</p><p><b>M, N, P, S, W, ?</b></p>",
 "options": [
-"A",
-"E",
 "D",
+"C",
+"A",
 "B",
-"C"
+"E"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -1900,10 +1900,10 @@
 "stem": "<p>Which letter group should come next in the series?</p><p><b>T, V, X, Z, B, ?</b></p>",
 "options": [
 "F",
-"C",
+"B",
 "G",
 "D",
-"B"
+"C"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -2818,10 +2818,10 @@
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>YQHP : PHQY :: KVEM : ?</b></p>",
 "options": [
 "FWLN",
-"JUDL",
+"LWFN",
 "MEVK",
 "MXGO",
-"NFWL"
+"JUDL"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -2835,11 +2835,11 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>IAJK : KJAI :: LMRJ : ?</b></p>",
 "options": [
-"OPUM",
-"MUPO",
-"JRML",
 "UPOM",
-"PQVN"
+"OPUM",
+"JRML",
+"MUPO",
+"IJOG"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -2853,11 +2853,11 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>YCIV : BFLY :: WPUK : ?</b></p>",
 "options": [
-"TMRH",
-"ZSXN",
-"KUPW",
 "XSZN",
-"NXSZ"
+"ZSXN",
+"TMRH",
+"NXSZ",
+"ATYO"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -2907,10 +2907,10 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>QZBD : PYAC :: QUSR : ?</b></p>",
 "options": [
-"RVTS",
+"RTPQ",
 "RSUQ",
 "QRTP",
-"RTPQ",
+"RVTS",
 "PTRQ"
 ],
 "answer": 4,
@@ -2964,8 +2964,8 @@
 "QKCU",
 "SMEW",
 "VDLR",
-"EMSW",
-"WEMS"
+"WEMS",
+"TNFX"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -2998,10 +2998,10 @@
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>CEOH : HOEC :: EJLC : ?</b></p>",
 "options": [
 "CLJE",
-"GLNE",
-"AJHC",
 "CHJA",
-"DIKB"
+"AJHC",
+"JHCA",
+"GLNE"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -3087,9 +3087,9 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>LTQY : WORJ :: ELGU : ?</b></p>",
 "options": [
-"CJES",
-"DKFT",
+"GNIW",
 "UGLE",
+"CJES",
 "SEJC",
 "EJCS"
 ],
@@ -3123,11 +3123,11 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>TZVE : EVZT :: BYCP : ?</b></p>",
 "options": [
-"NAWZ",
+"ZWAN",
 "PCYB",
 "AXBO",
-"ZWAN",
-"DAER"
+"DAER",
+"AWZN"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3195,11 +3195,11 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>KRAL : JQZK :: VWMS : ?</b></p>",
 "options": [
-"VWMS",
-"UVLR",
 "RLVU",
+"UVLR",
 "SMWV",
-"WXNT"
+"WXNT",
+"LVUR"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3214,10 +3214,10 @@
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>SRKV : XMTU :: OGIZ : ?</b></p>",
 "options": [
 "BKIQ",
-"ZIGO",
-"RJLC",
 "KIQB",
-"QIKB"
+"QIKB",
+"MEGX",
+"ZIGO"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -3339,10 +3339,10 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>NSZU : WBUP :: AHPR : ?</b></p>",
 "options": [
-"DKSU",
-"TRJC",
-"RPHA",
 "RJCT",
+"TRJC",
+"DKSU",
+"YFNP",
 "CJRT"
 ],
 "answer": 1,
@@ -3357,11 +3357,11 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>BLMZ : DNOB :: MFBJ : ?</b></p>",
 "options": [
-"LDHO",
-"OHDL",
 "PIEM",
+"OHDL",
 "JBFM",
-"DHOL"
+"DHOL",
+"LDHO"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3394,10 +3394,10 @@
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>ARVO : ZQUN :: XRSH : ?</b></p>",
 "options": [
 "WQRG",
-"RQWG",
-"XRSH",
 "GRQW",
-"HSRX"
+"RQWG",
+"HSRX",
+"XRSH"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -3413,9 +3413,9 @@
 "options": [
 "DINW",
 "YPKF",
-"HMRA",
+"EJOX",
 "NIDW",
-"WNID"
+"HMRA"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3537,11 +3537,11 @@
 "seq": 0,
 "stem": "<p>Select the letter group that completes the analogy.</p><p><b>HBWG : JDYI :: CMGP : ?</b></p>",
 "options": [
-"AKEN",
-"IOER",
-"EOIR",
 "RIOE",
-"PGMC"
+"PGMC",
+"EOIR",
+"FPJS",
+"AKEN"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -3557,9 +3557,9 @@
 "options": [
 "MUYZ",
 "NVZA",
+"ZYUM",
 "BAWO",
-"YUMZ",
-"ZYUM"
+"QYCD"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -3611,9 +3611,9 @@
 "options": [
 "IVQW",
 "WQVI",
-"XRWJ",
-"UOTG",
-"VQWI"
+"VQWI",
+"HUPV",
+"XRWJ"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3627,11 +3627,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>THRONE</b> is written as <b>HTOREN</b>. How is <b>FRIEND</b> written in that code?</p>",
 "options": [
-"RFEIDO",
-"RFEIDN",
-"RFEIDM",
 "RFFIDN",
-"RFEDIN"
+"RFEIDN",
+"RFEDIN",
+"RFEIDO",
+"RFEIDM"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3648,8 +3648,8 @@
 "TQVJGO",
 "OQVJGT",
 "NQVJGT",
-"OJVQGT",
-"OQVJHT"
+"OQVJHT",
+"OJVQGT"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3663,11 +3663,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>PENCIL</b> is written as <b>165143912</b>. How is <b>BUTTER</b> written in that code?</p>",
 "options": [
-"2212020718",
 "1212020518",
 "2212120518",
+"2212019518",
 "2212020518",
-"2212019518"
+"2212020718"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -3682,9 +3682,9 @@
 "stem": "<p>In a certain code language, <b>BUTTER</b> is written as <b>UHWWXE</b>. How is <b>WINTER</b> written in that code?</p>",
 "options": [
 "UZWQLH",
-"THWQLZ",
 "UGWQLZ",
 "UQWHLZ",
+"THWQLZ",
 "UHWQLZ"
 ],
 "answer": 4,
@@ -3699,10 +3699,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>QUARTZ</b> is written as <b>UQRAZT</b>. How is <b>BRIDGE</b> written in that code?</p>",
 "options": [
-"RBDIFG",
-"IBDREG",
 "RBDJEG",
 "RBDGEI",
+"IBDREG",
+"RBDIFG",
 "RBDIEG"
 ],
 "answer": 4,
@@ -3735,10 +3735,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>NEEDLE</b> is written as <b>MVVWOV</b>. How is <b>GUITAR</b> written in that code?</p>",
 "options": [
-"TFGRZI",
 "TFRGZJ",
-"TFRGZI",
 "TFSGZI",
+"TFRGZI",
+"TFGRZI",
 "TFRGIZ"
 ],
 "answer": 2,
@@ -3753,11 +3753,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>LETTER</b> is written as <b>NGVVGT</b>. How is <b>WINDOW</b> written in that code?</p>",
 "options": [
+"YKQFPY",
 "XKPFQY",
-"YPKFQY",
 "YKPFQX",
 "YKPFQY",
-"YKQFPY"
+"YPKFQY"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -3792,8 +3792,8 @@
 "DKNRLE",
 "EKNQLE",
 "EKNRLE",
-"EKNRLD",
-"EKNRLF"
+"EKNRLF",
+"EKNRLD"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -3808,10 +3808,10 @@
 "stem": "<p>In a certain code language, <b>GARDEN</b> is written as <b>LCBPYE</b>. How is <b>IMPACT</b> written in that code?</p>",
 "options": [
 "RAYNKG",
-"RAYNKF",
-"RAYNJG",
 "RAYGKN",
-"RGYNKA"
+"RGYNKA",
+"RAYNKF",
+"RAYNJG"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -3843,11 +3843,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>PILLOW</b> is written as <b>OHKKNV</b>. How is <b>CLIENT</b> written in that code?</p>",
 "options": [
-"BKHDMR",
+"BKHDSM",
 "BKDHMS",
 "BKHDMS",
-"AKHDMS",
-"BKHDSM"
+"BKHDMR",
+"AKHDMS"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -3861,11 +3861,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>CAMERA</b> is written as <b>31135181</b>. How is <b>MOTHER</b> written in that code?</p>",
 "options": [
-"1314208518",
+"1315198518",
 "1315208518",
 "1317208518",
 "1315208520",
-"1315198518"
+"1314208518"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3879,10 +3879,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>BOTTLE</b> is written as <b>GNVVQD</b>. How is <b>KITTEN</b> written in that code?</p>",
 "options": [
+"PVVGKM",
 "GPVVKM",
 "PGVUKM",
 "VGPVKM",
-"PVVGKM",
 "PGVVKM"
 ],
 "answer": 4,
@@ -3897,11 +3897,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>SPRING</b> is written as <b>HKIRMT</b>. How is <b>CASTLE</b> written in that code?</p>",
 "options": [
-"XZHGOW",
-"YZHGOV",
+"XZIGOV",
 "XZHOGV",
+"YZHGOV",
 "XZHGOV",
-"XZIGOV"
+"XZHGOW"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -3915,11 +3915,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>WINDOW</b> is written as <b>VJMENX</b>. How is <b>BRANCH</b> written in that code?</p>",
 "options": [
-"BSZOBI",
-"ZSAOBI",
+"ASZOCI",
 "SAZOBI",
+"ZSAOBI",
 "ASZOBI",
-"ASZOCI"
+"BSZOBI"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -3935,8 +3935,8 @@
 "options": [
 "EJOOFS",
 "EJOOFR",
-"EJSOFO",
 "EOJOFS",
+"EJSOFO",
 "EJOOES"
 ],
 "answer": 0,
@@ -3952,10 +3952,10 @@
 "stem": "<p>In a certain code language, <b>ANSWER</b> is written as <b>NAWSRE</b>. How is <b>GUITAR</b> written in that code?</p>",
 "options": [
 "UGTIRA",
-"UGTIRZ",
+"UGTARI",
 "UGTIQA",
-"UGTHRA",
-"UGTARI"
+"UGTIRZ",
+"UGTHRA"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -3969,11 +3969,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>TRAVEL</b> is written as <b>JCTYPR</b>. How is <b>QUARTZ</b> written in that code?</p>",
 "options": [
-"XRPYTO",
 "XSPYRO",
-"XRQYSO",
+"XRPYTO",
+"XPRYSO",
 "XRPYSO",
-"XPRYSO"
+"XRQYSO"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -3988,10 +3988,10 @@
 "stem": "<p>In a certain code language, <b>STRONG</b> is written as <b>TSORGN</b>. How is <b>GARDEN</b> written in that code?</p>",
 "options": [
 "ADGRNE",
-"EGDRNA",
-"AGDRNE",
 "AHDRNE",
-"AGDREN"
+"AGDRNE",
+"AGDREN",
+"EGDRNA"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4005,10 +4005,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>CAMERA</b> is written as <b>FDPHUD</b>. How is <b>JACKET</b> written in that code?</p>",
 "options": [
+"MDFWHN",
+"MDENHW",
 "MCFNHW",
 "MHFNDW",
-"MDENHW",
-"MDFWHN",
 "MDFNHW"
 ],
 "answer": 4,
@@ -4024,10 +4024,10 @@
 "stem": "<p>In a certain code language, <b>ENERGY</b> is written as <b>XFQDMD</b>. How is <b>WINTER</b> written in that code?</p>",
 "options": [
 "QDSMHV",
-"QDHMSV",
-"QCSMHV",
+"QHSMDV",
 "QDSMVH",
-"QHSMDV"
+"QDHMSV",
+"QCSMHV"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4041,11 +4041,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>GARDEN</b> is written as <b>ICTFGP</b>. How is <b>VELVET</b> written in that code?</p>",
 "options": [
-"XXNGGV",
-"WGNXGV",
-"XGNXGV",
+"XGNXGU",
 "XGNXHV",
-"XGNXGU"
+"XGNXGV",
+"XXNGGV",
+"WGNXGV"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4059,8 +4059,8 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>WEALTH</b> is written as <b>XDBKUG</b>. How is <b>TRAVEL</b> written in that code?</p>",
 "options": [
-"UQBUFL",
 "UQBUFJ",
+"UQBUFL",
 "UQBUFK",
 "URBUFK",
 "TQBUFK"
@@ -4078,10 +4078,10 @@
 "stem": "<p>In a certain code language, <b>WINDOW</b> is written as <b>XJOEPX</b>. How is <b>LETTER</b> written in that code?</p>",
 "options": [
 "MFUUFS",
-"MFUUSF",
+"NFUUFS",
 "MFTUFS",
 "FMUUFS",
-"NFUUFS"
+"MFUUSF"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4095,10 +4095,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>TICKET</b> is written as <b>GRXPVG</b>. How is <b>STREAM</b> written in that code?</p>",
 "options": [
+"HGIVZO",
 "IGIVZN",
 "HNIVZG",
 "IGHVZN",
-"HGIVZO",
 "HGIVZN"
 ],
 "answer": 4,
@@ -4114,10 +4114,10 @@
 "stem": "<p>In a certain code language, <b>TICKET</b> is written as <b>ITKCTE</b>. How is <b>PLANET</b> written in that code?</p>",
 "options": [
 "EPNATL",
-"LPNZTE",
 "MPNATE",
+"LPNTAE",
 "LPNATE",
-"LPNTAE"
+"LPNZTE"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -4149,10 +4149,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>WALNUT</b> is written as <b>UVOMBX</b>. How is <b>THRONE</b> written in that code?</p>",
 "options": [
-"FNPSIU",
+"FOQSIU",
 "FOISPU",
 "FOPSIU",
-"FOQSIU",
+"FNPSIU",
 "FOPTIU"
 ],
 "answer": 2,
@@ -4167,11 +4167,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>ROCKET</b> is written as <b>ILXPVG</b>. How is <b>BASKET</b> written in that code?</p>",
 "options": [
+"YZGPVG",
 "YGHPVZ",
-"XZHPVG",
 "YYHPVG",
 "YZHPVG",
-"YZGPVG"
+"XZHPVG"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -4187,9 +4187,9 @@
 "options": [
 "ERHRLM",
 "ERHSLM",
-"DRHRLM",
 "FRHRLM",
-"ERHRLN"
+"ERHRLN",
+"DRHRLM"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4204,10 +4204,10 @@
 "stem": "<p>In a certain code language, <b>HUNTER</b> is written as <b>8211420518</b>. How is <b>HEALTH</b> written in that code?</p>",
 "options": [
 "85112208",
-"852612208",
-"85212208",
 "84112208",
-"105112208"
+"852612208",
+"105112208",
+"85212208"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4221,11 +4221,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>VISION</b> is written as <b>XKUKQP</b>. How is <b>ANSWER</b> written in that code?</p>",
 "options": [
-"CPUTGY",
+"CUPYGT",
 "CPTYGT",
 "CPUYGT",
 "CPYUGT",
-"CUPYGT"
+"CPUTGY"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4242,8 +4242,8 @@
 "DJGCBS",
 "DJSCBG",
 "DJTCBG",
-"DJSDBG",
-"DJSCBF"
+"DJSCBF",
+"DJSDBG"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -4257,11 +4257,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>MEMORY</b> is written as <b>EMOMYR</b>. How is <b>SILVER</b> written in that code?</p>",
 "options": [
-"JSVLRE",
 "ESVLRI",
+"RSVLIE",
 "ISVLRE",
 "ISLVRE",
-"RSVLIE"
+"JSVLRE"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4276,9 +4276,9 @@
 "stem": "<p>In a certain code language, <b>HEALTH</b> is written as <b>IDBKUG</b>. How is <b>PARROT</b> written in that code?</p>",
 "options": [
 "QZSQPS",
-"QYSQPS",
-"PZSQPS",
 "QZSPPS",
+"PZSQPS",
+"QYSQPS",
 "QZSQSP"
 ],
 "answer": 0,
@@ -4311,11 +4311,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>HAMMER</b> is written as <b>AHMMRE</b>. How is <b>PLANET</b> written in that code?</p>",
 "options": [
-"LPANTE",
 "LPNZTE",
-"LPNATE",
 "LPNATF",
-"LPNBTE"
+"LPNATE",
+"LPNBTE",
+"LPANTE"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4330,9 +4330,9 @@
 "stem": "<p>In a certain code language, <b>DESERT</b> is written as <b>CDRDQS</b>. How is <b>PLANET</b> written in that code?</p>",
 "options": [
 "OKZMDS",
+"OKAMDS",
 "OKZMDR",
 "OKMZDS",
-"OKAMDS",
 "OKZSDM"
 ],
 "answer": 0,
@@ -4348,10 +4348,10 @@
 "stem": "<p>In a certain code language, <b>SHADOW</b> is written as <b>198141523</b>. How is <b>HUNTER</b> written in that code?</p>",
 "options": [
 "8211420518",
-"8211520518",
-"10211420518",
 "8211620518",
-"8211420718"
+"10211420518",
+"8211420718",
+"8211520518"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4366,8 +4366,8 @@
 "stem": "<p>In a certain code language, <b>WINTER</b> is written as <b>ZLQWHU</b>. How is <b>CASTLE</b> written in that code?</p>",
 "options": [
 "FDVOWH",
-"FHVWOD",
 "FDWWOH",
+"FHVWOD",
 "FCVWOH",
 "FDVWOH"
 ],
@@ -4383,11 +4383,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>PENCIL</b> is written as <b>RGPEKN</b>. How is <b>PEOPLE</b> written in that code?</p>",
 "options": [
-"RGQRNF",
+"QGRRNG",
 "RGQRNG",
 "RGQNRG",
 "RFQRNG",
-"QGRRNG"
+"RGQRNF"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -4401,11 +4401,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>NUMBER</b> is written as <b>MFNYVI</b>. How is <b>RESULT</b> written in that code?</p>",
 "options": [
-"IOHFVG",
+"IHVFOG",
 "IVHFOG",
-"HVIFOG",
 "IFHVOG",
-"IHVFOG"
+"IOHFVG",
+"HVIFOG"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -4419,9 +4419,9 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>JACKET</b> is written as <b>KBDLFU</b>. How is <b>BRANCH</b> written in that code?</p>",
 "options": [
+"CRBODI",
 "CSCODI",
 "CSBODJ",
-"CRBODI",
 "CSBODI",
 "CSBNDI"
 ],
@@ -4437,11 +4437,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>SILVER</b> is written as <b>ISVLRE</b>. How is <b>THRONE</b> written in that code?</p>",
 "options": [
-"HTOQEN",
-"HTOREN",
-"HSOREN",
 "GTOREN",
-"OTHREN"
+"HTOREN",
+"OTHREN",
+"HSOREN",
+"HTOQEN"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -4456,10 +4456,10 @@
 "stem": "<p>In a certain code language, <b>STRONG</b> is written as <b>TSORGN</b>. How is <b>PEOPLE</b> written in that code?</p>",
 "options": [
 "EPPOEL",
-"EPPEOL",
-"EPOOEL",
 "EPOPEL",
-"EPLOEP"
+"EPPEOL",
+"EPLOEP",
+"EPOOEL"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4473,10 +4473,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>WINDOW</b> is written as <b>2391441523</b>. How is <b>LADDER</b> written in that code?</p>",
 "options": [
-"12144520",
+"12143518",
 "12144518",
 "12134518",
-"12143518",
+"12144520",
 "12164518"
 ],
 "answer": 1,
@@ -4494,8 +4494,8 @@
 "VRPJHO",
 "VRPKHO",
 "PRVJHO",
-"VRPHJO",
-"ORPJHV"
+"ORPJHV",
+"VRPHJO"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4509,11 +4509,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>JACKET</b> is written as <b>AJKCTE</b>. How is <b>YELLOW</b> written in that code?</p>",
 "options": [
-"ELLYWO",
-"EYLLWN",
-"EYLLWO",
 "EYLLOW",
-"FYLLWO"
+"ELLYWO",
+"EYLLWO",
+"FYLLWO",
+"EYLLWN"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4527,9 +4527,9 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>VALLEY</b> is written as <b>TYJJCW</b>. How is <b>PRAISE</b> written in that code?</p>",
 "options": [
-"NPXGQC",
-"NQYGQC",
 "NYPGQC",
+"NQYGQC",
+"NPXGQC",
 "MPYGQC",
 "NPYGQC"
 ],
@@ -4545,11 +4545,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>THRONE</b> is written as <b>GSILMV</b>. How is <b>SPRING</b> written in that code?</p>",
 "options": [
-"HIKRMT",
 "HTIRMK",
+"HKTRMI",
 "KHIRMT",
 "HKIRMT",
-"HKTRMI"
+"HIKRMT"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -4582,10 +4582,10 @@
 "stem": "<p>In a certain code language, <b>DOCTOR</b> is written as <b>WLXGLI</b>. How is <b>MARKET</b> written in that code?</p>",
 "options": [
 "NZIPVG",
-"NZHPVG",
-"NZPIVG",
 "PZINVG",
-"NGIPVZ"
+"NGIPVZ",
+"NZHPVG",
+"NZPIVG"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4619,9 +4619,9 @@
 "options": [
 "DINNRE",
 "IDNNRE",
-"IDNNSE",
 "IDNERN",
-"IDNORE"
+"IDNORE",
+"IDNNSE"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -4636,10 +4636,10 @@
 "stem": "<p>In a certain code language, <b>THRONE</b> is written as <b>2081815145</b>. How is <b>SHADOW</b> written in that code?</p>",
 "options": [
 "198141523",
-"198141423",
 "218141523",
-"1982641523",
-"198141723"
+"198141423",
+"198141723",
+"1982641523"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4653,8 +4653,8 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>SPRING</b> is written as <b>TOSHOF</b>. How is <b>UNITED</b> written in that code?</p>",
 "options": [
-"VMISFC",
 "VMJSFB",
+"VMISFC",
 "VMJSFC",
 "VMJSCF",
 "VMJFSC"
@@ -4671,11 +4671,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>ENERGY</b> is written as <b>WEPCLC</b>. How is <b>SPRING</b> written in that code?</p>",
 "options": [
-"EKGPNQ",
-"ELGPMQ",
+"GLEPNQ",
 "FLGPNQ",
+"ELGPMQ",
 "ELGPNQ",
-"GLEPNQ"
+"EKGPNQ"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -4690,10 +4690,10 @@
 "stem": "<p>In a certain code language, <b>VISION</b> is written as <b>QRLVLY</b>. How is <b>SPRING</b> written in that code?</p>",
 "options": [
 "JQLUSV",
-"JQLUTV",
 "JQKUSV",
+"UQLJSV",
 "JQULSV",
-"UQLJSV"
+"JQLUTV"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4707,11 +4707,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>CAMERA</b> is written as <b>31135181</b>. How is <b>SHADOW</b> written in that code?</p>",
 "options": [
-"198141525",
 "1982641523",
+"199141523",
 "198141523",
-"198161523",
-"199141523"
+"198141525",
+"198161523"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4725,11 +4725,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>OFFICE</b> is written as <b>FOIFEC</b>. How is <b>PENCIL</b> written in that code?</p>",
 "options": [
-"EOCNLI",
+"ENCPLI",
 "EICNLP",
 "EPCNLI",
 "EPINLC",
-"ENCPLI"
+"EOCNLI"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4743,10 +4743,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>YELLOW</b> is written as <b>ACNJQU</b>. How is <b>MIRROR</b> written in that code?</p>",
 "options": [
-"TGOPQP",
 "OHTPQP",
 "GOTPQP",
 "OGSPQP",
+"TGOPQP",
 "OGTPQP"
 ],
 "answer": 4,
@@ -4782,8 +4782,8 @@
 "AJKCTE",
 "AJKDTE",
 "KJACTE",
-"AJKCTD",
-"AJCKTE"
+"AJCKTE",
+"AJKCTD"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -4797,10 +4797,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>BASKET</b> is written as <b>ABKSTE</b>. How is <b>GARDEN</b> written in that code?</p>",
 "options": [
+"ZGDRNE",
 "DGARNE",
 "AGDNRE",
 "AGDRME",
-"ZGDRNE",
 "AGDRNE"
 ],
 "answer": 4,
@@ -4833,11 +4833,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>FLOWER</b> is written as <b>SFXPMG</b>. How is <b>UNITED</b> written in that code?</p>",
 "options": [
-"UFEJOV",
+"EGUJOV",
 "EFUJOV",
-"EOUJFV",
 "DFUJOV",
-"EGUJOV"
+"UFEJOV",
+"EOUJFV"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -4851,11 +4851,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>EMPIRE</b> is written as <b>513169185</b>. How is <b>VELVET</b> written in that code?</p>",
 "options": [
-"2251223520",
-"2251222519",
-"2251222520",
 "2251222522",
-"2251322520"
+"2251223520",
+"2251222520",
+"2251322520",
+"2251222519"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4869,11 +4869,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>JUNGLE</b> is written as <b>KTOFMD</b>. How is <b>TRAVEL</b> written in that code?</p>",
 "options": [
-"UQUBFK",
+"URBUFK",
 "UQBUFK",
 "UQAUFK",
-"UPBUFK",
-"URBUFK"
+"UQUBFK",
+"UPBUFK"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -4887,10 +4887,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>FOREST</b> is written as <b>VUGTQH</b>. How is <b>ORANGE</b> written in that code?</p>",
 "options": [
-"GIPTCQ",
-"GCPITQ",
-"GIPCTQ",
 "GJPCTQ",
+"GIPTCQ",
+"GIPCTQ",
+"GCPITQ",
 "HIPCTQ"
 ],
 "answer": 2,
@@ -4905,11 +4905,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>NUMBER</b> is written as <b>UHEPXQ</b>. How is <b>NATION</b> written in that code?</p>",
 "options": [
+"RQLWDQ",
 "QRLWCQ",
-"QRLXDQ",
 "QRLWDQ",
 "QWLRDQ",
-"RQLWDQ"
+"QRLXDQ"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4923,8 +4923,8 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>PILLOW</b> is written as <b>IPLLWO</b>. How is <b>BRIDGE</b> written in that code?</p>",
 "options": [
-"RBDIEF",
 "RBDIDG",
+"RBDIEF",
 "RBDIEG",
 "RDBIEG",
 "BRDIEG"
@@ -4959,11 +4959,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>MOTHER</b> is written as <b>NLGSVI</b>. How is <b>MEMORY</b> written in that code?</p>",
 "options": [
-"NLNVIB",
 "NVBLIN",
-"NVNLIB",
 "NVNMIB",
-"NVMLIB"
+"NVNLIB",
+"NVMLIB",
+"NLNVIB"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4977,10 +4977,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>TRAVEL</b> is written as <b>2018122512</b>. How is <b>SECRET</b> written in that code?</p>",
 "options": [
+"194318520",
+"196318520",
 "195318522",
 "195518520",
-"196318520",
-"194318520",
 "195318520"
 ],
 "answer": 4,
@@ -4995,11 +4995,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>ORANGE</b> is written as <b>RUDQJH</b>. How is <b>BASKET</b> written in that code?</p>",
 "options": [
-"EDVNGW",
-"EDVNHW",
 "EDVNHX",
-"EDVWHN",
-"EDVHNW"
+"EDVNHW",
+"EDVHNW",
+"EDVNGW",
+"EDVWHN"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -5013,10 +5013,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>EMPIRE</b> is written as <b>MEIPER</b>. How is <b>GOLDEN</b> written in that code?</p>",
 "options": [
-"OGDLND",
 "LGDONE",
-"OGDLNE",
 "OGLDNE",
+"OGDLNE",
+"OGDLND",
 "OGELNE"
 ],
 "answer": 2,
@@ -5032,10 +5032,10 @@
 "stem": "<p>In a certain code language, <b>VALLEY</b> is written as <b>AVLLYE</b>. How is <b>STRONG</b> written in that code?</p>",
 "options": [
 "TRORGN",
-"TTORGN",
+"STORGN",
 "NSORGT",
 "TSORGN",
-"STORGN"
+"TTORGN"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -5049,10 +5049,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>THRONE</b> is written as <b>2081815145</b>. How is <b>WINDOW</b> written in that code?</p>",
 "options": [
-"2391341523",
-"2391641523",
-"2391441523",
 "2391441525",
+"2391341523",
+"2391441523",
+"2391641523",
 "2381441523"
 ],
 "answer": 2,
@@ -5067,11 +5067,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>ROCKET</b> is written as <b>PQAMCV</b>. How is <b>TEMPLE</b> written in that code?</p>",
 "options": [
-"RGJRJG",
 "RGKJRG",
+"RHKRJG",
 "RGKRJG",
 "RGKRKG",
-"RHKRJG"
+"RGJRJG"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -5085,10 +5085,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>CANDLE</b> is written as <b>EYPBNC</b>. How is <b>SECRET</b> written in that code?</p>",
 "options": [
-"UCEPHR",
-"TCEPGR",
-"UCEGPR",
 "UPECGR",
+"UCEPHR",
+"UCEGPR",
+"TCEPGR",
 "UCEPGR"
 ],
 "answer": 4,
@@ -5103,10 +5103,10 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>MIRROR</b> is written as <b>OGTPQP</b>. How is <b>FABRIC</b> written in that code?</p>",
 "options": [
-"HYDPKB",
-"IYDPKA",
 "HXDPKA",
+"HYDPKB",
 "HYDOKA",
+"IYDPKA",
 "HYDPKA"
 ],
 "answer": 4,
@@ -5122,10 +5122,10 @@
 "stem": "<p>In a certain code language, <b>BOTTLE</b> is written as <b>2152020125</b>. How is <b>BRIDGE</b> written in that code?</p>",
 "options": [
 "2189475",
-"2189474",
+"4189475",
 "2189575",
 "2179475",
-"4189475"
+"2189474"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -5139,11 +5139,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>THRONE</b> is written as <b>2081815145</b>. How is <b>ORANGE</b> written in that code?</p>",
 "options": [
-"171811475",
-"151811475",
 "1518261475",
+"151811475",
 "151811477",
-"151831475"
+"151831475",
+"171811475"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -5157,8 +5157,8 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>INSECT</b> is written as <b>KPUGEV</b>. How is <b>GOLDEN</b> written in that code?</p>",
 "options": [
-"IQMFGP",
 "QINFGP",
+"IQMFGP",
 "IQNFHP",
 "IQNFGP",
 "IGNFQP"
@@ -5194,9 +5194,9 @@
 "stem": "<p>In a certain code language, <b>BRIDGE</b> is written as <b>EULGJH</b>. How is <b>BASKET</b> written in that code?</p>",
 "options": [
 "EDVNHX",
-"EDWNHW",
-"EDVNHW",
 "EWVNHD",
+"EDVNHW",
+"EDWNHW",
 "EDVOHW"
 ],
 "answer": 2,
@@ -5211,11 +5211,11 @@
 "seq": 0,
 "stem": "<p>In a certain code language, <b>STRONG</b> is written as <b>HGILMT</b>. How is <b>CIRCLE</b> written in that code?</p>",
 "options": [
-"XRXIOV",
 "XRIXNV",
+"XRXIOV",
 "XRIXOV",
-"XOIXRV",
-"XSIXOV"
+"XSIXOV",
+"XOIXRV"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -5231,9 +5231,9 @@
 "options": [
 "WLXGLJ",
 "WLXGLI",
-"WLXGMI",
 "WLYGLI",
-"WLXHLI"
+"WLXHLI",
+"WLXGMI"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -14877,11 +14877,11 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: jungle lemon tiger mango drum orbit<br>Step 1: drum jungle lemon tiger mango orbit<br>Step 2: drum jungle lemon mango tiger orbit<br>Step 3: drum jungle lemon mango orbit tiger<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>candle orbit fruit mango water drum</b>, which of the following is Step 2?</p>",
 "options": [
-"candle drum orbit fruit mango water",
 "candle drum fruit mango orbit water",
+"candle drum orbit fruit mango water",
 "candle drum fruit orbit mango water",
-"candle drum mango orbit fruit water",
-"candle drum fruit orbit water mango"
+"candle drum fruit orbit water mango",
+"candle drum mango orbit fruit water"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -14950,10 +14950,10 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 86 90 97 51 57 73<br>Step 1: 51 86 90 97 57 73<br>Step 2: 51 57 86 90 97 73<br>Step 3: 51 57 73 86 90 97<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>53 50 78 37 12 28</b>, which of the following is Step 2?</p>",
 "options": [
 "12 28 53 50 78 37",
-"53 28 12 50 78 37",
-"12 53 50 78 37 28",
+"12 28 37 53 50 78",
 "12 28 37 50 53 78",
-"12 28 37 53 50 78"
+"53 28 12 50 78 37",
+"12 53 50 78 37 28"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -14967,11 +14967,11 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: eagle jungle river house orbit apple<br>Step 1: apple eagle jungle river house orbit<br>Step 2: apple eagle house jungle river orbit<br>Step 3: apple eagle house jungle orbit river<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>orbit night train water jungle apple</b>, which of the following is Step 2?</p>",
 "options": [
-"apple jungle orbit train night water",
+"apple jungle night orbit train water",
 "apple jungle orbit night train water",
 "apple orbit night train water jungle",
-"apple jungle water night train orbit",
-"apple jungle night orbit train water"
+"apple jungle orbit train night water",
+"apple jungle water night train orbit"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -15039,10 +15039,10 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 71 88 67 63 86 27<br>Step 1: 27 71 88 67 63 86<br>Step 2: 27 63 71 88 67 86<br>Step 3: 27 63 67 71 88 86<br>Step 4: 27 63 67 71 86 88<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>18 57 31 15 44 58</b>, which of the following is Step 1?</p>",
 "options": [
-"15 18 31 57 44 58",
-"15 18 31 44 57 58",
-"15 58 57 31 44 18",
 "15 18 57 44 31 58",
+"15 18 31 44 57 58",
+"15 18 31 57 44 58",
+"15 58 57 31 44 18",
 "15 18 57 31 44 58"
 ],
 "answer": 4,
@@ -15093,10 +15093,10 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 34 23 71 95 65 31<br>Step 1: 23 34 71 95 65 31<br>Step 2: 23 31 34 71 95 65<br>Step 3: 23 31 34 65 71 95<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>62 30 83 27 93 38</b>, which of the following is Step 1?</p>",
 "options": [
-"27 83 30 62 93 38",
-"62 27 30 83 93 38",
 "27 30 38 62 83 93",
+"62 27 30 83 93 38",
 "27 30 62 83 93 38",
+"27 83 30 62 93 38",
 "27 62 30 83 93 38"
 ],
 "answer": 4,
@@ -15131,9 +15131,9 @@
 "options": [
 "12 24 49 96 81 86",
 "12 96 24 81 86 49",
-"12 24 96 81 86 49",
 "12 24 49 81 96 86",
-"12 24 49 81 86 96"
+"12 24 49 81 86 96",
+"12 24 96 81 86 49"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -15148,10 +15148,10 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: night mango jungle tiger fruit drum<br>Step 1: drum night mango jungle tiger fruit<br>Step 2: drum fruit night mango jungle tiger<br>Step 3: drum fruit jungle night mango tiger<br>Step 4: drum fruit jungle mango night tiger<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>stone tiger candle queen river train</b>, which of the following is Step 2?</p>",
 "options": [
 "candle queen stone tiger train river",
+"candle stone tiger queen river train",
 "candle queen river stone tiger train",
-"candle tiger stone queen river train",
 "candle queen stone tiger river train",
-"candle stone tiger queen river train"
+"candle tiger stone queen river train"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -15165,9 +15165,9 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 65 38 97 59 32 93<br>Step 1: 32 65 38 97 59 93<br>Step 2: 32 38 65 97 59 93<br>Step 3: 32 38 59 65 97 93<br>Step 4: 32 38 59 65 93 97<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>80 26 44 15 82 94</b>, which of the following is Step 2?</p>",
 "options": [
-"15 26 44 80 82 94",
 "26 15 80 44 82 94",
 "15 26 80 44 94 82",
+"15 26 44 80 82 94",
 "15 80 26 44 82 94",
 "15 26 80 44 82 94"
 ],
@@ -15183,10 +15183,10 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: night river eagle mango tiger drum<br>Step 1: drum night river eagle mango tiger<br>Step 2: drum eagle night river mango tiger<br>Step 3: drum eagle mango night river tiger<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>jungle candle water glass night mango</b>, which of the following is Step 2?</p>",
 "options": [
+"jungle glass candle water night mango",
 "candle glass jungle mango night water",
 "candle jungle water glass night mango",
 "candle glass jungle mango water night",
-"jungle glass candle water night mango",
 "candle glass jungle water night mango"
 ],
 "answer": 4,
@@ -15237,11 +15237,11 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: drum stone house lemon tiger jungle<br>Step 1: drum house stone lemon tiger jungle<br>Step 2: drum house jungle stone lemon tiger<br>Step 3: drum house jungle lemon stone tiger<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>basket water glass zebra orbit tiger</b>, which of the following is Step 1?</p>",
 "options": [
-"basket glass orbit water zebra tiger",
-"basket glass water zebra orbit tiger",
-"glass basket water zebra orbit tiger",
 "basket glass orbit tiger water zebra",
-"basket water glass zebra orbit tiger"
+"basket glass water zebra orbit tiger",
+"basket water glass zebra orbit tiger",
+"basket glass orbit water zebra tiger",
+"glass basket water zebra orbit tiger"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -15255,10 +15255,10 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 53 47 44 22 79 78<br>Step 1: 22 53 47 44 79 78<br>Step 2: 22 44 53 47 79 78<br>Step 3: 22 44 47 53 79 78<br>Step 4: 22 44 47 53 78 79<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>24 78 34 46 74 26</b>, which of the following is Step 4?</p>",
 "options": [
-"24 26 34 46 78 74",
+"24 26 78 34 46 74",
 "24 26 78 46 74 34",
 "24 26 34 46 74 78",
-"24 26 78 34 46 74",
+"24 26 34 46 78 74",
 "24 26 34 78 46 74"
 ],
 "answer": 2,
@@ -15291,11 +15291,11 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 79 47 69 38 68 82<br>Step 1: 38 79 47 69 68 82<br>Step 2: 38 47 79 69 68 82<br>Step 3: 38 47 68 79 69 82<br>Step 4: 38 47 68 69 79 82<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>18 93 41 40 12 61</b>, which of the following is Step 3?</p>",
 "options": [
-"12 18 40 93 41 61",
-"12 18 40 41 93 61",
 "93 18 40 41 12 61",
+"12 18 40 41 93 61",
 "12 18 93 41 40 61",
-"12 18 40 41 61 93"
+"12 18 40 41 61 93",
+"12 18 40 93 41 61"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -15311,9 +15311,9 @@
 "options": [
 "apple candle glass orbit river water",
 "apple candle glass water orbit river",
-"apple candle water glass orbit river",
 "apple water candle glass orbit river",
-"apple candle glass orbit water river"
+"apple candle glass orbit water river",
+"apple candle water glass orbit river"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -15364,10 +15364,10 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 23 72 81 16 30 55<br>Step 1: 16 23 72 81 30 55<br>Step 2: 16 23 30 72 81 55<br>Step 3: 16 23 30 55 72 81<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>97 80 98 50 32 55</b>, which of the following is Step 1?</p>",
 "options": [
 "32 97 80 98 50 55",
-"32 50 97 80 98 55",
-"32 50 55 97 80 98",
 "32 50 55 80 97 98",
-"32 80 97 98 50 55"
+"32 50 55 97 80 98",
+"32 80 97 98 50 55",
+"32 50 97 80 98 55"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -15382,9 +15382,9 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: zebra queen candle basket orbit river<br>Step 1: basket zebra queen candle orbit river<br>Step 2: basket candle zebra queen orbit river<br>Step 3: basket candle orbit zebra queen river<br>Step 4: basket candle orbit queen zebra river<br>Step 5: basket candle orbit queen river zebra<br>Step 5 is the last step.</p><p>Following the same rule, for the input <b>queen jungle basket fruit zebra river</b>, which of the following is Step 4?</p>",
 "options": [
 "basket fruit queen jungle zebra river",
+"basket queen jungle fruit zebra river",
 "basket jungle fruit queen river zebra",
 "basket fruit jungle queen zebra river",
-"basket queen jungle fruit zebra river",
 "basket fruit jungle queen river zebra"
 ],
 "answer": 4,
@@ -15399,10 +15399,10 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 64 26 82 95 34 66<br>Step 1: 26 64 82 95 34 66<br>Step 2: 26 34 64 82 95 66<br>Step 3: 26 34 64 66 82 95<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>78 24 11 66 68 94</b>, which of the following is Step 4?</p>",
 "options": [
-"11 78 24 66 68 94",
 "11 24 78 66 68 94",
 "11 24 94 68 78 66",
 "11 24 66 78 68 94",
+"11 78 24 66 68 94",
 "11 24 66 68 78 94"
 ],
 "answer": 4,
@@ -15473,9 +15473,9 @@
 "options": [
 "basket fruit river night water mango",
 "basket river night water fruit mango",
-"basket fruit mango river night water",
+"fruit basket river night water mango",
 "basket fruit mango night river water",
-"fruit basket river night water mango"
+"basket fruit mango river night water"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -15508,8 +15508,8 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: mango zebra river queen orbit water<br>Step 1: mango orbit zebra river queen water<br>Step 2: mango orbit queen zebra river water<br>Step 3: mango orbit queen river zebra water<br>Step 4: mango orbit queen river water zebra<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>mango glass river basket queen tiger</b>, which of the following is Step 2?</p>",
 "options": [
 "river glass mango basket queen tiger",
-"mango glass basket river queen tiger",
 "basket mango glass river queen tiger",
+"mango glass basket river queen tiger",
 "basket glass mango queen river tiger",
 "basket glass mango river queen tiger"
 ],
@@ -15526,10 +15526,10 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: zebra glass mango jungle house night<br>Step 1: glass zebra mango jungle house night<br>Step 2: glass house zebra mango jungle night<br>Step 3: glass house jungle zebra mango night<br>Step 4: glass house jungle mango zebra night<br>Step 5: glass house jungle mango night zebra<br>Step 5 is the last step.</p><p>Following the same rule, for the input <b>train mango zebra jungle water basket</b>, which of the following is Step 2?</p>",
 "options": [
 "basket jungle train mango zebra water",
-"basket train mango zebra jungle water",
+"basket jungle zebra mango train water",
 "basket jungle mango train zebra water",
-"basket jungle mango train water zebra",
-"basket jungle zebra mango train water"
+"basket train mango zebra jungle water",
+"basket jungle mango train water zebra"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -15543,11 +15543,11 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: eagle zebra glass fruit jungle candle<br>Step 1: candle eagle zebra glass fruit jungle<br>Step 2: candle eagle fruit zebra glass jungle<br>Step 3: candle eagle fruit glass zebra jungle<br>Step 4: candle eagle fruit glass jungle zebra<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>candle train glass zebra drum night</b>, which of the following is Step 2?</p>",
 "options": [
-"candle drum glass night train zebra",
 "candle glass drum train zebra night",
+"drum candle glass train zebra night",
 "candle drum glass train zebra night",
 "candle drum train glass zebra night",
-"drum candle glass train zebra night"
+"candle drum glass night train zebra"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -15598,8 +15598,8 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: lemon house mango glass basket drum<br>Step 1: basket lemon house mango glass drum<br>Step 2: basket drum lemon house mango glass<br>Step 3: basket drum glass lemon house mango<br>Step 4: basket drum glass house lemon mango<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>fruit apple jungle water house drum</b>, which of the following is Step 3?</p>",
 "options": [
 "apple fruit drum house jungle water",
-"apple drum water house jungle fruit",
 "apple drum fruit jungle water house",
+"apple drum water house jungle fruit",
 "apple fruit jungle water house drum",
 "apple drum fruit house jungle water"
 ],
@@ -15635,9 +15635,9 @@
 "options": [
 "13 82 22 33 17 73",
 "13 17 22 33 73 82",
-"13 17 82 22 33 73",
 "13 17 22 33 82 73",
-"13 17 22 82 33 73"
+"13 17 22 82 33 73",
+"13 17 82 22 33 73"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -15652,10 +15652,10 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 44 41 38 95 25 49<br>Step 1: 25 44 41 38 95 49<br>Step 2: 25 38 44 41 95 49<br>Step 3: 25 38 41 44 95 49<br>Step 4: 25 38 41 44 49 95<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>79 25 61 27 17 24</b>, which of the following is Step 2?</p>",
 "options": [
 "17 24 25 27 79 61",
+"17 24 25 79 61 27",
 "17 79 25 61 27 24",
-"17 24 25 27 61 79",
 "17 24 79 25 61 27",
-"17 24 25 79 61 27"
+"17 24 25 27 61 79"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -15705,11 +15705,11 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 46 40 33 66 57 38<br>Step 1: 33 46 40 66 57 38<br>Step 2: 33 38 46 40 66 57<br>Step 3: 33 38 40 46 66 57<br>Step 4: 33 38 40 46 57 66<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>19 97 79 54 84 80</b>, which of the following is Step 2?</p>",
 "options": [
-"19 54 79 80 84 97",
-"19 54 97 79 84 80",
-"19 54 79 97 84 80",
+"19 54 79 80 97 84",
 "54 19 79 97 84 80",
-"19 54 79 80 97 84"
+"19 54 79 97 84 80",
+"19 54 79 80 84 97",
+"19 54 97 79 84 80"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -15723,11 +15723,11 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 45 33 14 21 31 52<br>Step 1: 14 45 33 21 31 52<br>Step 2: 14 21 45 33 31 52<br>Step 3: 14 21 31 45 33 52<br>Step 4: 14 21 31 33 45 52<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>66 24 28 85 48 59</b>, which of the following is Step 2?</p>",
 "options": [
-"24 28 48 59 66 85",
-"24 28 48 66 85 59",
+"66 28 24 85 48 59",
 "24 66 28 85 48 59",
+"24 28 48 59 66 85",
 "24 28 66 85 48 59",
-"66 28 24 85 48 59"
+"24 28 48 66 85 59"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -15742,10 +15742,10 @@
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: 56 57 69 59 33 45<br>Step 1: 33 56 57 69 59 45<br>Step 2: 33 45 56 57 69 59<br>Step 3: 33 45 56 57 59 69<br>Step 3 is the last step.</p><p>Following the same rule, for the input <b>36 43 78 27 53 11</b>, which of the following is Step 2?</p>",
 "options": [
 "11 27 36 43 78 53",
-"11 27 36 43 53 78",
-"11 36 43 78 27 53",
 "43 27 36 11 78 53",
-"11 27 36 53 78 43"
+"11 27 36 43 53 78",
+"11 27 36 53 78 43",
+"11 36 43 78 27 53"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -15759,11 +15759,11 @@
 "seq": 0,
 "stem": "<p>A word and number arrangement machine rearranges an input line step by step following a fixed rule. Here is an illustration:</p><p>Input: drum river mango lemon candle queen<br>Step 1: candle drum river mango lemon queen<br>Step 2: candle drum lemon river mango queen<br>Step 3: candle drum lemon mango river queen<br>Step 4: candle drum lemon mango queen river<br>Step 4 is the last step.</p><p>Following the same rule, for the input <b>apple zebra lemon glass candle basket</b>, which of the following is Step 1?</p>",
 "options": [
-"apple lemon zebra basket glass candle",
-"apple basket candle zebra lemon glass",
 "apple basket candle glass zebra lemon",
+"apple basket candle glass lemon zebra",
+"apple lemon zebra basket glass candle",
 "apple basket zebra lemon glass candle",
-"apple basket candle glass lemon zebra"
+"apple basket candle zebra lemon glass"
 ],
 "answer": 3,
 "difficulty": 2,

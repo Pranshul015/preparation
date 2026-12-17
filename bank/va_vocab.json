@@ -7497,11 +7497,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"accommoddate",
 "accomomdate",
+"accmomodate",
 "accommodate",
-"acommodate",
-"accmomodate"
+"accommoddate",
+"acommodate"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -7515,10 +7515,10 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"achievemennt",
+"achievvement",
 "achhievement",
 "acchievement",
-"achievvement",
+"achievemennt",
 "achievement"
 ],
 "answer": 4,
@@ -7533,10 +7533,10 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"acqauintance",
 "acqueintance",
-"acuqaintance",
 "acquainntance",
+"acuqaintance",
+"acqauintance",
 "acquaintance"
 ],
 "answer": 4,
@@ -7551,8 +7551,8 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"consicentious",
 "conscientiaus",
+"consicentious",
 "consscientious",
 "consceintious",
 "conscientious"
@@ -7569,9 +7569,9 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"emabrrass",
-"embaarrass",
 "embararss",
+"embaarrass",
+"emabrrass",
 "embarrass",
 "embarraass"
 ],
@@ -7588,9 +7588,9 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "entreepreneur",
-"entrepreneor",
 "entreppreneur",
 "entrerpeneur",
+"entrepreneor",
 "entrepreneur"
 ],
 "answer": 4,
@@ -7606,10 +7606,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "guarantee",
-"guaranntee",
 "guaarantee",
+"gaurantee",
 "guaranttee",
-"gaurantee"
+"guaranntee"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -7623,11 +7623,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"hraass",
+"haarss",
 "harsas",
 "harass",
-"haarss",
-"haras"
+"haras",
+"hraass"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -7641,11 +7641,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"indapendent",
-"indepednent",
 "independeent",
+"indepenndent",
+"indapendent",
 "independent",
-"indepenndent"
+"indepednent"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -7695,10 +7695,10 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"milllennium",
-"millennium",
 "milleennium",
+"millennium",
 "millennnium",
+"milllennium",
 "millenniium"
 ],
 "answer": 1,
@@ -7714,9 +7714,9 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "necessary",
+"neccessary",
 "necessarry",
 "nececsary",
-"neccessary",
 "necesssary"
 ],
 "answer": 0,
@@ -7732,10 +7732,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "occcasionally",
-"occasionaally",
+"occesionally",
 "occaasionally",
 "occasionally",
-"occesionally"
+"occasionaally"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -7750,8 +7750,8 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "occurrence",
-"occurrecne",
 "occuurrence",
+"occurrecne",
 "occurrnece",
 "occcurrence"
 ],
@@ -7767,10 +7767,10 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"persevearnce",
+"peerseverance",
 "perseverance",
 "perseveraance",
-"peerseverance",
+"persevearnce",
 "perseverannce"
 ],
 "answer": 1,
@@ -7785,11 +7785,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
+"privvilege",
 "priviilege",
-"privileege",
 "privilege",
 "priivilege",
-"privvilege"
+"privileege"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -7804,10 +7804,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "questinonaire",
+"questiannaire",
 "quesstionnaire",
-"questionaire",
 "questionnaire",
-"questiannaire"
+"questionaire"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -7821,11 +7821,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"resommend",
 "recomend",
-"reecommend",
+"reccommend",
+"resommend",
 "recommend",
-"reccommend"
+"reecommend"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -7840,10 +7840,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "rhythm",
-"rhythhm",
+"rhhythm",
 "ryhthm",
-"rhtyhm",
-"rhhythm"
+"rhythhm",
+"rhtyhm"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -7857,11 +7857,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"sepaarte",
 "sepaarate",
+"separrate",
 "separate",
 "separatte",
-"separrate"
+"sepaarte"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -7875,9 +7875,9 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
+"threshhold",
 "threhsold",
 "thrsehold",
-"threshhold",
 "threshold",
 "thresshold"
 ],
@@ -7894,10 +7894,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "unneecessary",
-"unnecessaary",
-"unnecessary",
 "unneceessary",
-"unnnecessary"
+"unnecessary",
+"unnnecessary",
+"unnecessaary"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -7911,11 +7911,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"vaacuum",
 "vecuum",
-"vacuuum",
+"vaacuum",
+"vacuom",
 "vacuum",
-"vacuom"
+"vacuuum"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -7930,10 +7930,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "withhold",
-"withhhold",
 "withhodl",
 "wethhold",
-"wihthold"
+"wihthold",
+"withhhold"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -7947,9 +7947,9 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"bureeaucracy",
-"bueraucracy",
 "buureaucracy",
+"bueraucracy",
+"bureeaucracy",
 "bureaucraacy",
 "bureaucracy"
 ],
@@ -7984,9 +7984,9 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "definitely",
-"definiitely",
 "definiteely",
 "definietly",
+"definiitely",
 "definitaly"
 ],
 "answer": 0,
@@ -8002,9 +8002,9 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "exaggerate",
-"exaggeraate",
 "exaggeerate",
 "exagerate",
+"exaggeraate",
 "exaaggerate"
 ],
 "answer": 0,
@@ -8020,10 +8020,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "fluorescent",
-"fluoresceent",
 "fluoorescent",
-"fluoresccent",
-"flluorescent"
+"flluorescent",
+"fluoresceent",
+"fluoresccent"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -8037,11 +8037,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"govenrment",
-"governmment",
+"governmeent",
 "governmennt",
+"govenrment",
 "government",
-"governmeent"
+"governmment"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -8055,11 +8055,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
+"hiierarchy",
 "hieerarchy",
 "hierarcchy",
-"hierrarchy",
 "hierarchy",
-"hiierarchy"
+"hierrarchy"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -8073,11 +8073,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"jeopaardise",
 "jeopardiise",
+"jeopardisse",
 "jeopardise",
 "jeopardice",
-"jeopardisse"
+"jeopaardise"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -8091,10 +8091,10 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"knowledgeablle",
-"knowledgeable",
-"knowledgebale",
 "knowledgeaable",
+"knowledgeable",
+"knowledgeablle",
+"knowledgebale",
 "knnowledgeable"
 ],
 "answer": 1,
@@ -8109,11 +8109,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"maoneuvre",
-"menoeuvre",
-"manoeuvre",
+"manoeuvvre",
 "mannoeuvre",
-"manoeuvvre"
+"manoeuvre",
+"menoeuvre",
+"maoneuvre"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -8128,9 +8128,9 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "nooticeable",
-"noitceable",
 "noticeabble",
 "noticeeable",
+"noitceable",
 "noticeable"
 ],
 "answer": 4,
@@ -8145,11 +8145,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"palriament",
-"parliament",
 "parliement",
+"parliament",
 "parrliament",
-"parliameent"
+"parliameent",
+"palriament"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -8163,9 +8163,9 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
+"reeceive",
 "receivve",
 "rceeive",
-"reeceive",
 "recceive",
 "receive"
 ],
@@ -8181,11 +8181,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"superrsede",
-"superseede",
 "superseed",
+"superseede",
+"suupersede",
 "supersede",
-"suupersede"
+"superrsede"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -8200,10 +8200,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "tommorrow",
-"tomorrwo",
+"toomrrow",
 "tomorrow",
-"tomrorow",
-"toomrrow"
+"tomorrwo",
+"tomrorow"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -8217,11 +8217,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"commtitee",
+"commmittee",
 "commiittee",
-"coommittee",
+"commtitee",
 "committee",
-"commmittee"
+"coommittee"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -8235,9 +8235,9 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"conveneince",
 "conveniense",
 "conveenience",
+"conveneince",
 "convenience",
 "convvenience"
 ],
@@ -8253,10 +8253,10 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"daterrent",
 "deterrrent",
-"deterrent",
 "detterrent",
+"deterrent",
+"daterrent",
 "deeterrent"
 ],
 "answer": 2,
@@ -8274,8 +8274,8 @@
 "discpiline",
 "disciipline",
 "discipline",
-"disccipline",
-"disciplline"
+"disciplline",
+"disccipline"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -8290,10 +8290,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "fulfil",
-"fulfiil",
 "fulffil",
+"flufil",
 "fuulfil",
-"flufil"
+"fulfiil"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -8307,10 +8307,10 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"huomrous",
-"humorouus",
 "humoorous",
 "huumorous",
+"humorouus",
+"huomrous",
 "humorous"
 ],
 "answer": 4,
@@ -8325,9 +8325,9 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"irresistiible",
-"irresistibble",
 "irrresistible",
+"irresistibble",
+"irresistiible",
 "irresistible",
 "irresistiblle"
 ],
@@ -8344,10 +8344,10 @@
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
 "lightninng",
-"lighttning",
+"ligghtning",
 "lightning",
-"liightning",
-"ligghtning"
+"lighttning",
+"liightning"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -8361,11 +8361,11 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"mischeivous",
-"miscihevous",
-"mischievous",
 "mischievouus",
-"mischiveous"
+"mischeivous",
+"mischievous",
+"mischiveous",
+"miscihevous"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -8379,9 +8379,9 @@
 "seq": 0,
 "stem": "<p>Choose the correctly spelt word.</p>",
 "options": [
-"omisseon",
-"omisssion",
 "ommission",
+"omisssion",
+"omisseon",
 "omission",
 "omiscion"
 ],

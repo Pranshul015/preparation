@@ -1,5 +1,6 @@
 """Reading comprehension passages and cloze tests, written for this bank."""
 from common import Bank, p, esc
+from va_rc_more import RC_MORE, CLOZE_MORE
 
 RC = [
 ("""For most of the twentieth century, economists assumed that people made decisions rationally, weighing costs and benefits to get the best result for themselves. This assumption made their models neat and their predictions precise. The trouble was that real people often behaved differently. They saved too little for retirement, paid for gym memberships they never used, and held on to losing shares far longer than they should have.
@@ -226,16 +227,18 @@ CLOZE = [
 
 def build(seed=91):
     b = Bank("va_rc", seed)
-    for text, qs in RC:
-        body = "".join(f"<p>{esc(par.strip())}</p>" for par in text.strip().split("\n\n"))
-        pid = b.passage("va-rc", body, title="Read the passage carefully and answer the questions that follow.")
-        for k, (stem, right, wrong) in enumerate(qs):
-            b.add("va-rc", p(esc(stem)), esc(right), [esc(w) for w in wrong], passage=pid, seq=k + 1)
-    for text, blanks in CLOZE:
-        body = p(esc(text.strip()).replace("(", "<b>(").replace(")", ")</b> _______"))
-        pid = b.passage("va-cloze", body, title="In the passage below, some words are missing. Choose the most appropriate word for each numbered blank.")
-        for k, (right, wrong) in enumerate(blanks):
-            b.add("va-cloze", p(f"Which word best fills blank ({k + 1})?"), right, wrong, passage=pid, seq=k + 1)
+    # Later batches go after earlier ones so existing ids and option orders never change.
+    for rc, cloze in [(RC, CLOZE), (RC_MORE, CLOZE_MORE)]:
+        for text, qs in rc:
+            body = "".join(f"<p>{esc(par.strip())}</p>" for par in text.strip().split("\n\n"))
+            pid = b.passage("va-rc", body, title="Read the passage carefully and answer the questions that follow.")
+            for k, (stem, right, wrong) in enumerate(qs):
+                b.add("va-rc", p(esc(stem)), esc(right), [esc(w) for w in wrong], passage=pid, seq=k + 1)
+        for text, blanks in cloze:
+            body = p(esc(text.strip()).replace("(", "<b>(").replace(")", ")</b> _______"))
+            pid = b.passage("va-cloze", body, title="In the passage below, some words are missing. Choose the most appropriate word for each numbered blank.")
+            for k, (right, wrong) in enumerate(blanks):
+                b.add("va-cloze", p(f"Which word best fills blank ({k + 1})?"), right, wrong, passage=pid, seq=k + 1)
     b.save()
 
 

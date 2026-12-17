@@ -1164,9 +1164,9 @@
 "options": [
 "Yash, Zoya",
 "Qadir, Sameer",
-"Farhan, Yash",
+"Sameer, Yash",
 "Gauri, Ojas",
-"Sameer, Yash"
+"Farhan, Yash"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -1577,10 +1577,10 @@
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
 "C, F",
-"C, G",
 "D, F",
-"C, E",
-"C, H"
+"C, G",
+"C, H",
+"C, E"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -1684,8 +1684,8 @@
 "seq": 5,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"U, Y",
 "V, X",
+"U, Y",
 "U, X",
 "W, Y",
 "S, T"
@@ -1721,10 +1721,10 @@
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
 "F, G",
-"F, J",
 "G, N",
 "G, V",
-"N, X"
+"N, X",
+"F, J"
 ],
 "answer": 0,
 "difficulty": 2,
@@ -1792,11 +1792,11 @@
 "seq": 1,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"Lalit, Riya",
-"Chirag, Lalit",
 "Lalit, Sameer",
+"Tanvi, Wasim",
+"Lalit, Riya",
 "Isha, Tanvi",
-"Tanvi, Wasim"
+"Chirag, Lalit"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -1900,10 +1900,10 @@
 "seq": 2,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
+"Esha, Harsh",
 "Sameer, Uday",
 "Harsh, Meera",
 "Esha, Sameer",
-"Esha, Harsh",
 "Divya, Sameer"
 ],
 "answer": 4,
@@ -2422,11 +2422,11 @@
 "seq": 1,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"Farhan, Pooja",
-"Tanvi, Uday",
 "Pooja, Uday",
+"Isha, Tanvi",
+"Farhan, Pooja",
 "Uday, Yash",
-"Isha, Tanvi"
+"Tanvi, Uday"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -2836,11 +2836,11 @@
 "seq": 4,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"B, Q",
-"D, O",
 "B, N",
-"B, D",
-"O, Y"
+"D, O",
+"O, Y",
+"B, Q",
+"B, D"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3124,8 +3124,8 @@
 "seq": 5,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"Divya, Isha",
 "Isha, Meera",
+"Divya, Isha",
 "Isha, Varun",
 "Tanvi, Varun",
 "Divya, Tanvi"
@@ -3196,9 +3196,9 @@
 "seq": 4,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
+"Asha, Lalit",
 "Asha, Uday",
 "Farhan, Wasim",
-"Asha, Lalit",
 "Chirag, Farhan",
 "Ojas, Uday"
 ],
@@ -3394,11 +3394,11 @@
 "seq": 5,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"G, K",
-"I, K",
 "E, H",
-"E, K",
-"G, H"
+"I, K",
+"G, K",
+"G, H",
+"E, K"
 ],
 "answer": 1,
 "difficulty": 2,
@@ -3484,11 +3484,11 @@
 "seq": 5,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"P, Q",
-"Q, U",
 "R, T",
+"Q, U",
+"R, S",
 "P, U",
-"R, S"
+"P, Q"
 ],
 "answer": 3,
 "difficulty": 2,
@@ -3611,9 +3611,9 @@
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
 "C, D",
+"E, F",
 "B, H",
 "E, H",
-"E, F",
 "C, G"
 ],
 "answer": 0,
@@ -3700,8 +3700,8 @@
 "seq": 2,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"Tanvi, Wasim",
 "Harsh, Tanvi",
+"Tanvi, Wasim",
 "Chirag, Wasim",
 "Riya, Tanvi",
 "Harsh, Wasim"
@@ -3862,11 +3862,11 @@
 "seq": 1,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"D, E",
-"E, F",
-"E, G",
+"G, I",
 "D, G",
-"G, I"
+"E, G",
+"D, E",
+"E, F"
 ],
 "answer": 2,
 "difficulty": 2,
@@ -4044,8 +4044,8 @@
 "options": [
 "Isha, Meera",
 "Asha, Tanvi",
-"Isha, Zoya",
 "Qadir, Zoya",
+"Isha, Zoya",
 "Asha, Meera"
 ],
 "answer": 1,
@@ -4204,11 +4204,11 @@
 "seq": 5,
 "stem": "<p>Who sit at the two extreme ends of the row?</p>",
 "options": [
-"J, P",
+"L, P",
 "K, P",
-"Y, Z",
 "K, X",
-"L, P"
+"Y, Z",
+"J, P"
 ],
 "answer": 1,
 "difficulty": 2,

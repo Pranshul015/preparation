@@ -8,6 +8,14 @@ import os
 import random
 import html
 import re
+import sys
+
+# Some generators collect options in sets, whose order depends on Python's hash seed.
+# Fix the seed so every rebuild gives identical questions: past results are scored
+# against the stored answer, so a question must never change under the same id.
+if os.environ.get("PYTHONHASHSEED") != "0":
+    os.environ["PYTHONHASHSEED"] = "0"
+    os.execv(sys.executable, [sys.executable] + sys.argv)
 
 BANK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "bank")
 SECTION = {"qa": "QA", "lr": "LR", "ar": "AR", "va": "VA"}
