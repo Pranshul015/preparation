@@ -7,6 +7,7 @@ import json
 import os
 import random
 import html
+import re
 
 BANK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "bank")
 SECTION = {"qa": "QA", "lr": "LR", "ar": "AR", "va": "VA"}
@@ -14,6 +15,11 @@ SECTION = {"qa": "QA", "lr": "LR", "ar": "AR", "va": "VA"}
 
 def esc(s):
     return html.escape(str(s), quote=False)
+
+
+def articles(s):
+    """Fix 'a Apple' -> 'an Apple' produced by templates."""
+    return re.sub(r"\b([Aa]) ([AEIOU][a-z])", lambda m: m.group(1) + "n " + m.group(2), s)
 
 
 def p(*paras):
@@ -52,9 +58,11 @@ class Bank:
                 self.rng.shuffle(opts)
                 options = opts
             answer = options.index(str(correct))
-        assert len(options) == 5, (chapter, stem, options)
-        assert len(set(options)) == 5, (chapter, stem, options)
-        key = (stem, tuple(options)) if passage else stem
+        stem = articles(stem)
+        options = [articles(o) for o in options]
+        if len(options) != 5 or len(set(options)) != 5:
+            return None
+        key = (stem, tuple(sorted(options)), passage)
         if key in self.seen_stems:
             return None
         self.seen_stems.add(key)
@@ -74,6 +82,7 @@ class Bank:
         return q
 
     def passage(self, chapter, body, title=None):
+        body = articles(body)
         pid = "p-" + self._id(chapter)
         self.passages.append({"id": pid, "section": SECTION[chapter[:2]], "chapter": chapter, "title": title, "body": body, "source": "claude"})
         return pid
