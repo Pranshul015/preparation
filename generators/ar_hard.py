@@ -100,7 +100,7 @@ def series_hard(b, n):
             continue
         stem = p("Which answer figure will continue the series of problem figures? (Each element follows its own rule.)",
                  "<b>Problem figures</b>" + row(seq, ["1", "2", "3", "4", "5"]))
-        if put(b, "ar-ser", stem, ans, wr, 4):
+        if put(b, "ar-ser", stem, ans, wr, 3):
             made += 1
 
 
@@ -153,7 +153,7 @@ def matrix(b, n):
                 figs += f"<div>{QSTEM}</div>"
             rows_html += f'<div class="figrow">{figs}</div>'
         stem = p("The nine figures below follow rules along the rows and down the columns. Which answer figure replaces the question mark?", rows_html)
-        if put(b, "ar-ser", stem, ans, wr, 4):
+        if put(b, "ar-ser", stem, ans, wr, 3):
             made += 1
 
 
@@ -213,7 +213,7 @@ def analogy_hard(b, n):
         stem = p("Figure 1 is related to Figure 2 in a certain way (more than one change may be involved). Figure 3 is related to one of the answer figures in the same way. Which one?",
                  '<div class="figrow">' + f"<div>{A.svg('1')}<br>1</div><div style='font-size:22px'>:</div><div>{Bf.svg('2')}<br>2</div>"
                  f"<div style='font-size:22px'>::</div><div>{C.svg('3')}<br>3</div><div style='font-size:22px'>:</div><div style='font-size:30px;width:86px'>?</div></div>")
-        if put(b, "ar-ana", stem, ans, wr, 4):
+        if put(b, "ar-ana", stem, ans, wr, 3):
             made += 1
 
 
@@ -234,7 +234,7 @@ def odd_hard(b, n):
         figs = same + [odd]
         rng.shuffle(figs)
         stem = p("Four of the following five figures are alike in a certain way and so form a group. Which figure does not belong to that group?", row(figs, labels))
-        if b.add("ar-odd", stem, figs.index(odd), opts, keep_order=True, difficulty=4):
+        if b.add("ar-odd", stem, figs.index(odd), opts, keep_order=True, difficulty=3):
             made += 1
     made = 0
     names = list(SIDES)
@@ -265,7 +265,7 @@ def odd_hard(b, n):
         allf = figs + [odd]
         rng.shuffle(allf)
         stem = p("Four of the following five figures are alike in a certain way and so form a group. Which figure does not belong to that group?", row(allf, labels))
-        if b.add("ar-odd", stem, allf.index(odd), opts, keep_order=True, difficulty=4):
+        if b.add("ar-odd", stem, allf.index(odd), opts, keep_order=True, difficulty=3):
             made += 1
 
 
@@ -324,7 +324,7 @@ def mirror_hard(b, n):
             if not wr:
                 continue
             stem = p(f"Which answer figure shows how the problem figure will look {where}?", f.svg("problem"))
-            if put(b, "ar-mir", stem, ans, wr, 4):
+            if put(b, "ar-mir", stem, ans, wr, 3):
                 made += 1
         else:
             L = rng.choice([5, 6])
@@ -351,5 +351,5 @@ def mirror_hard(b, n):
             rng.shuffle(opts)
             stem = p(f"Choose the correct {'mirror image (mirror placed vertically on the right)' if kind == 'mirror' else 'water image (water below)'} of the figure:",
                      glyphs_svg(chars, [I] * L))
-            if b.add("ar-mir", stem, opts.index(correct), opts, keep_order=True, difficulty=4):
+            if b.add("ar-mir", stem, opts.index(correct), opts, keep_order=True, difficulty=3):
                 made += 1
