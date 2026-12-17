@@ -7,7 +7,7 @@ from qa_single import num, opts_num
 YEARS = ["2019", "2020", "2021", "2022", "2023"]
 COLORS = ["#2f6aa6", "#e0812b", "#3a9a5b", "#b23a48", "#7a5ab5", "#8c6d31"]
 COMP = [["P", "Q", "R", "S"], ["Alpha", "Beta", "Gamma", "Delta"], ["A", "B", "C", "D"], ["Unit 1", "Unit 2", "Unit 3", "Unit 4"]]
-WHAT = [("production of cars", "thousand units"), ("sales of laptops", "thousand units"), ("profit", "₹ crore"), ("number of students admitted", "hundreds"),
+WHAT = [("production of cars", "thousand units"), ("sales of laptops", "thousand units"), ("profit", "₹ crore"), ("number of cars sold", "hundreds"),
         ("exports of textiles", "₹ crore"), ("revenue", "₹ crore"), ("number of employees", "hundreds")]
 
 
@@ -21,11 +21,12 @@ def table_html(rows, cols, data, corner=""):
 def bar_svg(cats, series, data, ylab):
     W, H, L, B, T = 600, 320, 48, 40, 34
     vmax = max(max(r) for r in data)
-    top = math.ceil(vmax / 20) * 20
+    step = next(st for st in (10, 20, 25, 50, 100, 200, 250, 500) if vmax / st <= 6)
+    top = math.ceil(vmax / step) * step
     gw = (W - L - 10) / len(cats)
     bw = gw * 0.8 / len(series)
     s = [f'<svg viewBox="0 0 {W} {H}" width="{W}" role="img" aria-label="Bar chart" font-family="Arial" font-size="12">']
-    for k in range(0, top + 1, top // 5 if top >= 50 else 10):
+    for k in range(0, top + 1, step):
         y = H - B - (H - B - T) * k / top
         s.append(f'<line x1="{L}" x2="{W - 10}" y1="{y:.1f}" y2="{y:.1f}" stroke="#ddd"/><text x="{L - 6}" y="{y + 4:.1f}" text-anchor="end">{k}</text>')
     for i, c in enumerate(cats):
@@ -47,9 +48,10 @@ def bar_svg(cats, series, data, ylab):
 def line_svg(cats, series, data, ylab):
     W, H, L, B, T = 600, 320, 48, 40, 34
     vmax = max(max(r) for r in data)
-    top = math.ceil(vmax / 20) * 20
+    step = next(st for st in (10, 20, 25, 50, 100, 200, 250, 500) if vmax / st <= 6)
+    top = math.ceil(vmax / step) * step
     s = [f'<svg viewBox="0 0 {W} {H}" width="{W}" role="img" aria-label="Line graph" font-family="Arial" font-size="12">']
-    for k in range(0, top + 1, top // 5 if top >= 50 else 10):
+    for k in range(0, top + 1, step):
         y = H - B - (H - B - T) * k / top
         s.append(f'<line x1="{L}" x2="{W - 20}" y1="{y:.1f}" y2="{y:.1f}" stroke="#ddd"/><text x="{L - 6}" y="{y + 4:.1f}" text-anchor="end">{k}</text>')
     xs = [L + 20 + (W - L - 60) * i / (len(cats) - 1) for i in range(len(cats))]
@@ -60,7 +62,7 @@ def line_svg(cats, series, data, ylab):
         pts = [(xs[i], H - B - (H - B - T) * data[j][i] / top) for i in range(len(cats))]
         s.append(f'<polyline fill="none" stroke="{COLORS[j]}" stroke-width="2" points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}"/>')
         for (x, y), v in zip(pts, data[j]):
-            s.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="{COLORS[j]}"/><text x="{x:.1f}" y="{y - 7:.1f}" text-anchor="middle" font-size="10">{num(v)}</text>')
+            s.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="{COLORS[j]}"/><text x="{x:.1f}" y="{y - 7 if j % 2 == 0 else y + 15:.1f}" text-anchor="middle" font-size="10">{num(v)}</text>')
         s.append(f'<rect x="{L + j * 110}" y="6" width="12" height="12" fill="{COLORS[j]}"/><text x="{L + j * 110 + 16}" y="16">{esc(name)}</text>')
     s.append(f'<text x="12" y="{T - 6}" font-size="11">({esc(ylab)})</text>')
     s.append("</svg>")
