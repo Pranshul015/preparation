@@ -1,0 +1,2039 @@
+{
+"passages": [],
+"questions": [
+{
+"id": "va-fib-0001",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The government has decided to _______ the scheme until the new budget is approved.</p>",
+"options": [
+"suspend",
+"suspension",
+"suspense",
+"suspended",
+"suspending"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0002",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Her _______ remarks offended almost everyone at the dinner.</p>",
+"options": [
+"tactful",
+"tactical",
+"tactile",
+"tactless",
+"tact"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0003",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The scientist's theory was _______ by the results of the experiment.</p>",
+"options": [
+"vanquished",
+"vended",
+"vindictive",
+"vindicated",
+"vacated"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0004",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Despite repeated warnings, he continued to _______ the safety rules.</p>",
+"options": [
+"flounce",
+"flout",
+"flaunted",
+"flaunt",
+"float"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0005",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The company's profits have been _______ for three years, so the board is worried.</p>",
+"options": [
+"deferring",
+"declaring",
+"defining",
+"declining",
+"deluding"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0006",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>A good leader must be _______ to the needs of the team.</p>",
+"options": [
+"sensitive",
+"sensory",
+"sensual",
+"sensible",
+"senseless"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0007",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The judge asked the witness to _______ on the details of the accident.</p>",
+"options": [
+"evaporate",
+"evacuate",
+"elaborate",
+"elevate",
+"eliminate"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0008",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The minister's speech was so _______ that nobody could understand his position.</p>",
+"options": [
+"ambient",
+"ample",
+"ambiguous",
+"amicable",
+"ambitious"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0009",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Water is _______ to all forms of life.</p>",
+"options": [
+"essential",
+"essay",
+"essence",
+"estimated",
+"essentially"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0010",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The old bridge was declared unsafe and was _______ last month.</p>",
+"options": [
+"demoted",
+"demolished",
+"denoted",
+"demanded",
+"deported"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0011",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>She is too _______ to admit that she was wrong.</p>",
+"options": [
+"proudly",
+"prided",
+"prudent",
+"proud",
+"pride"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0012",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The festival _______ thousands of tourists to the city every year.</p>",
+"options": [
+"attains",
+"attends",
+"attracts",
+"attacks",
+"attaches"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0013",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>We must _______ the use of plastic if we want cleaner rivers.</p>",
+"options": [
+"curl",
+"curd",
+"cure",
+"curve",
+"curb"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0014",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The doctor _______ rest for at least two weeks.</p>",
+"options": [
+"subscribed",
+"prescribed",
+"inscribed",
+"described",
+"proscribed"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0015",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ of the drought was felt across the entire state.</p>",
+"options": [
+"impart",
+"impel",
+"impound",
+"impair",
+"impact"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0016",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>After the long debate, the motion was _______ by a narrow margin.</p>",
+"options": [
+"deflected",
+"defected",
+"deferred",
+"defeated",
+"deflated"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0017",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The firm hopes to _______ its losses by cutting costs.</p>",
+"options": [
+"recede",
+"recruit",
+"recline",
+"recoup",
+"recount"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0018",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The children listened _______ as the old man told his story.</p>",
+"options": [
+"intensively",
+"intensely",
+"internally",
+"intentionally",
+"intently"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0019",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The new law is meant to _______ consumers from fraud.</p>",
+"options": [
+"protract",
+"project",
+"protect",
+"protest",
+"prospect"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0020",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>He tried to _______ his guilt by blaming his colleagues.</p>",
+"options": [
+"concede",
+"conceive",
+"conclude",
+"concern",
+"conceal"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0021",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The results were so _______ that the team decided to repeat the study.</p>",
+"options": [
+"incompetent",
+"incandescent",
+"incessant",
+"inconsequent",
+"inconsistent"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0022",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Good communication can _______ many misunderstandings in the workplace.</p>",
+"options": [
+"present",
+"prevent",
+"prevail",
+"preserve",
+"pretend"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0023",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ of the new metro line will reduce traffic on the main road.</p>",
+"options": [
+"construction",
+"constitution",
+"consumption",
+"conscription",
+"contraction"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0024",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Her argument was _______ and backed by solid data.</p>",
+"options": [
+"cogent",
+"contingent",
+"cohesive",
+"cognate",
+"codgent"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0025",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The temple is _______ for its intricate stone carvings.</p>",
+"options": [
+"rendered",
+"renowned",
+"rented",
+"renounced",
+"reformed"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0026",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Farmers are _______ on the monsoon for a good harvest.</p>",
+"options": [
+"defendant",
+"descendant",
+"decadent",
+"dependent",
+"despondent"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0027",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The committee will _______ the proposal before making a decision.</p>",
+"options": [
+"scribble",
+"scorch",
+"scrutinise",
+"scramble",
+"scrupulous"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0028",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The speaker's _______ voice kept the audience awake.</p>",
+"options": [
+"annexed",
+"annulled",
+"animated",
+"annotated",
+"antiquated"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0029",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>His _______ attitude towards work cost him the promotion.</p>",
+"options": [
+"casualty",
+"causative",
+"causally",
+"casual",
+"causal"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0030",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ between the two neighbours was finally resolved in court.</p>",
+"options": [
+"dispose",
+"dispute",
+"disrupt",
+"disport",
+"dispense"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0031",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The novel gives a _______ picture of village life in the 1950s.</p>",
+"options": [
+"vivid",
+"rigid",
+"timid",
+"valid",
+"livid"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0032",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Exercise helps to _______ stress and improve sleep.</p>",
+"options": [
+"seduce",
+"deduce",
+"induce",
+"reduce",
+"produce"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0033",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The army was called in to _______ order after the riots.</p>",
+"options": [
+"resound",
+"restrain",
+"restore",
+"resort",
+"restrict"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0034",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ of the river during the monsoon flooded several villages.</p>",
+"options": [
+"swelter",
+"swerving",
+"sweeping",
+"sweltering",
+"swelling"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0035",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>She has an _______ talent for music that her teachers noticed early.</p>",
+"options": [
+"innate",
+"inapt",
+"inert",
+"inmate",
+"inane"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0036",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Unemployment remains a _______ problem in many developing countries.</p>",
+"options": [
+"perishable",
+"persistent",
+"persuasive",
+"permissive",
+"pertinent"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0037",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The officer refused to _______ to the demands of the protesters.</p>",
+"options": [
+"shield",
+"wield",
+"yield",
+"field",
+"yelled"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0038",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The manager praised the team for its _______ effort during the audit.</p>",
+"options": [
+"collector",
+"colloquial",
+"collected",
+"collective",
+"collecting"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0039",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ of the report must be kept confidential until Monday.</p>",
+"options": [
+"contexts",
+"contests",
+"contacts",
+"contents",
+"contracts"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0040",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ of fuel prices has hit transport companies hard.</p>",
+"options": [
+"escalation",
+"escapade",
+"eschewing",
+"escort",
+"escalator"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0041",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The two countries signed a treaty to _______ trade barriers.</p>",
+"options": [
+"dishonour",
+"dismount",
+"dismantle",
+"dismiss",
+"dismay"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0042",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>She _______ her success to the support of her parents.</p>",
+"options": [
+"attributes",
+"attends",
+"attracts",
+"attempts",
+"attaches"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0043",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The athlete's _______ performance earned her a place in the national team.</p>",
+"options": [
+"consistently",
+"consisting",
+"consistent",
+"consent",
+"constituent"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0044",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Rising sea levels _______ a serious threat to coastal cities.</p>",
+"options": [
+"propose",
+"posture",
+"pose",
+"posit",
+"poise"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0045",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ of the evidence led the court to drop the case.</p>",
+"options": [
+"perversity",
+"parity",
+"pomposity",
+"paucity",
+"probity"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0046",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The teacher tried to _______ curiosity in her students.</p>",
+"options": [
+"knuckle",
+"kindle",
+"kindly",
+"kidnap",
+"kennel"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0047",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The professor's lectures were _______, covering the subject in great depth.</p>",
+"options": [
+"exhausted",
+"exhaustive",
+"exhausting",
+"exhaling",
+"exotic"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0048",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Her _______ to detail makes her an excellent editor.</p>",
+"options": [
+"intention",
+"contention",
+"attention",
+"tension",
+"retention"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0049",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The new policy aims to _______ small businesses with cheap loans.</p>",
+"options": [
+"bolster",
+"boulder",
+"bluster",
+"bolder",
+"blister"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0050",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Although the plan was _______, it failed because of poor execution.</p>",
+"options": [
+"soundless",
+"sounded",
+"sounding",
+"soundly",
+"sound"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0051",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ in the hall fell silent when the results were announced.</p>",
+"options": [
+"audit",
+"audience",
+"audacity",
+"audition",
+"auditor"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0052",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The village is _______ by hills on three sides.</p>",
+"options": [
+"surveyed",
+"surrendered",
+"surmounted",
+"surpassed",
+"surrounded"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0053",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The _______ of his speech was that hard work always pays.</p>",
+"options": [
+"gust",
+"gasp",
+"jest",
+"gist",
+"gash"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0054",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>Many species are on the _______ of extinction.</p>",
+"options": [
+"verb",
+"vergence",
+"verse",
+"verge",
+"vague"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0055",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word that best fills the blank.</p><p>The minister _______ the allegations as baseless.</p>",
+"options": [
+"discussed",
+"distended",
+"disposed",
+"dismayed",
+"dismissed"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-fib-0056",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the pair of words that best fills the blanks.</p><p>The new manager was _______ about the changes, but the staff were _______ to accept them.</p>",
+"options": [
+"reluctant, eager",
+"enthusiastic, reluctant",
+"anxious, happy",
+"eager, willing",
+"indifferent, keen"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "va-fib-0057",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the pair of words that best fills the blanks.</p><p>Although the task seemed _______ at first, she completed it with _______ ease.</p>",
+"options": [
+"trivial, surprising",
+"simple, little",
+"easy, great",
+"daunting, remarkable",
+"difficult, no"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "va-fib-0058",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the pair of words that best fills the blanks.</p><p>The report was _______ because it _______ several important facts.</p>",
+"options": [
+"accurate, included",
+"brief, mentioned",
+"detailed, stated",
+"reliable, ignored",
+"misleading, omitted"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "va-fib-0059",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the pair of words that best fills the blanks.</p><p>His _______ nature made him popular, while his brother's _______ manner kept people away.</p>",
+"options": [
+"quiet, warm",
+"rude, polite",
+"gloomy, cheerful",
+"shy, friendly",
+"genial, aloof"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "va-fib-0060",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the pair of words that best fills the blanks.</p><p>The rains were _______ this year, so the reservoirs are _______.</p>",
+"options": [
+"heavy, empty",
+"late, full",
+"normal, dry",
+"scanty, overflowing",
+"scanty, empty"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "va-fib-0061",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the pair of words that best fills the blanks.</p><p>The evidence against him was _______, yet the jury found him _______.</p>",
+"options": [
+"overwhelming, innocent",
+"strong, guilty",
+"weak, guilty",
+"clear, responsible",
+"doubtful, innocent"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "va-fib-0062",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the pair of words that best fills the blanks.</p><p>Instead of _______ the problem, the committee chose to _______ it for another year.</p>",
+"options": [
+"creating, solve",
+"solving, postpone",
+"ignoring, discuss",
+"avoiding, settle",
+"finding, hide"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "va-fib-0063",
+"section": "VA",
+"chapter": "va-fib",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the pair of words that best fills the blanks.</p><p>The city's population is _______, and its roads are _______ crowded.</p>",
+"options": [
+"rising, rarely",
+"falling, very",
+"shrinking, more",
+"growing, increasingly",
+"stable, less"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "va-pj-0001",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> This steady flow has changed the character of several neighbourhoods.<br><b>B.</b> As a result, many older residents have moved to quieter suburbs.<br><b>C.</b> Every year, thousands of students move to Pune for higher education.<br><b>D.</b> Areas near the colleges are now full of hostels, cafes and coaching centres.<br><b>E.</b> Rents in these areas have risen faster than in the rest of the city.</p>",
+"options": [
+"CADEB",
+"ACBED",
+"ECDAB",
+"DACEB",
+"DECAB"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0002",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Only then should possible solutions be compared.<br><b>B.</b> A vague problem leads to vague solutions that rarely work.<br><b>C.</b> The first step in solving any problem is to define it clearly.<br><b>D.</b> Once the problem is defined, the causes can be listed and examined.<br><b>E.</b> The best solution is the one that removes the main cause at a reasonable cost.</p>",
+"options": [
+"DBCAE",
+"CBDEA",
+"CBDAE",
+"ABDCE",
+"CAEBD"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0003",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> When a bee finds a rich source of nectar, it returns to the hive.<br><b>B.</b> The length of the waggle tells the others how far away the flowers are.<br><b>C.</b> Honeybees communicate through a remarkable dance.<br><b>D.</b> There it performs a waggle dance in front of the other bees.<br><b>E.</b> The angle of the dance shows the direction of the flowers relative to the sun.</p>",
+"options": [
+"BDAEC",
+"CEDAB",
+"CBDEA",
+"ACDEB",
+"CADEB"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0004",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Mobile banking has spread rapidly in rural India.<br><b>B.</b> However, low awareness of online fraud remains a serious concern.<br><b>C.</b> This has made it easier for families to receive money from relatives working in cities.<br><b>D.</b> Now they can send and receive money from their phones in seconds.<br><b>E.</b> Earlier, villagers often had to travel long distances to reach a bank branch.</p>",
+"options": [
+"ABDEC",
+"EACDB",
+"DEACB",
+"AEDCB",
+"BEDCA"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0005",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Nearly half of the country's farmland depends on rain rather than irrigation.<br><b>B.</b> This is why economists track the monsoon as closely as farmers do.<br><b>C.</b> A delayed or weak monsoon therefore hurts crop output directly.<br><b>D.</b> The monsoon is the lifeline of Indian agriculture.<br><b>E.</b> Lower output pushes up food prices across the country.</p>",
+"options": [
+"EADCB",
+"DCAEB",
+"DACEB",
+"DECAB",
+"DABEC"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0006",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Reading regularly improves more than just vocabulary.<br><b>B.</b> It trains the mind to stay focused on one task for a long time.<br><b>C.</b> Students who read for pleasure often find it easier to study for exams.<br><b>D.</b> This ability is becoming rare in an age of constant notifications.<br><b>E.</b> So a daily reading habit is one of the best investments a student can make.</p>",
+"options": [
+"CBDAE",
+"ABECD",
+"ABDCE",
+"ABCDE",
+"DBACE"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0007",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Sales were slow at first because buyers worried about charging.<br><b>B.</b> The company now plans to export scooters to Southeast Asia.<br><b>C.</b> Within two years, sales had tripled.<br><b>D.</b> To solve this, the company set up charging points at petrol pumps.<br><b>E.</b> The company launched its first electric scooter in 2019.</p>",
+"options": [
+"CADEB",
+"EADBC",
+"ECDAB",
+"EADCB",
+"EABCD"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0008",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Getting enough rest is therefore not a luxury but a necessity.<br><b>B.</b> Sleep is often the first thing people sacrifice when they are busy.<br><b>C.</b> Over time, poor sleep is linked to heart disease and diabetes.<br><b>D.</b> Yet research shows that lack of sleep harms memory and judgement.<br><b>E.</b> Tired people also make more mistakes at work and on the road.</p>",
+"options": [
+"DBEAC",
+"DCEBA",
+"BDECA",
+"ECBDA",
+"DBECA"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0009",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> They argue that better public transport is a more lasting solution.<br><b>B.</b> But new roads often fill up with even more vehicles within a few years.<br><b>C.</b> The obvious answer seems to be building more roads.<br><b>D.</b> Experts call this effect induced demand.<br><b>E.</b> Traffic jams cost Indian cities billions of rupees every year.</p>",
+"options": [
+"ECBDA",
+"ECDBA",
+"ECADB",
+"BECDA",
+"CEBDA"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0010",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Today its ruins are a UNESCO World Heritage Site visited by thousands.<br><b>B.</b> In 1565 the empire was defeated and the city was plundered.<br><b>C.</b> The ancient city of Hampi was once the capital of the Vijayanagara Empire.<br><b>D.</b> Foreign travellers wrote with wonder about its markets and temples.<br><b>E.</b> At its peak in the sixteenth century, it was one of the richest cities in the world.</p>",
+"options": [
+"DEABC",
+"CEDBA",
+"CBDEA",
+"BADCE",
+"CEDAB"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0011",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> In fact, a budget gives freedom by showing where money actually goes.<br><b>B.</b> The money saved can then go towards goals that really matter.<br><b>C.</b> With that knowledge, wasteful spending can be cut without much pain.<br><b>D.</b> Many people avoid making one because it seems restrictive.<br><b>E.</b> A budget is simply a plan for how money will be spent.</p>",
+"options": [
+"EDACB",
+"AEDCB",
+"BADCE",
+"BDACE",
+"ECADB"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0012",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Cutting single-use plastic is therefore an urgent priority.<br><b>B.</b> Turtles and seabirds often mistake plastic bags for food.<br><b>C.</b> Every year, millions of tonnes of plastic enter the oceans.<br><b>D.</b> Plastic waste has become one of the biggest threats to marine life.<br><b>E.</b> Swallowing plastic can block their digestive systems and kill them.</p>",
+"options": [
+"ECBDA",
+"BCDEA",
+"DBCEA",
+"DCBEA",
+"DCEAB"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0013",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Practising common questions with a friend can reduce this uncertainty.<br><b>B.</b> Well-prepared candidates usually appear calmer and more confident.<br><b>C.</b> Interviews are stressful for most candidates.<br><b>D.</b> It also helps candidates notice nervous habits they were unaware of.<br><b>E.</b> Much of this stress comes from not knowing what to expect.</p>",
+"options": [
+"DEACB",
+"CEADB",
+"DCAEB",
+"CEABD",
+"ECADB"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0014",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Tea was introduced to large-scale cultivation in India by the British.<br><b>B.</b> Assam was found to have native tea plants growing in the wild.<br><b>C.</b> Plantations were set up there in the 1830s.<br><b>D.</b> Within decades, India had become one of the world's largest tea producers.<br><b>E.</b> They wanted to break China's monopoly over the tea trade.</p>",
+"options": [
+"ABECD",
+"BCAED",
+"CEABD",
+"AEBCD",
+"EBACD"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0015",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Many of them have now started selling online themselves.<br><b>B.</b> Customers can compare prices across many sellers in minutes.<br><b>C.</b> Online shopping has changed how people buy everyday goods.<br><b>D.</b> Small retailers, however, often cannot match these discounts.<br><b>E.</b> This has forced shops to offer better deals to stay competitive.</p>",
+"options": [
+"CBEDA",
+"EBCDA",
+"ABEDC",
+"CDEBA",
+"CBDEA"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0016",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> The speaker can then choose examples that the audience will relate to.<br><b>B.</b> It begins with understanding who the audience is.<br><b>C.</b> A good presentation begins long before the speaker reaches the stage.<br><b>D.</b> Finally, rehearsal turns a good plan into a smooth delivery.<br><b>E.</b> Slides should support the message, not repeat every word.</p>",
+"options": [
+"CBDEA",
+"CBADE",
+"DBAEC",
+"CBAED",
+"ABECD"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0017",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> That year, a solar micro-grid was installed with help from a local NGO.<br><b>B.</b> The village had no electricity until 2015.<br><b>C.</b> The success led neighbouring villages to ask for similar grids.<br><b>D.</b> Small shops began to stay open in the evening, raising their income.<br><b>E.</b> For the first time, children could study after sunset.</p>",
+"options": [
+"BEADC",
+"BAEDC",
+"BAECD",
+"BADCE",
+"CBEDA"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0018",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> To protect themselves, many invest in assets that grow faster than prices.<br><b>B.</b> Understanding inflation is thus the first lesson in personal finance.<br><b>C.</b> When prices rise, each rupee buys fewer goods than before.<br><b>D.</b> People who keep all their savings in cash therefore become poorer every year.<br><b>E.</b> Inflation means that prices rise over time.</p>",
+"options": [
+"BADCE",
+"ECADB",
+"ECDAB",
+"EDCAB",
+"EADCB"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0019",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> During hibernation, their body temperature falls sharply.<br><b>B.</b> This allows them to use very little energy for months.<br><b>C.</b> They live on fat stored during the summer and autumn.<br><b>D.</b> Their heartbeat and breathing also slow down.<br><b>E.</b> Some animals survive the winter by hibernating.</p>",
+"options": [
+"BADEC",
+"EADBC",
+"DAEBC",
+"EDACB",
+"EACBD"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0020",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Panels use them to see how candidates think and interact.<br><b>B.</b> Listening to others and building on their ideas is equally valued.<br><b>C.</b> Group discussions are a common part of MBA selection.<br><b>D.</b> Speaking first can help, but only if the point made is sensible.<br><b>E.</b> Candidates who dominate without listening often score poorly.</p>",
+"options": [
+"CDBAE",
+"CAEBD",
+"DACBE",
+"CEDBA",
+"CADBE"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0021",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> The printing press was invented in Europe in the fifteenth century.<br><b>B.</b> Hand copying was slow, so books were rare and expensive.<br><b>C.</b> As books became cheaper, literacy spread across the continent.<br><b>D.</b> Before that, books had to be copied by hand.<br><b>E.</b> The press made it possible to produce hundreds of copies quickly.</p>",
+"options": [
+"ADBEC",
+"EDCAB",
+"DCBEA",
+"AEBDC",
+"BEADC"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0022",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Lakes that once supplied water have been built over.<br><b>B.</b> Groundwater is being pumped out faster than rain can refill it.<br><b>C.</b> Rainwater harvesting is one simple way cities can respond.<br><b>D.</b> Water scarcity is no longer a problem only of deserts.<br><b>E.</b> Many fast-growing cities now face severe shortages in summer.</p>",
+"options": [
+"DEBCA",
+"CEDAB",
+"BCDAE",
+"DEBAC",
+"CEBDA"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0023",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Within a year the new app had a million downloads.<br><b>B.</b> Their first product, a budgeting app, attracted few users.<br><b>C.</b> So they rebuilt the app around that feature alone.<br><b>D.</b> The startup began in a small garage with two founders.<br><b>E.</b> They noticed that users mostly liked one small feature, the bill reminder.</p>",
+"options": [
+"DCABE",
+"CBEDA",
+"DBECA",
+"DBCEA",
+"BEDCA"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0024",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Volcanoes are often seen only as agents of destruction.<br><b>B.</b> However, volcanic ash produces some of the most fertile soils on earth.<br><b>C.</b> They accept the risk in exchange for rich harvests.<br><b>D.</b> Modern monitoring helps them get warning before major eruptions.<br><b>E.</b> This is why farming communities settle on the slopes of active volcanoes.</p>",
+"options": [
+"ABCED",
+"DBECA",
+"EDACB",
+"BAECD",
+"ABECD"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0025",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Over a day, these small losses add up to a large drop in productivity.<br><b>B.</b> Each switch costs a little time and attention.<br><b>C.</b> Studies suggest the opposite is true.<br><b>D.</b> Most people believe that multitasking saves time.<br><b>E.</b> The brain does not really do two tasks at once; it switches between them.</p>",
+"options": [
+"DAEBC",
+"CDEBA",
+"DCEBA",
+"ABECD",
+"DCABE"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0026",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> Today India is the financial centre of world cricket.<br><b>B.</b> Cricket came to India with British sailors and soldiers.<br><b>C.</b> The Parsi community of Bombay was among the first Indian groups to take it up.<br><b>D.</b> At first it was played mainly by the British in cantonments.<br><b>E.</b> By the early twentieth century, Indian teams were touring England.</p>",
+"options": [
+"BECDA",
+"ADCBE",
+"BDCAE",
+"BDCEA",
+"BDAEC"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0027",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> So savers should compare the post-tax return with other options.<br><b>B.</b> The money, however, cannot usually be withdrawn early without a penalty.<br><b>C.</b> Also, the interest earned is fully taxable for most people.<br><b>D.</b> Fixed deposits are popular among cautious savers.<br><b>E.</b> They offer a guaranteed rate of interest for a fixed period.</p>",
+"options": [
+"DEBCA",
+"CEBDA",
+"DCAEB",
+"AECBD",
+"EDBAC"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0028",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> This is why fire lines are cleared well before the dry season.<br><b>B.</b> These embers start new fires in places firefighters have not reached.<br><b>C.</b> Dry leaves and grass act as fuel that catches fire easily.<br><b>D.</b> Strong winds carry burning embers far ahead of the main fire.<br><b>E.</b> A forest fire can spread with frightening speed.</p>",
+"options": [
+"ACDEB",
+"ECABD",
+"BCDEA",
+"EADBC",
+"ECDBA"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0029",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> He realised the mould produced a substance that could fight infection.<br><b>B.</b> Penicillin is perhaps the most famous example.<br><b>C.</b> Many great inventions were discovered by accident.<br><b>D.</b> That accidental observation went on to save millions of lives.<br><b>E.</b> Alexander Fleming noticed that mould had killed bacteria in a dish he had left out.</p>",
+"options": [
+"CDEBA",
+"DBEAC",
+"ABECD",
+"BDEAC",
+"CBEAD"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pj-0030",
+"section": "VA",
+"chapter": "va-pj",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The sentences below, when arranged properly, form a coherent paragraph. Choose the most logical order.</p><p><b>A.</b> A city's footpaths say a lot about its priorities.<br><b>B.</b> Pedestrians are then forced to walk on the road beside fast traffic.<br><b>C.</b> This makes walking both unpleasant and dangerous.<br><b>D.</b> In many Indian cities, footpaths are broken, narrow or occupied by vendors.<br><b>E.</b> Better footpaths would encourage more people to walk short distances.</p>",
+"options": [
+"ADCBE",
+"AEBCD",
+"ADECB",
+"EDACB",
+"ADBCE"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0001",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Many companies now allow employees to work from home for part of the week. Employees save hours of commuting, and companies save on office space. However, some managers worry that teamwork and new ideas suffer when people rarely meet. _______</p>",
+"options": [
+"Commuting in large cities has become much easier in recent years.",
+"Therefore, all offices should be closed permanently.",
+"The challenge, therefore, is to find a balance that keeps both the savings and the collaboration.",
+"Office space has become cheaper than ever before.",
+"Managers are usually against all forms of change."
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0002",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Indian farmers often sell their crops immediately after harvest, when prices are lowest. They do this because they need cash to repay loans and buy inputs for the next season. If they had access to proper storage and short-term credit, _______</p>",
+"options": [
+"loans would no longer be needed by anyone.",
+"they could wait and sell when prices recover.",
+"they would stop farming altogether.",
+"they would sell their land to traders.",
+"prices would fall even further at harvest time."
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0003",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>A healthy diet is not only about eating less. It is also about eating the right mix of foods. Fruits, vegetables, whole grains and proteins each provide different nutrients that the body needs. _______</p>",
+"options": [
+"Cutting out entire food groups can therefore do more harm than good.",
+"Fruits are more expensive than vegetables in most cities.",
+"Eating less is the only way to stay healthy.",
+"Most people do not like vegetables.",
+"Proteins are found only in meat."
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0004",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>The city introduced a congestion charge for cars entering the busiest central area during peak hours. Within six months, traffic in the zone fell by a fifth and bus journeys became faster. Shopkeepers had feared a loss of customers, _______</p>",
+"options": [
+"and buses were removed from the area.",
+"but sales in the area actually rose as more people came by bus and on foot.",
+"because cars are the only way to reach shops.",
+"so the charge was doubled immediately.",
+"and the city decided to build more parking."
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0005",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Coral reefs cover less than one per cent of the ocean floor. Yet they support about a quarter of all marine species. Rising sea temperatures cause corals to expel the algae that feed them, a process called bleaching. _______</p>",
+"options": [
+"Most marine species live on land.",
+"Coral reefs are found only in cold waters.",
+"Bleaching is a technique used to clean coral for jewellery.",
+"If high temperatures persist, the bleached corals die, and the life they support disappears with them.",
+"Algae are harmful to all forms of life."
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0006",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Learning a new language as an adult is often thought to be very difficult. Children seem to pick up languages effortlessly. However, adults have advantages too: they can understand grammar rules and use study techniques deliberately. _______</p>",
+"options": [
+"Language learning ends at the age of twelve.",
+"Children should therefore never learn languages.",
+"Most adults speak only one language.",
+"Grammar rules are useless for learning a language.",
+"With consistent practice, adults can therefore become quite fluent."
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0007",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>The new highway cut the travel time between the two cities from six hours to three. Trucks could now deliver goods faster, and businesses along the route expanded. But villages bypassed by the highway lost the roadside trade that had sustained them. _______</p>",
+"options": [
+"Thus, the same road brought prosperity to some and hardship to others.",
+"The highway was closed soon after it was built.",
+"Trucks are banned on most highways in India.",
+"Travel times between cities have increased everywhere.",
+"Villages generally prefer to be far from trade."
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0008",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Some people believe that talent alone decides success. Studies of top performers, however, show that most of them practised deliberately for thousands of hours. They sought feedback, focused on weaknesses and kept raising their targets. _______</p>",
+"options": [
+"Success depends only on luck.",
+"Talent is easy to measure in childhood.",
+"Feedback is harmful to top performers.",
+"Talent may give a head start, but sustained practice decides how far one goes.",
+"Top performers never practise."
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0009",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Online reviews strongly influence what people buy. A product with hundreds of positive reviews feels safer than one with none. Unfortunately, some sellers pay for fake reviews to boost their ratings. _______</p>",
+"options": [
+"Sellers are not allowed to sell online.",
+"All online reviews are fake.",
+"Products with no reviews are always better.",
+"Reviews have no effect on sales.",
+"Buyers should therefore read reviews critically rather than trust the star rating alone."
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0010",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>The Western Ghats receive heavy rainfall during the monsoon. Their forests act like a sponge, soaking up water and releasing it slowly into rivers. When these forests are cut, _______</p>",
+"options": [
+"the soil becomes more fertile.",
+"rainfall in the region doubles.",
+"the monsoon stops reaching India.",
+"rainwater rushes off the slopes, causing floods in the monsoon and dry rivers in summer.",
+"rivers flow evenly through the year."
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0011",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>A study found that students who explained concepts to their classmates remembered them better than those who only reread their notes. Explaining forces the learner to organise ideas and spot gaps in understanding. _______</p>",
+"options": [
+"Teaching others is therefore one of the most effective ways to learn.",
+"Understanding has no link with memory.",
+"Students should avoid talking during study.",
+"Rereading notes is the best way to remember.",
+"Classmates usually dislike explanations."
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0012",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Small savings, made regularly, can grow into a large sum over time. This is because interest is earned not only on the original amount but also on the interest already added. _______</p>",
+"options": [
+"Large savings cannot be built from small amounts.",
+"Starting to save early, even in small amounts, therefore makes a big difference.",
+"Interest is never added to savings.",
+"Saving is useful only for rich people.",
+"Banks pay interest only once a year on the original sum."
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0013",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Museums used to be places where objects were kept behind glass with short labels. Visitors walked past quietly and left. Today many museums use interactive displays, audio guides and workshops. _______</p>",
+"options": [
+"Workshops are held only in schools.",
+"As a result, they attract more young visitors than before.",
+"Museums have therefore stopped displaying objects.",
+"Audio guides are banned in most museums.",
+"Young people do not visit museums at all."
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0014",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>In many offices, meetings take up a large part of the working week. Often, they have no clear agenda and end without decisions. Employees then have to stay late to finish their actual work. _______</p>",
+"options": [
+"Decisions should never be taken in meetings.",
+"Agendas make meetings unnecessary.",
+"Keeping meetings short and focused could save time for everyone.",
+"Employees prefer to stay late every day.",
+"Meetings should be made longer to cover more topics."
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0015",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Electric vehicles produce no exhaust fumes on the road. However, the electricity that charges them often comes from coal-fired power plants. _______</p>",
+"options": [
+"So their real environmental benefit depends on how clean the power supply is.",
+"Therefore, petrol cars are always cleaner.",
+"Coal-fired plants produce no pollution.",
+"Electricity is not needed to run electric vehicles.",
+"So electric vehicles cause more pollution than any other vehicle."
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0016",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>The Indian Railways carries more than twenty million passengers a day. For many families, it is the only affordable way to travel long distances. Any rise in fares therefore _______</p>",
+"options": [
+"reduces the number of trains to zero.",
+"has no impact on passengers.",
+"makes air travel cheaper.",
+"affects the budgets of millions of ordinary people.",
+"is welcomed by all travellers."
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0017",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Handwritten notes are slower to make than typed ones. But this slowness can be an advantage. Because students cannot write down every word, they must listen, summarise and choose what matters. _______</p>",
+"options": [
+"This deeper processing often leads to better understanding and recall.",
+"Listening is not needed to write notes.",
+"Summarising makes notes harder to understand.",
+"Typed notes are illegal in many colleges.",
+"Students should stop taking notes."
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0018",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Tigers in India were once hunted close to extinction. Strict laws, protected reserves and community programmes helped their numbers recover. Recent surveys show the population has more than doubled in two decades. _______</p>",
+"options": [
+"Tigers are therefore no longer found in India.",
+"Community programmes reduced tiger numbers.",
+"Yet loss of habitat outside reserves remains a threat to this success.",
+"Hunting tigers is now encouraged.",
+"Protected reserves have been closed."
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0019",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>Many people make New Year resolutions with great enthusiasm. By February, most of them have given up. One reason is that the goals are too vague, such as 'get fit' or 'read more'. _______</p>",
+"options": [
+"Vague goals are the easiest to achieve.",
+"People should never make resolutions.",
+"February is the best month to start new habits.",
+"Specific, measurable goals are far more likely to be kept.",
+"Enthusiasm always lasts the whole year."
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-pc-0020",
+"section": "VA",
+"chapter": "va-pc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best completes the paragraph.</p><p>The town's only cinema hall closed in 2010 as people switched to watching films at home. Last year, a group of young residents reopened it as a community space. It now hosts film screenings, plays and workshops. _______</p>",
+"options": [
+"The building was demolished soon after.",
+"Plays are not allowed in community spaces.",
+"The once-empty building has become the busiest place in town on weekends.",
+"Nobody in the town is interested in films.",
+"People stopped watching films altogether."
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+}
+]
+}

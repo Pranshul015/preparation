@@ -1,0 +1,1931 @@
+{
+"passages": [],
+"questions": [
+{
+"id": "va-gram-0001",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Neither the manager nor his assistants (A) / was present (B) / at the meeting (C) / held yesterday. (D)</b></p>",
+"options": [
+"(A) Neither the manager nor his assistants",
+"(B) was present",
+"(C) at the meeting",
+"(D) held yesterday.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0002",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Each of the students (A) / have submitted (B) / the assignment (C) / before the deadline. (D)</b></p>",
+"options": [
+"(A) Each of the students",
+"(B) have submitted",
+"(C) the assignment",
+"(D) before the deadline.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0003",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The committee has (A) / taken their (B) / decision after (C) / a long discussion. (D)</b></p>",
+"options": [
+"(A) The committee has",
+"(B) taken their",
+"(C) decision after",
+"(D) a long discussion.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0004",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>She is one of those women (A) / who has (B) / worked hard (C) / all their lives. (D)</b></p>",
+"options": [
+"(A) She is one of those women",
+"(B) who has",
+"(C) worked hard",
+"(D) all their lives.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0005",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I have been living (A) / in Pune (B) / since five years (C) / and I love it. (D)</b></p>",
+"options": [
+"(A) I have been living",
+"(B) in Pune",
+"(C) since five years",
+"(D) and I love it.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0006",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He did not know (A) / where was (B) / the station (C) / in that unfamiliar town. (D)</b></p>",
+"options": [
+"(A) He did not know",
+"(B) where was",
+"(C) the station",
+"(D) in that unfamiliar town.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0007",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The news (A) / are (B) / very encouraging (C) / for the investors. (D)</b></p>",
+"options": [
+"(A) The news",
+"(B) are",
+"(C) very encouraging",
+"(D) for the investors.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0008",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Mathematics (A) / is (B) / my favourite (C) / subjects. (D)</b></p>",
+"options": [
+"(A) Mathematics",
+"(B) is",
+"(C) my favourite",
+"(D) subjects.",
+"(E) No error"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0009",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>If I was you, (A) / I would (B) / accept the offer (C) / without delay. (D)</b></p>",
+"options": [
+"(A) If I was you,",
+"(B) I would",
+"(C) accept the offer",
+"(D) without delay.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0010",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He is senior (A) / than me (B) / by three years (C) / in the office. (D)</b></p>",
+"options": [
+"(A) He is senior",
+"(B) than me",
+"(C) by three years",
+"(D) in the office.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0011",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The furniture (A) / in this room (B) / are (C) / very old. (D)</b></p>",
+"options": [
+"(A) The furniture",
+"(B) in this room",
+"(C) are",
+"(D) very old.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0012",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Hardly had he reached (A) / the station (B) / than the train (C) / left. (D)</b></p>",
+"options": [
+"(A) Hardly had he reached",
+"(B) the station",
+"(C) than the train",
+"(D) left.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0013",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>No sooner did the bell ring (A) / when the students (B) / rushed out (C) / of the class. (D)</b></p>",
+"options": [
+"(A) No sooner did the bell ring",
+"(B) when the students",
+"(C) rushed out",
+"(D) of the class.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0014",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>One should do (A) / his duty (B) / sincerely (C) / at all times. (D)</b></p>",
+"options": [
+"(A) One should do",
+"(B) his duty",
+"(C) sincerely",
+"(D) at all times.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0015",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The police has (A) / arrested (B) / the thief (C) / who stole the car. (D)</b></p>",
+"options": [
+"(A) The police has",
+"(B) arrested",
+"(C) the thief",
+"(D) who stole the car.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0016",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He prefers tea (A) / than coffee (B) / in the morning (C) / and evening. (D)</b></p>",
+"options": [
+"(A) He prefers tea",
+"(B) than coffee",
+"(C) in the morning",
+"(D) and evening.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0017",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Despite of (A) / the heavy rain, (B) / the match (C) / was completed. (D)</b></p>",
+"options": [
+"(A) Despite of",
+"(B) the heavy rain,",
+"(C) the match",
+"(D) was completed.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0018",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>She has returned (A) / from London (B) / last week (C) / with her family. (D)</b></p>",
+"options": [
+"(A) She has returned",
+"(B) from London",
+"(C) last week",
+"(D) with her family.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0019",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The book which (A) / you gave me (B) / is very interesting (C) / to read. (D)</b></p>",
+"options": [
+"(A) The book which",
+"(B) you gave me",
+"(C) is very interesting",
+"(D) to read.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0020",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Ten kilometres (A) / are (B) / a long distance (C) / to walk. (D)</b></p>",
+"options": [
+"(A) Ten kilometres",
+"(B) are",
+"(C) a long distance",
+"(D) to walk.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0021",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Bread and butter (A) / are (B) / my usual (C) / breakfast. (D)</b></p>",
+"options": [
+"(A) Bread and butter",
+"(B) are",
+"(C) my usual",
+"(D) breakfast.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0022",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He asked me (A) / that why (B) / I was late (C) / for the class. (D)</b></p>",
+"options": [
+"(A) He asked me",
+"(B) that why",
+"(C) I was late",
+"(D) for the class.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0023",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I am looking forward (A) / to meet you (B) / at the conference (C) / next month. (D)</b></p>",
+"options": [
+"(A) I am looking forward",
+"(B) to meet you",
+"(C) at the conference",
+"(D) next month.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0024",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The teacher, along with (A) / her students, (B) / were going (C) / on a picnic. (D)</b></p>",
+"options": [
+"(A) The teacher, along with",
+"(B) her students,",
+"(C) were going",
+"(D) on a picnic.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0025",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Unless you do not work hard, (A) / you will not (B) / pass (C) / the examination. (D)</b></p>",
+"options": [
+"(A) Unless you do not work hard,",
+"(B) you will not",
+"(C) pass",
+"(D) the examination.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0026",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The scenery (A) / of Kashmir (B) / are (C) / beautiful. (D)</b></p>",
+"options": [
+"(A) The scenery",
+"(B) of Kashmir",
+"(C) are",
+"(D) beautiful.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0027",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>We discussed about (A) / the problem (B) / for hours (C) / but found no solution. (D)</b></p>",
+"options": [
+"(A) We discussed about",
+"(B) the problem",
+"(C) for hours",
+"(D) but found no solution.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0028",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>She is (A) / more cleverer (B) / than her (C) / elder sister. (D)</b></p>",
+"options": [
+"(A) She is",
+"(B) more cleverer",
+"(C) than her",
+"(D) elder sister.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0029",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I will call you (A) / after I will reach (B) / home (C) / tonight. (D)</b></p>",
+"options": [
+"(A) I will call you",
+"(B) after I will reach",
+"(C) home",
+"(D) tonight.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0030",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Many a student (A) / have (B) / passed (C) / this test. (D)</b></p>",
+"options": [
+"(A) Many a student",
+"(B) have",
+"(C) passed",
+"(D) this test.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0031",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The cattle (A) / is grazing (B) / in the (C) / field. (D)</b></p>",
+"options": [
+"(A) The cattle",
+"(B) is grazing",
+"(C) in the",
+"(D) field.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0032",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He has not (A) / completed (B) / his work (C) / yet. (D)</b></p>",
+"options": [
+"(A) He has not",
+"(B) completed",
+"(C) his work",
+"(D) yet.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0033",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Scarcely had I (A) / left home (B) / when it (C) / started raining. (D)</b></p>",
+"options": [
+"(A) Scarcely had I",
+"(B) left home",
+"(C) when it",
+"(D) started raining.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0034",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The jury (A) / were divided (B) / in their (C) / opinions. (D)</b></p>",
+"options": [
+"(A) The jury",
+"(B) were divided",
+"(C) in their",
+"(D) opinions.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0035",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Every boy and girl (A) / were given (B) / a gift (C) / at the party. (D)</b></p>",
+"options": [
+"(A) Every boy and girl",
+"(B) were given",
+"(C) a gift",
+"(D) at the party.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0036",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He insisted to go (A) / to the market (B) / despite (C) / the storm. (D)</b></p>",
+"options": [
+"(A) He insisted to go",
+"(B) to the market",
+"(C) despite",
+"(D) the storm.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0037",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Please return back (A) / the book (B) / to the library (C) / by Monday. (D)</b></p>",
+"options": [
+"(A) Please return back",
+"(B) the book",
+"(C) to the library",
+"(D) by Monday.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0038",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Either you (A) / or he (B) / are responsible (C) / for this loss. (D)</b></p>",
+"options": [
+"(A) Either you",
+"(B) or he",
+"(C) are responsible",
+"(D) for this loss.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0039",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The quality of (A) / these mangoes (B) / are (C) / not good. (D)</b></p>",
+"options": [
+"(A) The quality of",
+"(B) these mangoes",
+"(C) are",
+"(D) not good.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0040",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>My friend and guide (A) / have (B) / come (C) / to meet me. (D)</b></p>",
+"options": [
+"(A) My friend and guide",
+"(B) have",
+"(C) come",
+"(D) to meet me.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0041",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I have seen (A) / him (B) / yesterday (C) / in the market. (D)</b></p>",
+"options": [
+"(A) I have seen",
+"(B) him",
+"(C) yesterday",
+"(D) in the market.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0042",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>She sings (A) / very good (B) / at every (C) / function. (D)</b></p>",
+"options": [
+"(A) She sings",
+"(B) very good",
+"(C) at every",
+"(D) function.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0043",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He was angry (A) / on me (B) / for coming (C) / late. (D)</b></p>",
+"options": [
+"(A) He was angry",
+"(B) on me",
+"(C) for coming",
+"(D) late.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0044",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The number of (A) / accidents (B) / are increasing (C) / every year. (D)</b></p>",
+"options": [
+"(A) The number of",
+"(B) accidents",
+"(C) are increasing",
+"(D) every year.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0045",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>A number of (A) / students (B) / was absent (C) / today. (D)</b></p>",
+"options": [
+"(A) A number of",
+"(B) students",
+"(C) was absent",
+"(D) today.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0046",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Let you and I (A) / go (B) / to the cinema (C) / tonight. (D)</b></p>",
+"options": [
+"(A) Let you and I",
+"(B) go",
+"(C) to the cinema",
+"(D) tonight.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0047",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The poor (A) / is (B) / often (C) / neglected. (D)</b></p>",
+"options": [
+"(A) The poor",
+"(B) is",
+"(C) often",
+"(D) neglected.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0048",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I wish I (A) / was (B) / a bird (C) / flying in the sky. (D)</b></p>",
+"options": [
+"(A) I wish I",
+"(B) was",
+"(C) a bird",
+"(D) flying in the sky.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0049",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He gave me (A) / an advice (B) / that changed (C) / my life. (D)</b></p>",
+"options": [
+"(A) He gave me",
+"(B) an advice",
+"(C) that changed",
+"(D) my life.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0050",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The doctor advised him (A) / to give up (B) / smoking (C) / at once. (D)</b></p>",
+"options": [
+"(A) The doctor advised him",
+"(B) to give up",
+"(C) smoking",
+"(D) at once.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0051",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Mumbai is (A) / bigger than (B) / any city (C) / in Maharashtra. (D)</b></p>",
+"options": [
+"(A) Mumbai is",
+"(B) bigger than",
+"(C) any city",
+"(D) in Maharashtra.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0052",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>She cut (A) / a sorry figure (B) / before (C) / her friends. (D)</b></p>",
+"options": [
+"(A) She cut",
+"(B) a sorry figure",
+"(C) before",
+"(D) her friends.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0053",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He is (A) / the most tallest (B) / boy (C) / in the class. (D)</b></p>",
+"options": [
+"(A) He is",
+"(B) the most tallest",
+"(C) boy",
+"(D) in the class.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0054",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I don't know (A) / how to swim (B) / and so (C) / does my brother. (D)</b></p>",
+"options": [
+"(A) I don't know",
+"(B) how to swim",
+"(C) and so",
+"(D) does my brother.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0055",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Whom do you think (A) / is (B) / the best candidate (C) / for the job? (D)</b></p>",
+"options": [
+"(A) Whom do you think",
+"(B) is",
+"(C) the best candidate",
+"(D) for the job?",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0056",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Besides being (A) / a doctor, (B) / he is (C) / a writer also. (D)</b></p>",
+"options": [
+"(A) Besides being",
+"(B) a doctor,",
+"(C) he is",
+"(D) a writer also.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0057",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The house is (A) / built (B) / of bricks (C) / and stones. (D)</b></p>",
+"options": [
+"(A) The house is",
+"(B) built",
+"(C) of bricks",
+"(D) and stones.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0058",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Though he worked hard (A) / but he (B) / could not (C) / succeed. (D)</b></p>",
+"options": [
+"(A) Though he worked hard",
+"(B) but he",
+"(C) could not",
+"(D) succeed.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0059",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>It is high time (A) / we leave (B) / for (C) / the airport. (D)</b></p>",
+"options": [
+"(A) It is high time",
+"(B) we leave",
+"(C) for",
+"(D) the airport.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0060",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I am used (A) / to work (B) / late (C) / at night. (D)</b></p>",
+"options": [
+"(A) I am used",
+"(B) to work",
+"(C) late",
+"(D) at night.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0061",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The children (A) / was playing (B) / in the (C) / park. (D)</b></p>",
+"options": [
+"(A) The children",
+"(B) was playing",
+"(C) in the",
+"(D) park.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0062",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>She don't (A) / like (B) / spicy (C) / food. (D)</b></p>",
+"options": [
+"(A) She don't",
+"(B) like",
+"(C) spicy",
+"(D) food.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0063",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>They have (A) / been married (B) / since (C) / twenty years. (D)</b></p>",
+"options": [
+"(A) They have",
+"(B) been married",
+"(C) since",
+"(D) twenty years.",
+"(E) No error"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0064",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He is good (A) / in (B) / mathematics (C) / and science. (D)</b></p>",
+"options": [
+"(A) He is good",
+"(B) in",
+"(C) mathematics",
+"(D) and science.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0065",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I have bought (A) / three dozens (B) / of eggs (C) / from the shop. (D)</b></p>",
+"options": [
+"(A) I have bought",
+"(B) three dozens",
+"(C) of eggs",
+"(D) from the shop.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0066",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He denied (A) / to have (B) / taken (C) / the money. (D)</b></p>",
+"options": [
+"(A) He denied",
+"(B) to have",
+"(C) taken",
+"(D) the money.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0067",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The boy (A) / who's bag (B) / was stolen (C) / complained to the teacher. (D)</b></p>",
+"options": [
+"(A) The boy",
+"(B) who's bag",
+"(C) was stolen",
+"(D) complained to the teacher.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0068",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I object (A) / to be (B) / treated (C) / like this. (D)</b></p>",
+"options": [
+"(A) I object",
+"(B) to be",
+"(C) treated",
+"(D) like this.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0069",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The sum and substance (A) / of his speech (B) / were (C) / clear to everyone. (D)</b></p>",
+"options": [
+"(A) The sum and substance",
+"(B) of his speech",
+"(C) were",
+"(D) clear to everyone.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0070",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>He told (A) / that he (B) / would come (C) / tomorrow. (D)</b></p>",
+"options": [
+"(A) He told",
+"(B) that he",
+"(C) would come",
+"(D) tomorrow.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0071",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The lion (A) / is (B) / a king (C) / of the jungle. (D)</b></p>",
+"options": [
+"(A) The lion",
+"(B) is",
+"(C) a king",
+"(D) of the jungle.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0072",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>She is fond (A) / about (B) / reading (C) / novels. (D)</b></p>",
+"options": [
+"(A) She is fond",
+"(B) about",
+"(C) reading",
+"(D) novels.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0073",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>Your's (A) / sincerely, (B) / Ravi (C) / Kumar. (D)</b></p>",
+"options": [
+"(A) Your's",
+"(B) sincerely,",
+"(C) Ravi",
+"(D) Kumar.",
+"(E) No error"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0074",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>We should (A) / always (B) / obey to (C) / our parents. (D)</b></p>",
+"options": [
+"(A) We should",
+"(B) always",
+"(C) obey to",
+"(D) our parents.",
+"(E) No error"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0075",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The train (A) / had already left (B) / when (C) / we reached the station. (D)</b></p>",
+"options": [
+"(A) The train",
+"(B) had already left",
+"(C) when",
+"(D) we reached the station.",
+"(E) No error"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0076",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>I have (A) / lesser (B) / money (C) / than you. (D)</b></p>",
+"options": [
+"(A) I have",
+"(B) lesser",
+"(C) money",
+"(D) than you.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0077",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. If there is no error, choose 'No error'.</p><p><b>The work (A) / has been (B) / completed (C) / yesterday. (D)</b></p>",
+"options": [
+"(A) The work",
+"(B) has been",
+"(C) completed",
+"(D) yesterday.",
+"(E) No error"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0078",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>He is <b>junior than me</b> in service.</p>",
+"options": [
+"junior from me",
+"junior to me",
+"junior with me",
+"more junior than me",
+"No improvement"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0079",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>The meeting <b>was put off to</b> next week because the chairman was ill.</p>",
+"options": [
+"was put on to",
+"was put in to",
+"was postponed to",
+"was put off for",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0080",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>She <b>did not went</b> to school yesterday.</p>",
+"options": [
+"had not went",
+"not went",
+"did not go",
+"does not went",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0081",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>I <b>am knowing</b> him for ten years.</p>",
+"options": [
+"knew",
+"had been know",
+"was knowing",
+"have known",
+"No improvement"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0082",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>If he <b>would have worked</b> harder, he would have passed.</p>",
+"options": [
+"has worked",
+"worked",
+"would work",
+"had worked",
+"No improvement"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0083",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>The manager <b>is having</b> two cars.</p>",
+"options": [
+"is had",
+"have",
+"has",
+"having",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0084",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>I prefer walking <b>than driving</b> on Sundays.</p>",
+"options": [
+"than to drive",
+"then driving",
+"to driving",
+"over driving",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0085",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>He <b>has went</b> home early today.</p>",
+"options": [
+"has go",
+"had went",
+"have gone",
+"has gone",
+"No improvement"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0086",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>Not only she sings <b>but also she dances</b> well.</p>",
+"options": [
+"she also dances",
+"but dances also",
+"but she also dancing",
+"and also dances",
+"No improvement"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0087",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>The reason for his absence <b>is because</b> he was ill.</p>",
+"options": [
+"is due to",
+"was because",
+"is that",
+"being that",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0088",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>She made him <b>to clean</b> the room.</p>",
+"options": [
+"for cleaning",
+"clean",
+"cleaned",
+"cleaning",
+"No improvement"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0089",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>We <b>have reached</b> the station before the train arrived.</p>",
+"options": [
+"are reaching",
+"have been reached",
+"had reached",
+"reached already",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0090",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>I <b>would rather to stay</b> at home tonight.</p>",
+"options": [
+"would rather staying",
+"would rather stay",
+"would rather be stay",
+"would rather stayed",
+"No improvement"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0091",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>He is so honest <b>that he will never tell</b> a lie.</p>",
+"options": [
+"that he will never tell itself",
+"that he never will telling",
+"so he will never tell",
+"that never he will tell",
+"No improvement"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0092",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>Hardly <b>he had entered</b> the room when the lights went out.</p>",
+"options": [
+"did he entered",
+"he entered",
+"had he entered",
+"has he entered",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0093",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>The workers <b>demanded for</b> higher wages.</p>",
+"options": [
+"demanded about",
+"demanded to",
+"demand of",
+"demanded",
+"No improvement"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0094",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>He <b>returned back</b> the money he had borrowed.</p>",
+"options": [
+"was returning back",
+"return back",
+"returned",
+"returned again",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0095",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>Each of the players <b>were given</b> a medal.</p>",
+"options": [
+"was given",
+"have given",
+"were giving",
+"are given",
+"No improvement"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0096",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>She was <b>too much tired</b> to walk any further.</p>",
+"options": [
+"very much tired",
+"tired too much",
+"too tired",
+"so much tired",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0097",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>The criminal <b>was hanged</b> at dawn.</p>",
+"options": [
+"had hung",
+"was hung",
+"was hanged itself",
+"hanged",
+"No improvement"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0098",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>I look forward <b>to hear</b> from you soon.</p>",
+"options": [
+"to hearing",
+"hearing",
+"for hear",
+"for hearing",
+"No improvement"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0099",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>They <b>discussed about</b> the plan for an hour.</p>",
+"options": [
+"discussed",
+"discussed on",
+"discussed over",
+"had discussed about",
+"No improvement"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0100",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>He has <b>less friends</b> than his brother.</p>",
+"options": [
+"little friends",
+"lesser friends",
+"fewer friends",
+"few friends",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0101",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>Unless you <b>don't apologise</b>, I will not speak to you.</p>",
+"options": [
+"not apologise",
+"do apologise not",
+"will apologise",
+"apologise",
+"No improvement"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0102",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>The furniture <b>were</b> arranged neatly.</p>",
+"options": [
+"was",
+"are",
+"being",
+"have been",
+"No improvement"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0103",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>She has been working here <b>since three months</b>.</p>",
+"options": [
+"in three months",
+"from three months",
+"for three months",
+"before three months",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0104",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>No sooner had he left <b>than</b> it began to rain.</p>",
+"options": [
+"before",
+"than itself",
+"when",
+"then",
+"No improvement"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0105",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>He is one of the best players <b>that has ever played</b> for India.</p>",
+"options": [
+"who has ever played",
+"that ever played",
+"that have ever played",
+"which has ever played",
+"No improvement"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0106",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>Neither of the two answers <b>are correct</b>.</p>",
+"options": [
+"have been correct",
+"were correct",
+"being correct",
+"is correct",
+"No improvement"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-gram-0107",
+"section": "VA",
+"chapter": "va-gram",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Which of the following phrases should replace the phrase in bold to make the sentence grammatically correct? If the sentence is correct as it is, choose 'No improvement'.</p><p>We must <b>cope up with</b> the new rules.</p>",
+"options": [
+"cope with",
+"cope on",
+"cope up",
+"cope against",
+"No improvement"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+}
+]
+}

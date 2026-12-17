@@ -2,6 +2,10 @@ import { requireSignIn } from "@/lib/auth";
 import TopNav from "@/components/TopNav";
 import ImportForm from "./ImportForm";
 import { CHAPTERS } from "@/lib/chapters";
+import LoadBank from "@/components/LoadBank";
+
+// Loading the question bank can take a while.
+export const maxDuration = 300;
 
 export default async function ImportPage() {
   await requireSignIn();
@@ -34,6 +38,9 @@ Answer: B
 End passage`}</pre>
         <p className="mut">Separate questions with a line containing only ---. The Chapter line stays in force until you write another. Questions after a Passage share it until a line that says End passage.</p>
         <ImportForm />
+        <h2>Built-in question bank</h2>
+        <p className="mut">When Claude adds new questions to the bank, press this after the new version is deployed. Questions you have already seen stay excluded.</p>
+        <LoadBank label="Update built-in bank" />
         <details>
           <summary>Chapter names you can use</summary>
           <ul className="cols">{CHAPTERS.map(([id, s, n]) => <li key={id}>{n} <span className="mut">({s})</span></li>)}</ul>

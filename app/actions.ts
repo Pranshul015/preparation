@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { endSession, passwordOk, requireSignIn, startSession } from "@/lib/auth";
 import { createTest, startTest, submitTest } from "@/lib/tests";
 import { CHAPTER_SECTION, type Section } from "@/lib/chapters";
+import { loadBank } from "@/lib/bank";
 
 export async function login(_: unknown, form: FormData) {
   if (!passwordOk(String(form.get("password") || ""))) return { error: "That password is not right." };
@@ -48,4 +49,14 @@ export async function finishTest(id: string) {
   await requireSignIn();
   await submitTest(id);
   redirect(`/test/${id}/result`);
+}
+
+export async function loadQuestionBank(_: unknown) {
+  await requireSignIn();
+  try {
+    const r = await loadBank();
+    return { ok: true, message: `Loaded ${r.questions} questions and ${r.passages} passages.` };
+  } catch (e) {
+    return { ok: false, message: e instanceof Error ? e.message : "Could not load the bank." };
+  }
 }

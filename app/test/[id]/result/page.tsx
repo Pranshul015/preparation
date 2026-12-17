@@ -21,7 +21,7 @@ export default async function ResultPage({ params }: { params: Promise<{ id: str
   if (r.test.status !== "submitted") redirect(`/test/${id}`);
   const { test, overall, sections, chapters, rows } = r;
   const usedMs = test.started_at && test.submitted_at ? new Date(test.submitted_at).getTime() - new Date(test.started_at).getTime() : overall.timeMs;
-  const maxMs = Math.max(1, ...rows.map((x) => x.timeMs));
+  const maxMs = Math.max(72_000, ...rows.map((x) => x.timeMs));
   const paceMs = 48_000;
 
   return (
@@ -87,7 +87,7 @@ export default async function ResultPage({ params }: { params: Promise<{ id: str
                       <rect x={i * 14 + 2} y={y(x.timeMs)} width={10} height={Math.max(1, h - 18 - y(x.timeMs))} className={"bar " + x.status} rx={1} />
                     </g>
                   ))}
-                  {paceMs < maxMs && <line x1={0} x2={w} y1={y(paceMs)} y2={y(paceMs)} className="pace" />}
+                  {<line x1={0} x2={w} y1={y(paceMs)} y2={y(paceMs)} className="pace" />}
                   <text x={2} y={h - 4} className="axis">Q{rs[0]?.qno}</text>
                   <text x={w - 2} y={h - 4} textAnchor="end" className="axis">Q{rs[rs.length - 1]?.qno}</text>
                 </svg>
@@ -102,7 +102,7 @@ export default async function ResultPage({ params }: { params: Promise<{ id: str
         </div>
 
         <h2>By chapter</h2>
-        <p className="mut">Weakest first.</p>
+        <p className="mut">Weakest first. Chapters you did not attempt are at the end.</p>
         <div className="scroll">
           <table className="tbl">
             <thead><tr><th>Chapter</th><th>Section</th><th>Questions</th><th>Attempted</th><th>Correct</th><th>Accuracy</th><th>Avg time</th></tr></thead>

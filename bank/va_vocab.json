@@ -1,0 +1,8393 @@
+{
+"passages": [],
+"questions": [
+{
+"id": "va-voc-0001",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ABATE</b>.</p>",
+"options": [
+"generous",
+"intensify",
+"rash",
+"sparing",
+"diminish"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0002",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ABATE</b>.</p>",
+"options": [
+"late",
+"prosperity",
+"diminish",
+"transparent",
+"intensify"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0003",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ABUNDANT</b>.</p>",
+"options": [
+"foolish",
+"steady",
+"deep",
+"plentiful",
+"scarce"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0004",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ABUNDANT</b>.</p>",
+"options": [
+"cowardly",
+"plentiful",
+"scarce",
+"native",
+"establish"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0005",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ACCELERATE</b>.</p>",
+"options": [
+"fickle",
+"weak",
+"haughty",
+"hasten",
+"retard"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0006",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ACCELERATE</b>.</p>",
+"options": [
+"unclear",
+"clear",
+"retard",
+"hasten",
+"careless"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0007",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ACQUIT</b>.</p>",
+"options": [
+"ideal",
+"exonerate",
+"denounce",
+"delicate",
+"convict"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0008",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ACQUIT</b>.</p>",
+"options": [
+"exonerate",
+"foolish",
+"foreign",
+"convict",
+"relieve"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0009",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ADAMANT</b>.</p>",
+"options": [
+"logical",
+"nadir",
+"flexible",
+"unyielding",
+"oppose"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0010",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ADAMANT</b>.</p>",
+"options": [
+"flexible",
+"consistent",
+"flimsy",
+"unyielding",
+"strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0011",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ADVERSITY</b>.</p>",
+"options": [
+"astute",
+"outdated",
+"kind",
+"misfortune",
+"prosperity"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0012",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ADVERSITY</b>.</p>",
+"options": [
+"prosperity",
+"reckless",
+"humble",
+"productive",
+"misfortune"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0013",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>AFFLUENT</b>.</p>",
+"options": [
+"wealthy",
+"suppress",
+"explicit",
+"destitute",
+"divided"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0014",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>AFFLUENT</b>.</p>",
+"options": [
+"reveal",
+"wealthy",
+"destitute",
+"irregular",
+"obvious"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0015",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ALLEVIATE</b>.</p>",
+"options": [
+"near",
+"relieve",
+"restrain",
+"rash",
+"aggravate"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0016",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ALLEVIATE</b>.</p>",
+"options": [
+"energetic",
+"naive",
+"aggravate",
+"relieve",
+"facilitate"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0017",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>AMBIGUOUS</b>.</p>",
+"options": [
+"explicit",
+"clumsy",
+"inconspicuous",
+"equivocal",
+"impending"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0018",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>AMBIGUOUS</b>.</p>",
+"options": [
+"apathetic",
+"benevolent",
+"reprimand",
+"explicit",
+"equivocal"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0019",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>AMIABLE</b>.</p>",
+"options": [
+"hostile",
+"constant",
+"friendly",
+"cheerful",
+"strong"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0020",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>AMIABLE</b>.</p>",
+"options": [
+"hostile",
+"friendly",
+"unclear",
+"distant",
+"overlook"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0021",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>AMPLE</b>.</p>",
+"options": [
+"everlasting",
+"modern",
+"genuine",
+"sufficient",
+"meagre"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0022",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>AMPLE</b>.</p>",
+"options": [
+"naive",
+"meagre",
+"sufficient",
+"noisy",
+"frivolous"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0023",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ANIMOSITY</b>.</p>",
+"options": [
+"goodwill",
+"diminish",
+"hostility",
+"cruelty",
+"calm"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0024",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ANIMOSITY</b>.</p>",
+"options": [
+"cautious",
+"boring",
+"hostility",
+"goodwill",
+"practical"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0025",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>APATHY</b>.</p>",
+"options": [
+"enthusiasm",
+"indifference",
+"sincerity",
+"boring",
+"late"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0026",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>APATHY</b>.</p>",
+"options": [
+"clear",
+"native",
+"loyal",
+"indifference",
+"enthusiasm"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0027",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ARDUOUS</b>.</p>",
+"options": [
+"careful",
+"provoke",
+"harmony",
+"strenuous",
+"effortless"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0028",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ARDUOUS</b>.</p>",
+"options": [
+"misconception",
+"scorn",
+"effortless",
+"strenuous",
+"useless"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0029",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ARROGANT</b>.</p>",
+"options": [
+"harmony",
+"tough",
+"humble",
+"haughty",
+"abundance"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0030",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ARROGANT</b>.</p>",
+"options": [
+"humble",
+"equivocal",
+"watchful",
+"daring",
+"haughty"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0031",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ASTUTE</b>.</p>",
+"options": [
+"nadir",
+"effortless",
+"shrewd",
+"overt",
+"naive"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0032",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ASTUTE</b>.</p>",
+"options": [
+"shrewd",
+"naive",
+"unyielding",
+"insignificant",
+"conflict"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0033",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>AUDACIOUS</b>.</p>",
+"options": [
+"timid",
+"praise",
+"daring",
+"noticeable",
+"barren"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0034",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>AUDACIOUS</b>.</p>",
+"options": [
+"deep",
+"timid",
+"hasten",
+"brisk",
+"daring"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0035",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>AUSTERE</b>.</p>",
+"options": [
+"lavish",
+"improbable",
+"severe",
+"inept",
+"incoherent"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0036",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>AUSTERE</b>.</p>",
+"options": [
+"weak",
+"severe",
+"reclusive",
+"evasive",
+"lavish"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0037",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>AUTHENTIC</b>.</p>",
+"options": [
+"eliminate",
+"compassionate",
+"genuine",
+"counterfeit",
+"flexible"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0038",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>AUTHENTIC</b>.</p>",
+"options": [
+"counterfeit",
+"genuine",
+"trusting",
+"denounce",
+"irrelevant"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0039",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>BENEVOLENT</b>.</p>",
+"options": [
+"enlighten",
+"impending",
+"kind",
+"malevolent",
+"still"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0040",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>BENEVOLENT</b>.</p>",
+"options": [
+"modest",
+"eager",
+"malevolent",
+"kind",
+"intensify"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0041",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>BEWILDER</b>.</p>",
+"options": [
+"enlighten",
+"tactful",
+"notorious",
+"confuse",
+"foolish"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0042",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>BEWILDER</b>.</p>",
+"options": [
+"flowing",
+"enlighten",
+"confuse",
+"widespread",
+"frank"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0043",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>BIZARRE</b>.</p>",
+"options": [
+"justify",
+"modest",
+"diminish",
+"ordinary",
+"strange"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0044",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>BIZARRE</b>.</p>",
+"options": [
+"ordinary",
+"reduce",
+"dirty",
+"cautious",
+"strange"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0045",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>BLUNT</b>.</p>",
+"options": [
+"tactful",
+"cautious",
+"frank",
+"irresolute",
+"stubborn"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0046",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>BLUNT</b>.</p>",
+"options": [
+"productive",
+"obvious",
+"tactful",
+"flimsy",
+"frank"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0047",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>BRITTLE</b>.</p>",
+"options": [
+"delay",
+"petty",
+"fragile",
+"sturdy",
+"docile"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0048",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>BRITTLE</b>.</p>",
+"options": [
+"idle",
+"compliant",
+"sturdy",
+"explicit",
+"fragile"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0049",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CANDID</b>.</p>",
+"options": [
+"evasive",
+"frank",
+"unbiased",
+"incite",
+"cruel"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0050",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CANDID</b>.</p>",
+"options": [
+"evasive",
+"auspicious",
+"scarce",
+"genuine",
+"frank"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0051",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CAPRICIOUS</b>.</p>",
+"options": [
+"steady",
+"lavish",
+"exhaust",
+"fickle",
+"clumsy"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0052",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CAPRICIOUS</b>.</p>",
+"options": [
+"exhaust",
+"steady",
+"indifference",
+"fickle",
+"ideal"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0053",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CAUTIOUS</b>.</p>",
+"options": [
+"unclear",
+"reckless",
+"mourn",
+"careful",
+"tranquil"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0054",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CAUTIOUS</b>.</p>",
+"options": [
+"careful",
+"reckless",
+"tranquil",
+"delicate",
+"strenuous"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0055",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CEASE</b>.</p>",
+"options": [
+"intermittent",
+"stop",
+"wise",
+"continue",
+"foolish"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0056",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CEASE</b>.</p>",
+"options": [
+"stop",
+"wither",
+"continue",
+"extravagant",
+"clear"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0057",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>COHERENT</b>.</p>",
+"options": [
+"logical",
+"eliminate",
+"incoherent",
+"serious",
+"worsen"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0058",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>COHERENT</b>.</p>",
+"options": [
+"irresolute",
+"incoherent",
+"logical",
+"indifferent",
+"concise"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0059",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>COMMENCE</b>.</p>",
+"options": [
+"misconception",
+"impoverished",
+"hasten",
+"begin",
+"conclude"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0060",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>COMMENCE</b>.</p>",
+"options": [
+"begin",
+"cheerful",
+"lessen",
+"conclude",
+"eliminate"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0061",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>COMPASSION</b>.</p>",
+"options": [
+"frank",
+"strenuous",
+"cruelty",
+"sympathy",
+"justify"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0062",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>COMPASSION</b>.</p>",
+"options": [
+"sympathy",
+"cautious",
+"obedient",
+"defiant",
+"cruelty"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0063",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CONCEAL</b>.</p>",
+"options": [
+"unwilling",
+"spiteful",
+"genuine",
+"hide",
+"reveal"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0064",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CONCEAL</b>.</p>",
+"options": [
+"reveal",
+"hide",
+"obscure",
+"brisk",
+"apathetic"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0065",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CONCISE</b>.</p>",
+"options": [
+"praise",
+"acquired",
+"verbose",
+"brief",
+"divided"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0066",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CONCISE</b>.</p>",
+"options": [
+"verbose",
+"eliminate",
+"mystery",
+"secret",
+"brief"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0067",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CONDEMN</b>.</p>",
+"options": [
+"denounce",
+"beginner",
+"benevolent",
+"praise",
+"compassionate"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0068",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CONDEMN</b>.</p>",
+"options": [
+"widespread",
+"denounce",
+"strange",
+"praise",
+"docile"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0069",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CONSPICUOUS</b>.</p>",
+"options": [
+"noticeable",
+"wealthy",
+"sluggish",
+"luxurious",
+"inconspicuous"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0070",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CONSPICUOUS</b>.</p>",
+"options": [
+"examine",
+"noticeable",
+"stubborn",
+"inconspicuous",
+"bold"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0071",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CONTEMPT</b>.</p>",
+"options": [
+"hasten",
+"respect",
+"scorn",
+"intermittent",
+"sparse"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0072",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CONTEMPT</b>.</p>",
+"options": [
+"respect",
+"scorn",
+"thrive",
+"continue",
+"dirty"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0073",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>COPIOUS</b>.</p>",
+"options": [
+"sparse",
+"obscure",
+"abundant",
+"irresolute",
+"examine"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0074",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>COPIOUS</b>.</p>",
+"options": [
+"sparse",
+"barren",
+"reckless",
+"abundant",
+"protected"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0075",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>COVERT</b>.</p>",
+"options": [
+"practical",
+"rejoice",
+"important",
+"overt",
+"secret"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0076",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>COVERT</b>.</p>",
+"options": [
+"secret",
+"eliminate",
+"overt",
+"deep",
+"weak"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0077",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CREDIBLE</b>.</p>",
+"options": [
+"passionate",
+"near",
+"unbiased",
+"implausible",
+"believable"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0078",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CREDIBLE</b>.</p>",
+"options": [
+"lessen",
+"believable",
+"effortless",
+"eager",
+"implausible"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0079",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CRYPTIC</b>.</p>",
+"options": [
+"believable",
+"goodwill",
+"frank",
+"obscure",
+"clear"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0080",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CRYPTIC</b>.</p>",
+"options": [
+"rejoice",
+"defiant",
+"clear",
+"obscure",
+"turbulent"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0081",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>CURTAIL</b>.</p>",
+"options": [
+"extend",
+"fierce",
+"reduce",
+"ordinary",
+"malevolent"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0082",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>CURTAIL</b>.</p>",
+"options": [
+"praise",
+"reduce",
+"support",
+"extend",
+"idle"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0083",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DAINTY</b>.</p>",
+"options": [
+"intensify",
+"flowing",
+"coarse",
+"delicate",
+"provoke"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0084",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DAINTY</b>.</p>",
+"options": [
+"delicate",
+"friendly",
+"unstable",
+"reputable",
+"coarse"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0085",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DEARTH</b>.</p>",
+"options": [
+"continue",
+"scarcity",
+"docile",
+"malevolent",
+"abundance"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0086",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DEARTH</b>.</p>",
+"options": [
+"scarcity",
+"steady",
+"abundance",
+"avoidable",
+"foreign"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0087",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DECEIT</b>.</p>",
+"options": [
+"conclude",
+"honesty",
+"fraud",
+"scarcity",
+"lessen"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0088",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DECEIT</b>.</p>",
+"options": [
+"honesty",
+"fraud",
+"everlasting",
+"courteous",
+"extravagant"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0089",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DEFER</b>.</p>",
+"options": [
+"postpone",
+"idealistic",
+"indifferent",
+"expedite",
+"intangible"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0090",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DEFER</b>.</p>",
+"options": [
+"expedite",
+"agile",
+"boring",
+"useless",
+"postpone"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0091",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DEPLETE</b>.</p>",
+"options": [
+"exhaust",
+"sympathy",
+"certainty",
+"replenish",
+"reputable"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0092",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DEPLETE</b>.</p>",
+"options": [
+"exhaust",
+"flimsy",
+"replenish",
+"assist",
+"irrelevant"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0093",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DILIGENT</b>.</p>",
+"options": [
+"lazy",
+"industrious",
+"improbable",
+"scarcity",
+"thrive"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0094",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DILIGENT</b>.</p>",
+"options": [
+"daring",
+"industrious",
+"inconspicuous",
+"lazy",
+"meagre"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0095",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DISCORD</b>.</p>",
+"options": [
+"conflict",
+"deep",
+"reputable",
+"gentle",
+"harmony"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0096",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DISCORD</b>.</p>",
+"options": [
+"reputable",
+"conflict",
+"harmony",
+"postpone",
+"obvious"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0097",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DISMAL</b>.</p>",
+"options": [
+"extravagant",
+"cheerful",
+"destitute",
+"gloomy",
+"sensible"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0098",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DISMAL</b>.</p>",
+"options": [
+"docile",
+"generous",
+"cheerful",
+"gloomy",
+"wise"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0099",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DOCILE</b>.</p>",
+"options": [
+"astute",
+"obedient",
+"noisy",
+"beginner",
+"unruly"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0100",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DOCILE</b>.</p>",
+"options": [
+"obedient",
+"scanty",
+"retard",
+"unruly",
+"transient"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0101",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>DORMANT</b>.</p>",
+"options": [
+"active",
+"inactive",
+"fraud",
+"truth",
+"stormy"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0102",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>DORMANT</b>.</p>",
+"options": [
+"useless",
+"active",
+"inactive",
+"strenuous",
+"indifference"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0103",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>EMINENT</b>.</p>",
+"options": [
+"obscure",
+"friendly",
+"distinguished",
+"modest",
+"superficial"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0104",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>EMINENT</b>.</p>",
+"options": [
+"scarcity",
+"lazy",
+"obscure",
+"distinguished",
+"trusting"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0105",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ENDORSE</b>.</p>",
+"options": [
+"support",
+"incite",
+"oppose",
+"sincerity",
+"stormy"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0106",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ENDORSE</b>.</p>",
+"options": [
+"wise",
+"genuine",
+"oppose",
+"wordy",
+"support"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0107",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ENIGMA</b>.</p>",
+"options": [
+"inconspicuous",
+"careless",
+"peaceful",
+"mystery",
+"certainty"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0108",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ENIGMA</b>.</p>",
+"options": [
+"mystery",
+"establish",
+"hasten",
+"acquired",
+"certainty"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0109",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>EPHEMERAL</b>.</p>",
+"options": [
+"sufficient",
+"careless",
+"bold",
+"permanent",
+"transient"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0110",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>EPHEMERAL</b>.</p>",
+"options": [
+"transient",
+"praise",
+"permanent",
+"facilitate",
+"frivolous"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0111",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ERADICATE</b>.</p>",
+"options": [
+"overt",
+"eliminate",
+"energetic",
+"establish",
+"compliant"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0112",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ERADICATE</b>.</p>",
+"options": [
+"genuine",
+"convict",
+"establish",
+"eliminate",
+"inept"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0113",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ERRATIC</b>.</p>",
+"options": [
+"delay",
+"praise",
+"irregular",
+"flexible",
+"consistent"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0114",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ERRATIC</b>.</p>",
+"options": [
+"consistent",
+"oppose",
+"irregular",
+"energetic",
+"wordy"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0115",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>EXEMPLARY</b>.</p>",
+"options": [
+"deplorable",
+"wordy",
+"ideal",
+"revere",
+"fickle"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0116",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>EXEMPLARY</b>.</p>",
+"options": [
+"lazy",
+"ideal",
+"deplorable",
+"humble",
+"extravagant"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0117",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>EXORBITANT</b>.</p>",
+"options": [
+"reasonable",
+"notorious",
+"excessive",
+"goodwill",
+"foreign"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0118",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>EXORBITANT</b>.</p>",
+"options": [
+"reasonable",
+"plentiful",
+"convict",
+"productive",
+"excessive"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0119",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>EXPEDITE</b>.</p>",
+"options": [
+"gloomy",
+"encourage",
+"coarse",
+"delay",
+"hasten"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0120",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>EXPEDITE</b>.</p>",
+"options": [
+"beginner",
+"hasten",
+"delay",
+"cloudy",
+"hostile"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0121",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>FALLACY</b>.</p>",
+"options": [
+"notorious",
+"foolish",
+"truth",
+"misconception",
+"auspicious"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0122",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>FALLACY</b>.</p>",
+"options": [
+"truth",
+"concrete",
+"irrelevant",
+"misconception",
+"clear"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0123",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>FEEBLE</b>.</p>",
+"options": [
+"obscure",
+"strong",
+"weak",
+"impoverished",
+"abundance"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0124",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>FEEBLE</b>.</p>",
+"options": [
+"strong",
+"intermittent",
+"calm",
+"rude",
+"weak"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0125",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>FEROCIOUS</b>.</p>",
+"options": [
+"frank",
+"intangible",
+"gentle",
+"fierce",
+"inborn"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0126",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>FEROCIOUS</b>.</p>",
+"options": [
+"fierce",
+"gentle",
+"everlasting",
+"scarce",
+"explicit"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0127",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>FERVENT</b>.</p>",
+"options": [
+"apathetic",
+"strange",
+"wise",
+"insincerity",
+"passionate"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0128",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>FERVENT</b>.</p>",
+"options": [
+"exhaust",
+"sincerity",
+"passionate",
+"apathetic",
+"steady"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0129",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>FLOURISH</b>.</p>",
+"options": [
+"thrive",
+"insignificant",
+"wither",
+"calm",
+"destitute"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0130",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>FLOURISH</b>.</p>",
+"options": [
+"boring",
+"thrive",
+"ample",
+"wither",
+"verbose"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0131",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>FRUGAL</b>.</p>",
+"options": [
+"extravagant",
+"careless",
+"thrifty",
+"obedient",
+"irresolute"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0132",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>FRUGAL</b>.</p>",
+"options": [
+"rude",
+"extravagant",
+"fragile",
+"tranquil",
+"thrifty"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0133",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>FUTILE</b>.</p>",
+"options": [
+"stable",
+"effective",
+"outdated",
+"useless",
+"misconception"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0134",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>FUTILE</b>.</p>",
+"options": [
+"generous",
+"distant",
+"sparing",
+"useless",
+"effective"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0135",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>GREGARIOUS</b>.</p>",
+"options": [
+"reclusive",
+"luxurious",
+"kind",
+"malevolent",
+"sociable"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0136",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>GREGARIOUS</b>.</p>",
+"options": [
+"reclusive",
+"worsen",
+"irresolute",
+"inept",
+"sociable"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0137",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>GROTESQUE</b>.</p>",
+"options": [
+"unnecessary",
+"defiant",
+"distorted",
+"sluggish",
+"graceful"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0138",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>GROTESQUE</b>.</p>",
+"options": [
+"distorted",
+"postpone",
+"extraordinary",
+"graceful",
+"energetic"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0139",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>HAMPER</b>.</p>",
+"options": [
+"friendly",
+"incite",
+"hinder",
+"wavering",
+"facilitate"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0140",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>HAMPER</b>.</p>",
+"options": [
+"facilitate",
+"peak",
+"hinder",
+"agile",
+"strenuous"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0141",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>HAUGHTY</b>.</p>",
+"options": [
+"proud",
+"modest",
+"support",
+"energetic",
+"notorious"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0142",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>HAUGHTY</b>.</p>",
+"options": [
+"intangible",
+"proud",
+"modest",
+"believable",
+"flowing"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0143",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>HOSTILE</b>.</p>",
+"options": [
+"inborn",
+"antagonistic",
+"friendly",
+"foreign",
+"mystery"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0144",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>HOSTILE</b>.</p>",
+"options": [
+"tactful",
+"overlook",
+"barren",
+"antagonistic",
+"friendly"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0145",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>HUMANE</b>.</p>",
+"options": [
+"compassionate",
+"refill",
+"bold",
+"reputable",
+"cruel"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0146",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>HUMANE</b>.</p>",
+"options": [
+"compassionate",
+"impoverished",
+"ideal",
+"cruel",
+"inept"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0147",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>HYPOCRISY</b>.</p>",
+"options": [
+"insignificant",
+"postpone",
+"insincerity",
+"irresolute",
+"sincerity"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0148",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>HYPOCRISY</b>.</p>",
+"options": [
+"reckless",
+"sincerity",
+"spotless",
+"aggravate",
+"insincerity"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0149",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>IMMACULATE</b>.</p>",
+"options": [
+"indifferent",
+"active",
+"spotless",
+"serious",
+"dirty"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0150",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>IMMACULATE</b>.</p>",
+"options": [
+"genuine",
+"dirty",
+"tactful",
+"spotless",
+"intensify"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0151",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>IMPARTIAL</b>.</p>",
+"options": [
+"native",
+"brave",
+"prejudiced",
+"meagre",
+"unbiased"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0152",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>IMPARTIAL</b>.</p>",
+"options": [
+"inactive",
+"harmony",
+"prejudiced",
+"intensify",
+"unbiased"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0153",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>IMPEDE</b>.</p>",
+"options": [
+"morose",
+"foolish",
+"obstruct",
+"assist",
+"excessive"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0154",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>IMPEDE</b>.</p>",
+"options": [
+"auspicious",
+"scarcity",
+"obstruct",
+"assist",
+"strong"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0155",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>IMMINENT</b>.</p>",
+"options": [
+"distant",
+"cloudy",
+"foreign",
+"impending",
+"persistent"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0156",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>IMMINENT</b>.</p>",
+"options": [
+"brave",
+"reprimand",
+"near",
+"impending",
+"distant"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0157",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>IMPETUOUS</b>.</p>",
+"options": [
+"spotless",
+"rash",
+"praise",
+"reserved",
+"cautious"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0158",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>IMPETUOUS</b>.</p>",
+"options": [
+"rash",
+"strong",
+"unstable",
+"cautious",
+"deep"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0159",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>INCESSANT</b>.</p>",
+"options": [
+"productive",
+"intermittent",
+"reputable",
+"sluggish",
+"constant"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0160",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>INCESSANT</b>.</p>",
+"options": [
+"shy",
+"constant",
+"intermittent",
+"auspicious",
+"flimsy"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0161",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>INDIGENOUS</b>.</p>",
+"options": [
+"weak",
+"native",
+"hinder",
+"conflict",
+"foreign"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0162",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>INDIGENOUS</b>.</p>",
+"options": [
+"native",
+"enthusiasm",
+"careful",
+"foreign",
+"permanent"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0163",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>INDOLENT</b>.</p>",
+"options": [
+"energetic",
+"threatening",
+"idle",
+"clear",
+"scanty"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0164",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>INDOLENT</b>.</p>",
+"options": [
+"idle",
+"energetic",
+"unbiased",
+"distorted",
+"ample"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0165",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>INEVITABLE</b>.</p>",
+"options": [
+"unavoidable",
+"gloomy",
+"avoidable",
+"rare",
+"careless"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0166",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>INEVITABLE</b>.</p>",
+"options": [
+"unavoidable",
+"avoidable",
+"frank",
+"deep",
+"reclusive"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0167",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>INFAMOUS</b>.</p>",
+"options": [
+"lessen",
+"notorious",
+"avoidable",
+"hasten",
+"reputable"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0168",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>INFAMOUS</b>.</p>",
+"options": [
+"reputable",
+"conflict",
+"near",
+"notorious",
+"peaceful"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0169",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>INHIBIT</b>.</p>",
+"options": [
+"restrain",
+"lavish",
+"wither",
+"encourage",
+"meagre"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0170",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>INHIBIT</b>.</p>",
+"options": [
+"deplorable",
+"incoherent",
+"encourage",
+"restrain",
+"kind"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0171",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>INNATE</b>.</p>",
+"options": [
+"inborn",
+"scarcity",
+"explicit",
+"acquired",
+"confuse"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0172",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>INNATE</b>.</p>",
+"options": [
+"obscure",
+"rash",
+"inborn",
+"acquired",
+"deplorable"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0173",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>INSOLENT</b>.</p>",
+"options": [
+"rude",
+"outdated",
+"polluted",
+"spotless",
+"courteous"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0174",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>INSOLENT</b>.</p>",
+"options": [
+"denounce",
+"courteous",
+"fragile",
+"rude",
+"apathetic"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0175",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>JOVIAL</b>.</p>",
+"options": [
+"useless",
+"inactive",
+"morose",
+"cheerful",
+"intangible"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0176",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>JOVIAL</b>.</p>",
+"options": [
+"wealthy",
+"believable",
+"cheerful",
+"conflict",
+"morose"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0177",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>JUDICIOUS</b>.</p>",
+"options": [
+"strong",
+"foolish",
+"clumsy",
+"wise",
+"scorn"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0178",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>JUDICIOUS</b>.</p>",
+"options": [
+"timid",
+"constant",
+"continue",
+"foolish",
+"wise"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0179",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>LAMENT</b>.</p>",
+"options": [
+"mourn",
+"abundance",
+"rejoice",
+"reveal",
+"benevolent"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0180",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>LAMENT</b>.</p>",
+"options": [
+"scarce",
+"distant",
+"rejoice",
+"reprimand",
+"mourn"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0181",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>LAVISH</b>.</p>",
+"options": [
+"sparing",
+"generous",
+"fickle",
+"obvious",
+"extravagant"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0182",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>LAVISH</b>.</p>",
+"options": [
+"sparing",
+"justify",
+"extravagant",
+"friendly",
+"respect"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0183",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>LETHARGIC</b>.</p>",
+"options": [
+"tranquil",
+"sluggish",
+"courteous",
+"outdated",
+"energetic"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0184",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>LETHARGIC</b>.</p>",
+"options": [
+"delicate",
+"sluggish",
+"intangible",
+"unclear",
+"energetic"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0185",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>LUCID</b>.</p>",
+"options": [
+"clear",
+"active",
+"obscure",
+"sparing",
+"overlook"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0186",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>LUCID</b>.</p>",
+"options": [
+"bold",
+"clear",
+"obscure",
+"near",
+"truth"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0187",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>MAGNANIMOUS</b>.</p>",
+"options": [
+"polluted",
+"cloudy",
+"petty",
+"generous",
+"secure"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0188",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>MAGNANIMOUS</b>.</p>",
+"options": [
+"evasive",
+"stable",
+"petty",
+"obstruct",
+"generous"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0189",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>MALICIOUS</b>.</p>",
+"options": [
+"benevolent",
+"spiteful",
+"tough",
+"lavish",
+"deep"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0190",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>MALICIOUS</b>.</p>",
+"options": [
+"spiteful",
+"superficial",
+"exhaust",
+"benevolent",
+"unyielding"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0191",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>MEAGRE</b>.</p>",
+"options": [
+"spotless",
+"rash",
+"ample",
+"unbiased",
+"scanty"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0192",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>MEAGRE</b>.</p>",
+"options": [
+"incoherent",
+"scanty",
+"distant",
+"ample",
+"intangible"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0193",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>METICULOUS</b>.</p>",
+"options": [
+"careless",
+"mourn",
+"superficial",
+"lessen",
+"careful"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0194",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>METICULOUS</b>.</p>",
+"options": [
+"careless",
+"fragile",
+"sympathy",
+"exciting",
+"careful"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0195",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>MITIGATE</b>.</p>",
+"options": [
+"believable",
+"lessen",
+"transparent",
+"worsen",
+"support"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0196",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>MITIGATE</b>.</p>",
+"options": [
+"relevant",
+"verbose",
+"lessen",
+"naive",
+"worsen"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0197",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>MUNDANE</b>.</p>",
+"options": [
+"ordinary",
+"fraud",
+"extraordinary",
+"clear",
+"exhaust"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0198",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>MUNDANE</b>.</p>",
+"options": [
+"energetic",
+"evasive",
+"expert",
+"ordinary",
+"extraordinary"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0199",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>NEGLIGENT</b>.</p>",
+"options": [
+"reprimand",
+"calm",
+"attentive",
+"careless",
+"shy"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0200",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>NEGLIGENT</b>.</p>",
+"options": [
+"suppress",
+"attentive",
+"ample",
+"careless",
+"irresolute"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0201",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>NIMBLE</b>.</p>",
+"options": [
+"cowardly",
+"clumsy",
+"agile",
+"secure",
+"constant"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0202",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>NIMBLE</b>.</p>",
+"options": [
+"wither",
+"clumsy",
+"unwilling",
+"agile",
+"brave"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0203",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>NOVICE</b>.</p>",
+"options": [
+"expert",
+"beginner",
+"courteous",
+"hasten",
+"obedient"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0204",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>NOVICE</b>.</p>",
+"options": [
+"beginner",
+"fickle",
+"expert",
+"certainty",
+"important"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0205",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>OBEDIENT</b>.</p>",
+"options": [
+"delicate",
+"defiant",
+"compliant",
+"gullible",
+"showy"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0206",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>OBEDIENT</b>.</p>",
+"options": [
+"friendly",
+"defiant",
+"serious",
+"steady",
+"compliant"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0207",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>OBSOLETE</b>.</p>",
+"options": [
+"outdated",
+"fragile",
+"modern",
+"honesty",
+"avoidable"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0208",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>OBSOLETE</b>.</p>",
+"options": [
+"improbable",
+"modern",
+"accuse",
+"outdated",
+"careless"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0209",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>OBSTINATE</b>.</p>",
+"options": [
+"evasive",
+"relevant",
+"hide",
+"stubborn",
+"docile"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0210",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>OBSTINATE</b>.</p>",
+"options": [
+"mystery",
+"morose",
+"docile",
+"stubborn",
+"lavish"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0211",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>OMINOUS</b>.</p>",
+"options": [
+"threatening",
+"support",
+"auspicious",
+"intangible",
+"careful"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0212",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>OMINOUS</b>.</p>",
+"options": [
+"auspicious",
+"threatening",
+"counterfeit",
+"convict",
+"passionate"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0213",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>OPAQUE</b>.</p>",
+"options": [
+"cloudy",
+"compassionate",
+"cruelty",
+"believable",
+"transparent"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0214",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>OPAQUE</b>.</p>",
+"options": [
+"clear",
+"avoidable",
+"transparent",
+"cloudy",
+"stable"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0215",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>OPULENT</b>.</p>",
+"options": [
+"luxurious",
+"impoverished",
+"cautious",
+"implausible",
+"auspicious"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0216",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>OPULENT</b>.</p>",
+"options": [
+"rash",
+"luxurious",
+"impoverished",
+"effective",
+"wordy"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0217",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>OSTENTATIOUS</b>.</p>",
+"options": [
+"timid",
+"modest",
+"active",
+"threatening",
+"showy"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0218",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>OSTENTATIOUS</b>.</p>",
+"options": [
+"facilitate",
+"modest",
+"showy",
+"modern",
+"polluted"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0219",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PACIFY</b>.</p>",
+"options": [
+"calm",
+"unstable",
+"shrewd",
+"provoke",
+"serious"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0220",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PACIFY</b>.</p>",
+"options": [
+"hasten",
+"calm",
+"refill",
+"enlighten",
+"provoke"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0221",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PAUCITY</b>.</p>",
+"options": [
+"conflict",
+"unnecessary",
+"reckless",
+"scarcity",
+"abundance"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0222",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PAUCITY</b>.</p>",
+"options": [
+"abundance",
+"reduce",
+"polluted",
+"scarcity",
+"lessen"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0223",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PERPETUAL</b>.</p>",
+"options": [
+"still",
+"distorted",
+"everlasting",
+"gentle",
+"temporary"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0224",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PERPETUAL</b>.</p>",
+"options": [
+"strong",
+"temporary",
+"everlasting",
+"benevolent",
+"reasonable"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0225",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PERTINENT</b>.</p>",
+"options": [
+"relevant",
+"inborn",
+"acquired",
+"plentiful",
+"irrelevant"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0226",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PERTINENT</b>.</p>",
+"options": [
+"prejudiced",
+"irrelevant",
+"overlook",
+"relevant",
+"honesty"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0227",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PLACID</b>.</p>",
+"options": [
+"energetic",
+"retard",
+"hostile",
+"turbulent",
+"calm"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0228",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PLACID</b>.</p>",
+"options": [
+"flimsy",
+"indifferent",
+"calm",
+"enlighten",
+"turbulent"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0229",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PLAUSIBLE</b>.</p>",
+"options": [
+"weak",
+"believable",
+"inactive",
+"unstable",
+"improbable"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0230",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PLAUSIBLE</b>.</p>",
+"options": [
+"indifference",
+"believable",
+"improbable",
+"steady",
+"productive"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0231",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PRAGMATIC</b>.</p>",
+"options": [
+"practical",
+"obscure",
+"misconception",
+"drain",
+"idealistic"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0232",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PRAGMATIC</b>.</p>",
+"options": [
+"hasten",
+"practical",
+"explicit",
+"idealistic",
+"boring"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0233",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PRECARIOUS</b>.</p>",
+"options": [
+"secure",
+"honesty",
+"obscure",
+"effective",
+"unstable"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0234",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PRECARIOUS</b>.</p>",
+"options": [
+"widespread",
+"secure",
+"noticeable",
+"calm",
+"unstable"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0235",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PREVALENT</b>.</p>",
+"options": [
+"certainty",
+"rare",
+"scorn",
+"destitute",
+"widespread"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0236",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PREVALENT</b>.</p>",
+"options": [
+"rare",
+"superficial",
+"petty",
+"widespread",
+"shrewd"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0237",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PRISTINE</b>.</p>",
+"options": [
+"strenuous",
+"polluted",
+"ordinary",
+"delicate",
+"untouched"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0238",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PRISTINE</b>.</p>",
+"options": [
+"polluted",
+"rash",
+"untouched",
+"exciting",
+"expedite"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0239",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PROFICIENT</b>.</p>",
+"options": [
+"deep",
+"irregular",
+"fake",
+"skilled",
+"inept"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0240",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PROFICIENT</b>.</p>",
+"options": [
+"modest",
+"unstable",
+"inept",
+"skilled",
+"impending"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0241",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PROFOUND</b>.</p>",
+"options": [
+"refill",
+"superficial",
+"deep",
+"wither",
+"inactive"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0242",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PROFOUND</b>.</p>",
+"options": [
+"persistent",
+"superficial",
+"verbose",
+"proud",
+"deep"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0243",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PROLIFIC</b>.</p>",
+"options": [
+"astute",
+"lazy",
+"barren",
+"productive",
+"thrifty"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0244",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PROLIFIC</b>.</p>",
+"options": [
+"morose",
+"productive",
+"extravagant",
+"barren",
+"logical"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0245",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PRUDENT</b>.</p>",
+"options": [
+"sensible",
+"rash",
+"strong",
+"sympathy",
+"careless"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0246",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PRUDENT</b>.</p>",
+"options": [
+"rash",
+"unclear",
+"concise",
+"sensible",
+"modest"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0247",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>PUNCTUAL</b>.</p>",
+"options": [
+"late",
+"prompt",
+"flimsy",
+"despise",
+"cheerful"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0248",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>PUNCTUAL</b>.</p>",
+"options": [
+"ideal",
+"prompt",
+"trusting",
+"lavish",
+"late"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0249",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>QUELL</b>.</p>",
+"options": [
+"ample",
+"incite",
+"suppress",
+"protected",
+"brave"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0250",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>QUELL</b>.</p>",
+"options": [
+"stop",
+"incite",
+"cowardly",
+"suppress",
+"productive"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0251",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>REBUKE</b>.</p>",
+"options": [
+"praise",
+"conclude",
+"reprimand",
+"insignificant",
+"stubborn"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0252",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>REBUKE</b>.</p>",
+"options": [
+"conclude",
+"agitated",
+"reprimand",
+"praise",
+"tranquil"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0253",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>RELUCTANT</b>.</p>",
+"options": [
+"extend",
+"turbulent",
+"eager",
+"misconception",
+"unwilling"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0254",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>RELUCTANT</b>.</p>",
+"options": [
+"coarse",
+"postpone",
+"eager",
+"cloudy",
+"unwilling"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0255",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>REMOTE</b>.</p>",
+"options": [
+"misconception",
+"near",
+"benevolent",
+"tactful",
+"distant"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0256",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>REMOTE</b>.</p>",
+"options": [
+"distant",
+"near",
+"scanty",
+"agitated",
+"clumsy"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0257",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>REPLENISH</b>.</p>",
+"options": [
+"daring",
+"refill",
+"drain",
+"establish",
+"rare"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0258",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>REPLENISH</b>.</p>",
+"options": [
+"refill",
+"foolish",
+"exciting",
+"careless",
+"drain"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0259",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>RESILIENT</b>.</p>",
+"options": [
+"noticeable",
+"sociable",
+"careless",
+"fragile",
+"tough"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0260",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>RESILIENT</b>.</p>",
+"options": [
+"stop",
+"benevolent",
+"tough",
+"examine",
+"fragile"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0261",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>RETICENT</b>.</p>",
+"options": [
+"united",
+"talkative",
+"reserved",
+"stable",
+"everlasting"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0262",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>RETICENT</b>.</p>",
+"options": [
+"wavering",
+"reserved",
+"talkative",
+"careless",
+"intermittent"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0263",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ROBUST</b>.</p>",
+"options": [
+"reduce",
+"strong",
+"exciting",
+"weak",
+"scorn"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0264",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ROBUST</b>.</p>",
+"options": [
+"delay",
+"strong",
+"shrewd",
+"weak",
+"frank"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0265",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SAGACIOUS</b>.</p>",
+"options": [
+"wise",
+"obscure",
+"foolish",
+"reserved",
+"provoke"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0266",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SAGACIOUS</b>.</p>",
+"options": [
+"obscure",
+"foolish",
+"sufficient",
+"effortless",
+"wise"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0267",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SCRUTINISE</b>.</p>",
+"options": [
+"examine",
+"overlook",
+"respect",
+"everlasting",
+"active"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0268",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SCRUTINISE</b>.</p>",
+"options": [
+"examine",
+"careful",
+"honesty",
+"overlook",
+"fake"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0269",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SERENE</b>.</p>",
+"options": [
+"tranquil",
+"careful",
+"agitated",
+"meagre",
+"humble"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0270",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SERENE</b>.</p>",
+"options": [
+"incoherent",
+"ample",
+"tranquil",
+"industrious",
+"agitated"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0271",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SHREWD</b>.</p>",
+"options": [
+"gullible",
+"agitated",
+"sturdy",
+"astute",
+"still"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0272",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SHREWD</b>.</p>",
+"options": [
+"distant",
+"gullible",
+"astute",
+"irrelevant",
+"implausible"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0273",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SLUGGISH</b>.</p>",
+"options": [
+"near",
+"fickle",
+"slow",
+"brisk",
+"sincerity"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0274",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SLUGGISH</b>.</p>",
+"options": [
+"distant",
+"modest",
+"slow",
+"brisk",
+"avoidable"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0275",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SOLEMN</b>.</p>",
+"options": [
+"reputable",
+"important",
+"serious",
+"distant",
+"frivolous"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0276",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SOLEMN</b>.</p>",
+"options": [
+"frivolous",
+"serious",
+"misfortune",
+"hasten",
+"fake"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0277",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SPURIOUS</b>.</p>",
+"options": [
+"genuine",
+"denounce",
+"fake",
+"wordy",
+"reserved"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0278",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SPURIOUS</b>.</p>",
+"options": [
+"unclear",
+"impoverished",
+"persistent",
+"fake",
+"genuine"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0279",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>STAGNANT</b>.</p>",
+"options": [
+"friendly",
+"flowing",
+"morose",
+"still",
+"ideal"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0280",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>STAGNANT</b>.</p>",
+"options": [
+"scarcity",
+"fraud",
+"believable",
+"still",
+"flowing"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0281",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>STEADFAST</b>.</p>",
+"options": [
+"loyal",
+"impending",
+"wavering",
+"continue",
+"cruelty"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0282",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>STEADFAST</b>.</p>",
+"options": [
+"loyal",
+"boring",
+"wavering",
+"severe",
+"unstable"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0283",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>STURDY</b>.</p>",
+"options": [
+"flimsy",
+"energetic",
+"improbable",
+"beginner",
+"strong"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0284",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>STURDY</b>.</p>",
+"options": [
+"strong",
+"flimsy",
+"noticeable",
+"superficial",
+"brisk"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0285",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SUBTLE</b>.</p>",
+"options": [
+"distinguished",
+"steady",
+"inborn",
+"obvious",
+"delicate"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0286",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SUBTLE</b>.</p>",
+"options": [
+"bold",
+"rash",
+"constant",
+"obvious",
+"delicate"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0287",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SUCCINCT</b>.</p>",
+"options": [
+"sluggish",
+"harmony",
+"concise",
+"wordy",
+"fake"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0288",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SUCCINCT</b>.</p>",
+"options": [
+"strong",
+"concise",
+"spiteful",
+"petty",
+"wordy"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0289",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>SUPERFLUOUS</b>.</p>",
+"options": [
+"examine",
+"unnecessary",
+"thrifty",
+"essential",
+"still"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0290",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>SUPERFLUOUS</b>.</p>",
+"options": [
+"essential",
+"stop",
+"unnecessary",
+"dirty",
+"wealthy"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0291",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>TANGIBLE</b>.</p>",
+"options": [
+"widespread",
+"extend",
+"concrete",
+"evasive",
+"intangible"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0292",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>TANGIBLE</b>.</p>",
+"options": [
+"strong",
+"concrete",
+"delicate",
+"practical",
+"intangible"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0293",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>TEDIOUS</b>.</p>",
+"options": [
+"naive",
+"exciting",
+"foreign",
+"boring",
+"unstable"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0294",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>TEDIOUS</b>.</p>",
+"options": [
+"justify",
+"boring",
+"trusting",
+"misconception",
+"exciting"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0295",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>TENACIOUS</b>.</p>",
+"options": [
+"extend",
+"astute",
+"persistent",
+"rude",
+"irresolute"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0296",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>TENACIOUS</b>.</p>",
+"options": [
+"persistent",
+"irresolute",
+"foreign",
+"sturdy",
+"hinder"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0297",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>TIMID</b>.</p>",
+"options": [
+"shy",
+"provoke",
+"unyielding",
+"genuine",
+"bold"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0298",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>TIMID</b>.</p>",
+"options": [
+"shy",
+"reveal",
+"bold",
+"exposed",
+"evasive"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0299",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>TRANQUIL</b>.</p>",
+"options": [
+"noisy",
+"careless",
+"active",
+"unstable",
+"peaceful"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0300",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>TRANQUIL</b>.</p>",
+"options": [
+"drain",
+"peaceful",
+"continue",
+"noisy",
+"obscure"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0301",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>TRIVIAL</b>.</p>",
+"options": [
+"benevolent",
+"insignificant",
+"eliminate",
+"important",
+"trusting"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0302",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>TRIVIAL</b>.</p>",
+"options": [
+"important",
+"inconspicuous",
+"examine",
+"insignificant",
+"prejudiced"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0303",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>TURBULENT</b>.</p>",
+"options": [
+"obscure",
+"rare",
+"stormy",
+"calm",
+"shrewd"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0304",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>TURBULENT</b>.</p>",
+"options": [
+"stormy",
+"energetic",
+"notorious",
+"shrewd",
+"calm"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0305",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>UNANIMOUS</b>.</p>",
+"options": [
+"divided",
+"nadir",
+"confuse",
+"united",
+"lavish"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0306",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>UNANIMOUS</b>.</p>",
+"options": [
+"united",
+"watchful",
+"divided",
+"delicate",
+"reprimand"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0307",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>VAGUE</b>.</p>",
+"options": [
+"superficial",
+"important",
+"unclear",
+"permanent",
+"definite"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0308",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>VAGUE</b>.</p>",
+"options": [
+"unclear",
+"united",
+"bold",
+"severe",
+"definite"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0309",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>VALIANT</b>.</p>",
+"options": [
+"brave",
+"weak",
+"cowardly",
+"trusting",
+"equivocal"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0310",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>VALIANT</b>.</p>",
+"options": [
+"cowardly",
+"delicate",
+"deep",
+"careful",
+"brave"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0311",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>VENERATE</b>.</p>",
+"options": [
+"delicate",
+"despise",
+"noticeable",
+"astute",
+"revere"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0312",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>VENERATE</b>.</p>",
+"options": [
+"careless",
+"despise",
+"lessen",
+"effective",
+"revere"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0313",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>VIGILANT</b>.</p>",
+"options": [
+"graceful",
+"watchful",
+"restrain",
+"active",
+"careless"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0314",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>VIGILANT</b>.</p>",
+"options": [
+"careless",
+"talkative",
+"genuine",
+"cowardly",
+"watchful"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0315",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>VINDICATE</b>.</p>",
+"options": [
+"widespread",
+"accuse",
+"justify",
+"foolish",
+"wise"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0316",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>VINDICATE</b>.</p>",
+"options": [
+"reveal",
+"transparent",
+"accuse",
+"justify",
+"enlighten"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0317",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>VOLATILE</b>.</p>",
+"options": [
+"unstable",
+"calm",
+"stable",
+"unbiased",
+"intangible"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0318",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>VOLATILE</b>.</p>",
+"options": [
+"unstable",
+"clear",
+"obscure",
+"calm",
+"stable"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0319",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>VULNERABLE</b>.</p>",
+"options": [
+"clear",
+"protected",
+"prompt",
+"exposed",
+"begin"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0320",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>VULNERABLE</b>.</p>",
+"options": [
+"friendly",
+"overlook",
+"exposed",
+"protected",
+"obscure"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0321",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>WARY</b>.</p>",
+"options": [
+"hinder",
+"important",
+"cautious",
+"thrifty",
+"trusting"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0322",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>WARY</b>.</p>",
+"options": [
+"eager",
+"trusting",
+"brisk",
+"cautious",
+"obscure"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0323",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ZEALOUS</b>.</p>",
+"options": [
+"morose",
+"turbulent",
+"relieve",
+"eager",
+"indifferent"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0324",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ZEALOUS</b>.</p>",
+"options": [
+"relieve",
+"rude",
+"indifferent",
+"eager",
+"unclear"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0325",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>similar</b> in meaning to <b>ZENITH</b>.</p>",
+"options": [
+"intermittent",
+"peak",
+"flowing",
+"deplorable",
+"nadir"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0326",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the word most nearly <b>opposite</b> in meaning to <b>ZENITH</b>.</p>",
+"options": [
+"nadir",
+"genuine",
+"definite",
+"peak",
+"clear"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0327",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to beat about the bush</i></b></p>",
+"options": [
+"to avoid taking sides",
+"to avoid coming to the main point",
+"to make a bad situation worse",
+"to suspect something is wrong",
+"to face the same difficult situation"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0328",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to burn the midnight oil</i></b></p>",
+"options": [
+"to describe exactly what is causing a problem",
+"to show cowardice",
+"to work or study late into the night",
+"to make a bad situation worse",
+"to become nervous and back out"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0329",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>a blessing in disguise</i></b></p>",
+"options": [
+"to regret something that cannot be undone",
+"to stop working on something",
+"something good that first seemed bad",
+"to carry a grievance",
+"to attract the most attention"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0330",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to break the ice</i></b></p>",
+"options": [
+"to make people feel comfortable at the start",
+"to disclose secret information",
+"to do things in the wrong order",
+"to stop trying after early success",
+"to admit defeat"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0331",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to call it a day</i></b></p>",
+"options": [
+"to attract the most attention",
+"to manage with the money one has",
+"to stop working on something",
+"to not believe something completely",
+"to avoid starvation or poverty"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0332",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to cry over spilt milk</i></b></p>",
+"options": [
+"to admit defeat",
+"a costly possession that is of little use",
+"to regret something that cannot be undone",
+"to understand the hidden meaning",
+"a lot of fuss about a small matter"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0333",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to hit the nail on the head</i></b></p>",
+"options": [
+"to attract the most attention",
+"feeling unwell",
+"to avoid starvation or poverty",
+"something good that first seemed bad",
+"to describe exactly what is causing a problem"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0334",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to let the cat out of the bag</i></b></p>",
+"options": [
+"to reveal a secret by mistake",
+"it is your turn to decide or act",
+"to do things in the wrong order",
+"to refuse to listen",
+"to make peace"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0335",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>once in a blue moon</i></b></p>",
+"options": [
+"very rarely",
+"to stop trying after early success",
+"to disclose secret information",
+"feeling unwell",
+"something very easy"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0336",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to pull someone's leg</i></b></p>",
+"options": [
+"to describe exactly what is causing a problem",
+"to not believe something completely",
+"to take on more than one can handle",
+"to tease or joke with someone",
+"to face the same difficult situation"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0337",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to see eye to eye</i></b></p>",
+"options": [
+"to agree fully with someone",
+"to reveal a secret by mistake",
+"to avoid starvation or poverty",
+"to boast about oneself",
+"to carry a grievance"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0338",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to turn a deaf ear</i></b></p>",
+"options": [
+"to avoid coming to the main point",
+"to reveal a secret by mistake",
+"to stop something at an early stage",
+"to refuse to listen",
+"feeling unwell"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0339",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to bite off more than one can chew</i></b></p>",
+"options": [
+"to tease or joke with someone",
+"to make more effort than expected",
+"to take on more than one can handle",
+"to suspect something is wrong",
+"to understand the hidden meaning"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0340",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to cut corners</i></b></p>",
+"options": [
+"to make more effort than expected",
+"to lose an opportunity",
+"to do something cheaply or carelessly",
+"to understand the hidden meaning",
+"to make peace"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0341",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to get cold feet</i></b></p>",
+"options": [
+"to be in strong disagreement",
+"to take on more than one can handle",
+"to make more effort than expected",
+"it is your turn to decide or act",
+"to become nervous and back out"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0342",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to go the extra mile</i></b></p>",
+"options": [
+"a very important or happy day",
+"to stop trying after early success",
+"to disclose secret information",
+"to regret something that cannot be undone",
+"to make more effort than expected"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0343",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>in hot water</i></b></p>",
+"options": [
+"in trouble",
+"a very important or happy day",
+"a controversial issue",
+"to carry a grievance",
+"to hope for a good outcome"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0344",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to keep one's fingers crossed</i></b></p>",
+"options": [
+"to lose an opportunity",
+"to hope for a good outcome",
+"to do something cheaply or carelessly",
+"to stop working on something",
+"to make peace"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0345",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to make ends meet</i></b></p>",
+"options": [
+"to make people feel comfortable at the start",
+"to become nervous and back out",
+"to manage with the money one has",
+"very rarely",
+"in trouble"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0346",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to miss the boat</i></b></p>",
+"options": [
+"a lot of fuss about a small matter",
+"to attract the most attention",
+"in trouble",
+"extremely happy",
+"to lose an opportunity"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0347",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>on cloud nine</i></b></p>",
+"options": [
+"extremely happy",
+"to stop trying after early success",
+"to work or study late into the night",
+"to do something cheaply or carelessly",
+"to refuse to listen"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0348",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to spill the beans</i></b></p>",
+"options": [
+"to disclose secret information",
+"to make more effort than expected",
+"to attract the most attention",
+"to avoid starvation or poverty",
+"to agree fully with someone"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0349",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to take with a pinch of salt</i></b></p>",
+"options": [
+"to manage with the money one has",
+"to become nervous and back out",
+"to not believe something completely",
+"to reveal a secret by mistake",
+"a controversial issue"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0350",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>under the weather</i></b></p>",
+"options": [
+"to discuss private matters openly",
+"something good that first seemed bad",
+"feeling unwell",
+"to face the same difficult situation",
+"to try every possible means"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0351",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to add fuel to the fire</i></b></p>",
+"options": [
+"to make more effort than expected",
+"to boast about oneself",
+"a very important or happy day",
+"to hope for a good outcome",
+"to make a bad situation worse"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0352",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>a piece of cake</i></b></p>",
+"options": [
+"to stop something at an early stage",
+"something very easy",
+"to show cowardice",
+"to try every possible means",
+"to face the same difficult situation"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0353",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to be all ears</i></b></p>",
+"options": [
+"to listen eagerly",
+"to admit defeat",
+"feeling unwell",
+"to make more effort than expected",
+"to attract the most attention"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0354",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to bury the hatchet</i></b></p>",
+"options": [
+"to attract the most attention",
+"to avoid coming to the main point",
+"extremely happy",
+"to make peace",
+"to not believe something completely"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0355",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to face the music</i></b></p>",
+"options": [
+"a very important or happy day",
+"to accept the consequences of one's actions",
+"to refuse to listen",
+"to boast about oneself",
+"something very easy"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0356",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>the ball is in your court</i></b></p>",
+"options": [
+"to lose an opportunity",
+"to accept the consequences of one's actions",
+"to hope for a good outcome",
+"to admit defeat",
+"it is your turn to decide or act"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0357",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>a hot potato</i></b></p>",
+"options": [
+"to avoid taking sides",
+"to discuss private matters openly",
+"in trouble",
+"a controversial issue",
+"to face the same difficult situation"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0358",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to steal the show</i></b></p>",
+"options": [
+"to listen eagerly",
+"to avoid taking sides",
+"very rarely",
+"something very easy",
+"to attract the most attention"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0359",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to throw in the towel</i></b></p>",
+"options": [
+"to accept the consequences of one's actions",
+"a controversial issue",
+"to take on more than one can handle",
+"to admit defeat",
+"to hope for a good outcome"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0360",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to have a chip on one's shoulder</i></b></p>",
+"options": [
+"a controversial issue",
+"to manage with the money one has",
+"feeling unwell",
+"to understand the hidden meaning",
+"to carry a grievance"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0361",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to smell a rat</i></b></p>",
+"options": [
+"to make peace",
+"to suspect something is wrong",
+"to make a bad situation worse",
+"to agree fully with someone",
+"something very easy"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0362",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>a white elephant</i></b></p>",
+"options": [
+"to do something cheaply or carelessly",
+"feeling unwell",
+"a costly possession that is of little use",
+"to take on more than one can handle",
+"to do things in the wrong order"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0363",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to be at loggerheads</i></b></p>",
+"options": [
+"to be in strong disagreement",
+"to not believe something completely",
+"something good that first seemed bad",
+"to agree fully with someone",
+"to take on more than one can handle"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0364",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to read between the lines</i></b></p>",
+"options": [
+"to suspect something is wrong",
+"to understand the hidden meaning",
+"something good that first seemed bad",
+"to boast about oneself",
+"to describe exactly what is causing a problem"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0365",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to leave no stone unturned</i></b></p>",
+"options": [
+"to avoid taking sides",
+"to try every possible means",
+"to take on more than one can handle",
+"to stop trying after early success",
+"to hope for a good outcome"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0366",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to nip in the bud</i></b></p>",
+"options": [
+"to attract the most attention",
+"to admit defeat",
+"to stop something at an early stage",
+"to make more effort than expected",
+"to stop trying after early success"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0367",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to rest on one's laurels</i></b></p>",
+"options": [
+"to make peace",
+"to stop working on something",
+"a costly possession that is of little use",
+"to stop trying after early success",
+"to make people feel comfortable at the start"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0368",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>a red-letter day</i></b></p>",
+"options": [
+"a very important or happy day",
+"extremely happy",
+"to understand the hidden meaning",
+"to listen eagerly",
+"feeling unwell"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0369",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to show the white feather</i></b></p>",
+"options": [
+"to suspect something is wrong",
+"something very easy",
+"to show cowardice",
+"to reveal a secret by mistake",
+"it is your turn to decide or act"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0370",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to sit on the fence</i></b></p>",
+"options": [
+"to avoid coming to the main point",
+"to hope for a good outcome",
+"to accept the consequences of one's actions",
+"to avoid taking sides",
+"to tease or joke with someone"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0371",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to be in the same boat</i></b></p>",
+"options": [
+"to attract the most attention",
+"to refuse to listen",
+"to accept the consequences of one's actions",
+"to avoid taking sides",
+"to face the same difficult situation"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0372",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to put the cart before the horse</i></b></p>",
+"options": [
+"something good that first seemed bad",
+"to avoid starvation or poverty",
+"to work or study late into the night",
+"to do things in the wrong order",
+"to listen eagerly"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0373",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to blow one's own trumpet</i></b></p>",
+"options": [
+"to make people feel comfortable at the start",
+"to carry a grievance",
+"to boast about oneself",
+"to understand the hidden meaning",
+"to work or study late into the night"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0374",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to keep the wolf from the door</i></b></p>",
+"options": [
+"to make a bad situation worse",
+"a lot of fuss about a small matter",
+"to become nervous and back out",
+"to avoid coming to the main point",
+"to avoid starvation or poverty"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0375",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>to wash one's dirty linen in public</i></b></p>",
+"options": [
+"to be in strong disagreement",
+"to discuss private matters openly",
+"a lot of fuss about a small matter",
+"to describe exactly what is causing a problem",
+"to make people feel comfortable at the start"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0376",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the option that best expresses the meaning of the idiom: <b><i>a storm in a teacup</i></b></p>",
+"options": [
+"a very important or happy day",
+"a lot of fuss about a small matter",
+"to lose an opportunity",
+"to make peace",
+"to admit defeat"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0377",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who loves books</b></p>",
+"options": [
+"antonym",
+"bibliophile",
+"emigrant",
+"glutton",
+"panacea"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0378",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who cannot be corrected</b></p>",
+"options": [
+"misanthrope",
+"fable",
+"acrophobia",
+"incorrigible",
+"omnipresent"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0379",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>one who knows everything</b></p>",
+"options": [
+"omniscient",
+"pessimist",
+"epitaph",
+"fratricide",
+"invisible"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0380",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a government by the people</b></p>",
+"options": [
+"epitaph",
+"novice",
+"democracy",
+"omnipresent",
+"insolvent"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0381",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a speech made without preparation</b></p>",
+"options": [
+"pessimist",
+"extempore",
+"omniscient",
+"herbivore",
+"illegible"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0382",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who does not believe in God</b></p>",
+"options": [
+"polyglot",
+"atheist",
+"optimist",
+"agenda",
+"meticulous"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0383",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>that which cannot be read</b></p>",
+"options": [
+"pessimist",
+"novice",
+"illegible",
+"polyglot",
+"autobiography"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0384",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>that which cannot be seen</b></p>",
+"options": [
+"antidote",
+"invisible",
+"incorrigible",
+"extempore",
+"inevitable"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0385",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who walks in sleep</b></p>",
+"options": [
+"panacea",
+"somnambulist",
+"bibliophile",
+"invisible",
+"glutton"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0386",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>fear of heights</b></p>",
+"options": [
+"fable",
+"ornithology",
+"incorrigible",
+"acrophobia",
+"atheist"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0387",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a place where bees are kept</b></p>",
+"options": [
+"sinecure",
+"democracy",
+"antonym",
+"apiary",
+"illegible"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0388",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a list of items to be discussed at a meeting</b></p>",
+"options": [
+"novice",
+"fable",
+"meticulous",
+"decade",
+"agenda"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0389",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>one who looks on the bright side</b></p>",
+"options": [
+"illegible",
+"optimist",
+"novice",
+"emigrant",
+"democracy"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0390",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>one who looks on the dark side</b></p>",
+"options": [
+"agenda",
+"polyglot",
+"pessimist",
+"orphanage",
+"glutton"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0391",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who eats too much</b></p>",
+"options": [
+"misanthrope",
+"rebellion",
+"glutton",
+"apiary",
+"emigrant"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0392",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a story in which animals speak</b></p>",
+"options": [
+"fable",
+"ornithology",
+"sinecure",
+"pessimist",
+"optimist"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0393",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>killing of one's own brother</b></p>",
+"options": [
+"herbivore",
+"antonym",
+"fratricide",
+"insolvent",
+"misanthrope"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0394",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who is new to a profession</b></p>",
+"options": [
+"herbivore",
+"agenda",
+"novice",
+"fragile",
+"apiary"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0395",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a word that means the opposite of another</b></p>",
+"options": [
+"insolvent",
+"emigrant",
+"illegible",
+"optimist",
+"antonym"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0396",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>the study of birds</b></p>",
+"options": [
+"insolvent",
+"somnambulist",
+"psychology",
+"inevitable",
+"ornithology"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0397",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>the study of the human mind</b></p>",
+"options": [
+"meticulous",
+"glutton",
+"extempore",
+"psychology",
+"illegible"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0398",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who hates mankind</b></p>",
+"options": [
+"acrophobia",
+"misanthrope",
+"decade",
+"epitaph",
+"somnambulist"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0399",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a cure for all diseases</b></p>",
+"options": [
+"illegible",
+"invisible",
+"panacea",
+"bibliophile",
+"epitaph"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0400",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>that which is easily broken</b></p>",
+"options": [
+"invisible",
+"polyglot",
+"fragile",
+"agenda",
+"omniscient"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0401",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>one who is present everywhere</b></p>",
+"options": [
+"illegible",
+"antonym",
+"atheist",
+"omnipresent",
+"rebellion"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0402",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>an animal that eats only plants</b></p>",
+"options": [
+"pessimist",
+"omniscient",
+"herbivore",
+"rebellion",
+"panacea"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0403",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a written account of one's own life</b></p>",
+"options": [
+"atheist",
+"apiary",
+"autobiography",
+"ornithology",
+"inevitable"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0404",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who leaves his country to live elsewhere</b></p>",
+"options": [
+"omnipresent",
+"antidote",
+"monogamy",
+"orphanage",
+"emigrant"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0405",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>the practice of having one spouse</b></p>",
+"options": [
+"herbivore",
+"rebellion",
+"monogamy",
+"illegible",
+"fable"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0406",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a place where orphans live</b></p>",
+"options": [
+"antidote",
+"orphanage",
+"fratricide",
+"extempore",
+"illegible"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0407",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>that which cannot be avoided</b></p>",
+"options": [
+"inevitable",
+"herbivore",
+"novice",
+"agenda",
+"optimist"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0408",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who is very careful about small details</b></p>",
+"options": [
+"monogamy",
+"omniscient",
+"orphanage",
+"meticulous",
+"invisible"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0409",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a sudden and violent rise of the people against the government</b></p>",
+"options": [
+"omniscient",
+"decade",
+"psychology",
+"rebellion",
+"apiary"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0410",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>an office with high pay but little work</b></p>",
+"options": [
+"fable",
+"ornithology",
+"sinecure",
+"autobiography",
+"apiary"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0411",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>one who is unable to pay debts</b></p>",
+"options": [
+"antidote",
+"apiary",
+"insolvent",
+"pessimist",
+"bibliophile"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0412",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>words written on a tomb</b></p>",
+"options": [
+"insolvent",
+"pessimist",
+"ornithology",
+"epitaph",
+"polyglot"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0413",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a medicine that counters a poison</b></p>",
+"options": [
+"emigrant",
+"monogamy",
+"inevitable",
+"novice",
+"antidote"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0414",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a period of ten years</b></p>",
+"options": [
+"autobiography",
+"democracy",
+"decade",
+"illegible",
+"omniscient"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0415",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a person who speaks many languages</b></p>",
+"options": [
+"glutton",
+"fable",
+"ornithology",
+"polyglot",
+"somnambulist"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0416",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the one word that can be substituted for: <b>a handwriting that cannot be read</b></p>",
+"options": [
+"invisible",
+"illegible",
+"epitaph",
+"extempore",
+"meticulous"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0417",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"accommoddate",
+"accomomdate",
+"accommodate",
+"acommodate",
+"accmomodate"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0418",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"achievemennt",
+"achhievement",
+"acchievement",
+"achievvement",
+"achievement"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0419",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"acqauintance",
+"acqueintance",
+"acuqaintance",
+"acquainntance",
+"acquaintance"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0420",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"consicentious",
+"conscientiaus",
+"consscientious",
+"consceintious",
+"conscientious"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0421",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"emabrrass",
+"embaarrass",
+"embararss",
+"embarrass",
+"embarraass"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0422",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"entreepreneur",
+"entrepreneor",
+"entreppreneur",
+"entrerpeneur",
+"entrepreneur"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0423",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"guarantee",
+"guaranntee",
+"guaarantee",
+"guaranttee",
+"gaurantee"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0424",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"hraass",
+"harsas",
+"harass",
+"haarss",
+"haras"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0425",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"indapendent",
+"indepednent",
+"independeent",
+"independent",
+"indepenndent"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0426",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"liasion",
+"liaisson",
+"liaison",
+"liaiosn",
+"liiaison"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0427",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"mainteannce",
+"maintenance",
+"maiintenance",
+"maitnenance",
+"maintanance"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0428",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"milllennium",
+"millennium",
+"milleennium",
+"millennnium",
+"millenniium"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0429",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"necessary",
+"necessarry",
+"nececsary",
+"neccessary",
+"necesssary"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0430",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"occcasionally",
+"occasionaally",
+"occaasionally",
+"occasionally",
+"occesionally"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0431",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"occurrence",
+"occurrecne",
+"occuurrence",
+"occurrnece",
+"occcurrence"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0432",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"persevearnce",
+"perseverance",
+"perseveraance",
+"peerseverance",
+"perseverannce"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0433",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"priviilege",
+"privileege",
+"privilege",
+"priivilege",
+"privvilege"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0434",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"questinonaire",
+"quesstionnaire",
+"questionaire",
+"questionnaire",
+"questiannaire"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0435",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"resommend",
+"recomend",
+"reecommend",
+"recommend",
+"reccommend"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0436",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"rhythm",
+"rhythhm",
+"ryhthm",
+"rhtyhm",
+"rhhythm"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0437",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"sepaarte",
+"sepaarate",
+"separate",
+"separatte",
+"separrate"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0438",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"threhsold",
+"thrsehold",
+"threshhold",
+"threshold",
+"thresshold"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0439",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"unneecessary",
+"unnecessaary",
+"unnecessary",
+"unneceessary",
+"unnnecessary"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0440",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"vaacuum",
+"vecuum",
+"vacuuum",
+"vacuum",
+"vacuom"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0441",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"withhold",
+"withhhold",
+"withhodl",
+"wethhold",
+"wihthold"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0442",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"bureeaucracy",
+"bueraucracy",
+"buureaucracy",
+"bureaucraacy",
+"bureaucracy"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0443",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"connoissuer",
+"connoisseur",
+"connoisseru",
+"connoiisseur",
+"connnoisseur"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0444",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"definitely",
+"definiitely",
+"definiteely",
+"definietly",
+"definitaly"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0445",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"exaggerate",
+"exaggeraate",
+"exaggeerate",
+"exagerate",
+"exaaggerate"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0446",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"fluorescent",
+"fluoresceent",
+"fluoorescent",
+"fluoresccent",
+"flluorescent"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0447",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"govenrment",
+"governmment",
+"governmennt",
+"government",
+"governmeent"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0448",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"hieerarchy",
+"hierarcchy",
+"hierrarchy",
+"hierarchy",
+"hiierarchy"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0449",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"jeopaardise",
+"jeopardiise",
+"jeopardise",
+"jeopardice",
+"jeopardisse"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0450",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"knowledgeablle",
+"knowledgeable",
+"knowledgebale",
+"knowledgeaable",
+"knnowledgeable"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0451",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"maoneuvre",
+"menoeuvre",
+"manoeuvre",
+"mannoeuvre",
+"manoeuvvre"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0452",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"nooticeable",
+"noitceable",
+"noticeabble",
+"noticeeable",
+"noticeable"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0453",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"palriament",
+"parliament",
+"parliement",
+"parrliament",
+"parliameent"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0454",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"receivve",
+"rceeive",
+"reeceive",
+"recceive",
+"receive"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0455",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"superrsede",
+"superseede",
+"superseed",
+"supersede",
+"suupersede"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0456",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"tommorrow",
+"tomorrwo",
+"tomorrow",
+"tomrorow",
+"toomrrow"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0457",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"commtitee",
+"commiittee",
+"coommittee",
+"committee",
+"commmittee"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0458",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"conveneince",
+"conveniense",
+"conveenience",
+"convenience",
+"convvenience"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0459",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"daterrent",
+"deterrrent",
+"deterrent",
+"detterrent",
+"deeterrent"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0460",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"discpiline",
+"disciipline",
+"discipline",
+"disccipline",
+"disciplline"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0461",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"fulfil",
+"fulfiil",
+"fulffil",
+"fuulfil",
+"flufil"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0462",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"huomrous",
+"humorouus",
+"humoorous",
+"huumorous",
+"humorous"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0463",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"irresistiible",
+"irresistibble",
+"irrresistible",
+"irresistible",
+"irresistiblle"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0464",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"lightninng",
+"lighttning",
+"lightning",
+"liightning",
+"ligghtning"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0465",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"mischeivous",
+"miscihevous",
+"mischievous",
+"mischievouus",
+"mischiveous"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "va-voc-0466",
+"section": "VA",
+"chapter": "va-voc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Choose the correctly spelt word.</p>",
+"options": [
+"omisseon",
+"omisssion",
+"ommission",
+"omission",
+"omiscion"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+}
+]
+}

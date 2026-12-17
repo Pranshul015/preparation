@@ -291,7 +291,7 @@ export async function testResult(id: string) {
   const chapterIds = [...new Set(rows.map((r) => r.chapter))];
   const chapters = chapterIds
     .map((c) => ({ chapter: c, name: CHAPTER_NAME[c] || c, section: CHAPTER_SECTION[c] || "", ...agg(rows.filter((r) => r.chapter === c)) }))
-    .sort((a, b) => (a.accuracy ?? -1) - (b.accuracy ?? -1));
+    .sort((a, b) => (a.accuracy ?? 2) - (b.accuracy ?? 2) || b.total - a.total);
   return { test: t, overall: agg(rows), sections, chapters, rows };
 }
 

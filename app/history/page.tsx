@@ -23,7 +23,7 @@ export default async function HistoryPage() {
     agg.set(c.chapter, a);
   }
   const chapters = [...agg.entries()]
-    .map(([id, a]) => ({ id, ...a, acc: a.attempted ? a.correct / a.attempted : -1 }))
+    .map(([id, a]) => ({ id, ...a, acc: a.attempted ? a.correct / a.attempted : 2 }))
     .sort((x, y) => x.acc - y.acc);
 
   const W = 640, H = 220, P = 30;

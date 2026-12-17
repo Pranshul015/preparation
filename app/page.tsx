@@ -4,13 +4,17 @@ import { activeTest, bankStats, closeExpired, history } from "@/lib/tests";
 import { CHAPTERS, SECTIONS } from "@/lib/chapters";
 import TopNav from "@/components/TopNav";
 import NewTestForms from "./NewTestForms";
+import LoadBank from "@/components/LoadBank";
+import { bankSize } from "@/lib/bank";
 
 export const dynamic = "force-dynamic";
+// Loading the question bank can take a while on the first run.
+export const maxDuration = 300;
 
 export default async function Home() {
   await requireSignIn();
   await closeExpired();
-  const [active, left, hist] = await Promise.all([activeTest(), bankStats(), history()]);
+  const [active, left, hist, size] = await Promise.all([activeTest(), bankStats(), history(), bankSize()]);
   const leftBy: Record<string, number> = {};
   const leftSec: Record<string, number> = {};
   for (const r of left) {
@@ -31,6 +35,14 @@ export default async function Home() {
               <b>{active.title}</b> is {active.status === "in_progress" ? "in progress" : "ready to start"}.
             </div>
             <Link className="button primary" href={`/test/${active.id}`}>{active.status === "in_progress" ? "Resume" : "Open"}</Link>
+          </section>
+        )}
+
+        {size === 0 && (
+          <section className="card stack" style={{ marginTop: 20 }}>
+            <h2 style={{ margin: 0 }}>One-time setup: load the question bank</h2>
+            <p>The database is empty. Load the built-in bank of about 4,000 questions to start taking tests.</p>
+            <LoadBank label="Load question bank" />
           </section>
         )}
 

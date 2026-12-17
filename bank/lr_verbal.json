@@ -1,0 +1,3894 @@
+{
+"passages": [
+{
+"id": "p-lr-ptf-0001",
+"section": "LR",
+"chapter": "lr-ptf",
+"title": "Read the passage and judge each inference that follows.",
+"body": "<p>India's services sector now contributes more than half of the country's economic output, while agriculture contributes less than a fifth. Yet agriculture still employs about two-fifths of the workforce. As a result, income per worker in farming is much lower than in services. Economists argue that moving workers out of low-productivity farming into manufacturing and services is key to raising incomes, but manufacturing has grown more slowly than hoped and has not absorbed as many workers as expected.</p><p>Examine each inference separately in the context of the passage and decide its degree of truth or falsity.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-ptf-0007",
+"section": "LR",
+"chapter": "lr-ptf",
+"title": "Read the passage and judge each inference that follows.",
+"body": "<p>A survey of 2,000 working professionals in five Indian cities found that average commute times had risen by twenty per cent over five years. Bengaluru reported the longest average commute, while Pune showed the sharpest increase. Most respondents said they would accept a slightly lower salary in exchange for the option to work from home two days a week. Companies, however, have been calling employees back to offices in larger numbers since last year.</p><p>Examine each inference separately in the context of the passage and decide its degree of truth or falsity.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-ptf-0013",
+"section": "LR",
+"chapter": "lr-ptf",
+"title": "Read the passage and judge each inference that follows.",
+"body": "<p>The state government launched a scheme last year to give bicycles to girls who enrol in class nine. In the districts where the scheme was implemented first, enrolment of girls in class nine rose by fifteen per cent, while it rose by three per cent in other districts. Teachers report that girls who live more than five kilometres from school have benefited the most. The scheme will be extended to all districts next year.</p><p>Examine each inference separately in the context of the passage and decide its degree of truth or falsity.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-ptf-0019",
+"section": "LR",
+"chapter": "lr-ptf",
+"title": "Read the passage and judge each inference that follows.",
+"body": "<p>Sales of two-wheelers in rural areas grew strongly this festive season, after two years of weak demand. Dealers attribute the rise to a good monsoon, which raised farm incomes, and to easier loan offers from finance companies. Sales of cars in rural areas also grew, though at a slower rate than two-wheelers. Some analysts caution that a part of the demand may be pent-up purchases that had been postponed earlier.</p><p>Examine each inference separately in the context of the passage and decide its degree of truth or falsity.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0001",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 40% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0007",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 3 years of work experience after graduation;</li><li>have secured at least 45% marks in the selection test;</li><li>have secured at least 40% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 60% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0013",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 3 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 50% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0019",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 45% marks in the selection test;</li><li>have secured at least 40% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 60% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0025",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 45% marks in the selection test;</li><li>have secured at least 40% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 60% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0031",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 55% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 50% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 60% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0037",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 55% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 50% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 60% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0043",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 55% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 45% marks in the selection test;</li><li>have secured at least 40% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 60% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 60% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0049",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 40% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0055",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 55% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 50% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 60% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0061",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 55% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 45% marks in the selection test;</li><li>have secured at least 50% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 60% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 60% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0067",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 3 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 50% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0073",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 2 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 50% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+},
+{
+"id": "p-lr-sel-0079",
+"section": "LR",
+"chapter": "lr-sel",
+"title": "Read the conditions carefully and answer the questions that follow.",
+"body": "<p>A company wants to recruit management trainees. A candidate must:</p><ol><li>be at least 21 and not more than 30 years old as on 1 December 2026;</li><li>be a graduate with at least 60% marks;</li><li>have at least 3 years of work experience after graduation;</li><li>have secured at least 50% marks in the selection test;</li><li>have secured at least 40% marks in the interview.</li></ol><p>However, if a candidate satisfies all the conditions except:</p><ol type='a'><li>(2), but is a postgraduate with at least 65% marks, the case is to be referred to the General Manager;</li><li>(3), but has at least one year of experience and secured at least 65% marks in the selection test, the case is to be referred to the Director.</li></ol><p>In each question below, details of one candidate are given. You have to decide on the basis of the conditions given and the information provided. You are not to assume anything other than the information provided. All candidates are graduates.</p>",
+"source": "claude"
+}
+],
+"questions": [
+{
+"id": "lr-sc-0001",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> Regular exercise reduces the risk of heart disease. Many young professionals in cities do not exercise at all.</p><p><b>Conclusions:</b><br>I. Many young professionals in cities face a higher risk of heart disease than those who exercise regularly.<br>II. All people who exercise are free from heart disease.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0002",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> The bank has announced that interest on fixed deposits will fall by half a per cent from next month.</p><p><b>Conclusions:</b><br>I. Depositors will earn less on new fixed deposits from next month.<br>II. The bank is about to close.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0003",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> All the trains to Nashik were cancelled today due to heavy rain on the tracks.</p><p><b>Conclusions:</b><br>I. No one could travel from Mumbai to Nashik today.<br>II. The rain affected train services to Nashik today.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0004",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> Only students who score above 80 per cent will be eligible for the scholarship. Ravi scored 78 per cent.</p><p><b>Conclusions:</b><br>I. Ravi is not eligible for the scholarship.<br>II. Ravi did not study hard.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0005",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> Every member of the club must pay the annual fee before March. Meena has not paid the fee and it is April.</p><p><b>Conclusions:</b><br>I. Meena has not met the club's fee rule.<br>II. Meena will be expelled from the club.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0006",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> The government has made helmets compulsory for both riders and pillion passengers on two-wheelers.</p><p><b>Conclusions:</b><br>I. Pillion passengers without helmets are breaking the rule.<br>II. Helmets are not needed in cars.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0007",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> The library will remain closed on all public holidays. Tomorrow is a public holiday.</p><p><b>Conclusions:</b><br>I. The library will be closed tomorrow.<br>II. The library is open on all other days.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0008",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> Some of the employees have been working from home since the office was renovated.</p><p><b>Conclusions:</b><br>I. All employees will work from home permanently.<br>II. The office renovation affected where some employees work.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0009",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> The price of onions has risen sharply after unseasonal rain damaged the crop.</p><p><b>Conclusions:</b><br>I. Damage to the crop has contributed to higher onion prices.<br>II. Onion prices will never fall again.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0010",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> None of the students in the class has failed the mathematics test.</p><p><b>Conclusions:</b><br>I. Every student in the class passed the mathematics test.<br>II. The test was very easy.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0011",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> The museum allows free entry to children below twelve years of age. Arun is ten years old.</p><p><b>Conclusions:</b><br>I. Arun can enter the museum free.<br>II. Arun's parents must pay for his entry.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0012",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> The new metro line has reduced travel time between the two suburbs from one hour to twenty minutes.</p><p><b>Conclusions:</b><br>I. Commuters between the two suburbs can now travel faster.<br>II. Road traffic between the suburbs has disappeared.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0013",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> A survey shows that 70 per cent of the town's residents read a newspaper daily.</p><p><b>Conclusions:</b><br>I. Some residents of the town do not read a newspaper daily.<br>II. Newspapers are the main source of news for all residents.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0014",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> All the doctors in the hospital are on duty during the emergency drill. Dr Rao is a doctor in the hospital.</p><p><b>Conclusions:</b><br>I. Dr Rao is on duty during the emergency drill.<br>II. Dr Rao is the head of the hospital.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0015",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> Rainfall this year was 30 per cent below normal in the district.</p><p><b>Conclusions:</b><br>I. The district received less rain than usual this year.<br>II. Farmers in the district will receive compensation.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sc-0016",
+"section": "LR",
+"chapter": "lr-sc",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two conclusions. Decide which conclusion(s) definitely follow(s) from the statement.</p><p><b>Statement:</b> Either the match will be played in Pune or it will be cancelled. The Pune stadium is under repair and cannot host matches.</p><p><b>Conclusions:</b><br>I. The match will be cancelled.<br>II. The match will be played in another city.</p>",
+"options": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Either conclusion I or II follows",
+"Neither conclusion I nor II follows",
+"Both conclusions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0001",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The school has decided to start a counselling cell for students.</p><p><b>Assumptions:</b><br>I. Some students may need counselling support.<br>II. Students do not talk to their parents.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0002",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> 'Buy two shirts and get one free' — an advertisement by a clothing store.</p><p><b>Assumptions:</b><br>I. Customers are attracted by free offers.<br>II. The store is losing money on shirts.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0003",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The municipal corporation has asked citizens to use water carefully this summer.</p><p><b>Assumptions:</b><br>I. Water supply may be short this summer.<br>II. Citizens will follow the corporation's request to some extent.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0004",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> 'Carry an umbrella; the weather office has forecast rain.' — A mother to her son.</p><p><b>Assumptions:</b><br>I. The weather forecast is likely to be reliable.<br>II. Her son has an umbrella.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0005",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The company will hire fifty fresh graduates this year and train them for six months.</p><p><b>Assumptions:</b><br>I. Fresh graduates need training before they can work effectively.<br>II. Experienced workers are not available at all.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0006",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> Please submit your application online; paper forms will not be accepted.</p><p><b>Assumptions:</b><br>I. Applicants have access to the internet.<br>II. Paper forms are difficult to process.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0007",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The government has reduced the tax on electric vehicles to encourage their use.</p><p><b>Assumptions:</b><br>I. A lower tax can make electric vehicles more attractive to buyers.<br>II. All petrol vehicles will be banned soon.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0008",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The college has made attendance of 75 per cent compulsory for appearing in exams.</p><p><b>Assumptions:</b><br>I. Attendance helps students learn better.<br>II. Students would attend less if it were not compulsory.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0009",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> 'Use our toothpaste for whiter teeth in seven days.' — An advertisement.</p><p><b>Assumptions:</b><br>I. People want whiter teeth.<br>II. Other toothpastes do not clean teeth.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0010",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The airline has started an extra daily flight between Pune and Delhi.</p><p><b>Assumptions:</b><br>I. There is enough demand for an additional flight on this route.<br>II. Trains between Pune and Delhi will stop running.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0011",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> To reduce traffic jams, the city has decided to build a flyover at the busy junction.</p><p><b>Assumptions:</b><br>I. The flyover will help ease traffic at the junction.<br>II. Traffic jams occur only at that junction.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0012",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The hospital has asked visitors to wear masks inside the building.</p><p><b>Assumptions:</b><br>I. Masks can reduce the spread of infection.<br>II. Visitors will refuse to wear masks.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0013",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The library has extended its timings till 10 pm during the exam season.</p><p><b>Assumptions:</b><br>I. Students would use the library in the late evening during exams.<br>II. The library has too few books.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0014",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> 'Do not lean out of the window.' — A notice in a train.</p><p><b>Assumptions:</b><br>I. Leaning out of the window can be dangerous.<br>II. Passengers read notices.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0015",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The finance minister announced a new savings scheme with a higher interest rate for senior citizens.</p><p><b>Assumptions:</b><br>I. Senior citizens prefer safe savings options.<br>II. Young people do not save money.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0016",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The company has asked its staff to switch off lights and computers before leaving.</p><p><b>Assumptions:</b><br>I. Doing so will help reduce electricity costs.<br>II. The staff usually stay late.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0017",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> The state plans to open a medical college in every district by 2030.</p><p><b>Assumptions:</b><br>I. More doctors are needed in the state.<br>II. Students from districts cannot study elsewhere.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-sa-0018",
+"section": "LR",
+"chapter": "lr-sa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two assumptions. An assumption is something taken for granted. Decide which assumption(s) is/are implicit in the statement.</p><p><b>Statement:</b> 'Admissions are open; seats are limited.' — Notice outside a coaching centre.</p><p><b>Assumptions:</b><br>I. Students will want to join the centre.<br>II. The centre is the best in the city.</p>",
+"options": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Either assumption I or II is implicit",
+"Neither assumption I nor II is implicit",
+"Both assumptions I and II are implicit"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0001",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> Many students in a rural district drop out of school after class eight because the nearest high school is twenty kilometres away.</p><p><b>Courses of action:</b><br>I. The government should open high schools closer to these villages.<br>II. Students who drop out should be fined.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0002",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> Several cases of food poisoning have been reported after a wedding feast in a town.</p><p><b>Courses of action:</b><br>I. The health department should collect food samples and examine the caterer's kitchen.<br>II. All weddings in the town should be banned.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0003",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> The number of road accidents on a highway stretch has risen sharply due to speeding.</p><p><b>Courses of action:</b><br>I. Speed cameras should be installed on the stretch and fines strictly collected.<br>II. The highway should be closed permanently.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0004",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> A company finds that many customers complain about late deliveries.</p><p><b>Courses of action:</b><br>I. The company should study its delivery process to find the causes of delay.<br>II. The company should stop taking orders from distant places altogether.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0005",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> A large number of fake currency notes have been found in circulation in a city.</p><p><b>Courses of action:</b><br>I. Banks should be alerted and given machines to detect fake notes.<br>II. All currency notes in the city should be withdrawn.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0006",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> The water level in the city's main reservoir has fallen to a ten-year low before the monsoon.</p><p><b>Courses of action:</b><br>I. The municipal corporation should start rationing water supply.<br>II. Citizens should be asked to avoid wasting water.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0007",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> Students of a college have complained that the canteen food is unhygienic.</p><p><b>Courses of action:</b><br>I. The college should inspect the canteen and enforce hygiene standards.<br>II. The canteen should be shut and students asked to bring food from home forever.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0008",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> A factory has been found dumping untreated waste into a river.</p><p><b>Courses of action:</b><br>I. The pollution control board should take action against the factory under the law.<br>II. All factories on the river bank should be shut immediately.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0009",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> Many senior citizens in a city find it difficult to use online banking.</p><p><b>Courses of action:</b><br>I. Banks should run simple training sessions for senior citizens.<br>II. Banks should stop all online services.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0010",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> Heavy rain has flooded low-lying areas of a town, and many families are stranded.</p><p><b>Courses of action:</b><br>I. The administration should send rescue teams and set up relief camps.<br>II. The town should be relocated to another place.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0011",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> A survey shows that most employees of a firm feel overworked.</p><p><b>Courses of action:</b><br>I. The firm should review workloads and hire more staff if needed.<br>II. All employees should be given a month's leave immediately.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0012",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> A popular tourist spot is littered with plastic waste every weekend.</p><p><b>Courses of action:</b><br>I. Dustbins should be placed and littering should be fined.<br>II. Tourists should be banned from the spot.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0013",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> There has been a sudden rise in dengue cases in a locality.</p><p><b>Courses of action:</b><br>I. The civic body should carry out fogging and remove stagnant water.<br>II. Residents should be asked to leave the locality.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0014",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> Results show that many students in the state are weak in mathematics.</p><p><b>Courses of action:</b><br>I. Teachers should be given training in better methods of teaching mathematics.<br>II. Mathematics should be removed from the syllabus.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0015",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> The price of tomatoes has risen sharply in the city due to a crop failure in nearby districts.</p><p><b>Courses of action:</b><br>I. Traders should be allowed to bring tomatoes from other states.<br>II. People should be told never to eat tomatoes.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-coa-0016",
+"section": "LR",
+"chapter": "lr-coa",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the statement and the two suggested courses of action. A course of action follows if it is practical and helps solve or reduce the problem.</p><p><b>Statement:</b> A popular website crashed during an online sale because of heavy traffic.</p><p><b>Courses of action:</b><br>I. The company should increase its server capacity before the next sale.<br>II. The company should stop holding online sales.</p>",
+"options": [
+"Only course of action I follows",
+"Only course of action II follows",
+"Either course of action I or II follows",
+"Neither course of action I nor II follows",
+"Both course of actions I and II follow"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0001",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The government increased the price of petrol by ten rupees a litre.<br>II. Bus fares in the city were raised the next week.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0002",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. Many shops in the market have closed early this week.<br>II. A curfew has been declared in the area due to violence.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0003",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The prices of vegetables have risen sharply this month.<br>II. Many people in the city have reduced their consumption of vegetables.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0004",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. Heavy rains lashed the state for three days.<br>II. Schools and colleges in the state remained closed, and several trains were cancelled.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0005",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The company recorded a sharp fall in profits this year.<br>II. The company's chairman was awarded a prize for social work.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0006",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. Several students fell ill after eating in the hostel mess.<br>II. The hostel warden has been suspended pending an inquiry.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0007",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The sale of air conditioners has risen sharply.<br>II. The demand for cold drinks has gone up this month.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0008",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The bank reduced its interest rates on home loans.<br>II. More people applied for home loans this quarter.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0009",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The river has overflowed its banks.<br>II. Many villages along the river have been flooded.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0010",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The number of tourists visiting the hill station has fallen this year.<br>II. The main road to the hill station was damaged by landslides.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0011",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The examination paper was leaked a day before the test.<br>II. The examination has been cancelled and will be held again.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0012",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. Many farmers in the region have switched from rice to millets.<br>II. The water table in the region has fallen sharply.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0013",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The prices of gold have risen to a record high.<br>II. The government has launched a new scheme for school uniforms.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0014",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. The temperature in the city crossed 45 °C today.<br>II. Many people suffered from heatstroke in the city today.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0015",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. Attendance at the stadium was very low for the match.<br>II. Ticket prices for the match were doubled.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ce-0016",
+"section": "LR",
+"chapter": "lr-ce",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Read the two statements below and decide how they are related.</p><p>I. Schools in the district reported a sharp rise in absenteeism.<br>II. Hospitals in the district reported many cases of viral fever.</p>",
+"options": [
+"Statement I is the cause and statement II is its effect",
+"Statement II is the cause and statement I is its effect",
+"Both statements I and II are independent causes",
+"Both statements I and II are effects of independent causes",
+"Both statements I and II are effects of some common cause"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0001",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should mobile phones be banned in college classrooms?</p><p><b>Arguments:</b><br>I. Yes. Phones distract students and reduce attention in class.<br>II. No. Everyone uses mobile phones these days.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0002",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should voting be made compulsory in India?</p><p><b>Arguments:</b><br>I. Yes. Higher turnout would make elected governments more representative.<br>II. No. Forcing people to vote goes against individual freedom and may lead to careless voting.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0003",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should all children learn a second language at school?</p><p><b>Arguments:</b><br>I. Yes. Learning another language improves communication and opens up opportunities.<br>II. No. Children are already busy with many subjects.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0004",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should the working week be reduced to four days?</p><p><b>Arguments:</b><br>I. Yes. Employees would get more time with their families.<br>II. No. In many sectors, a shorter week could reduce output and raise costs.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0005",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should plastic bags be banned completely?</p><p><b>Arguments:</b><br>I. Yes. They pollute rivers and harm animals for many years.<br>II. No. Plastic bags are cheap and many people like them.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0006",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should coaching classes be regulated by the government?</p><p><b>Arguments:</b><br>I. Yes. Some coaching centres charge high fees and make false claims about results.<br>II. No. All coaching classes are good.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0007",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should there be an entrance test for admission to every college course?</p><p><b>Arguments:</b><br>I. Yes. Tests are used in many countries.<br>II. No. Many people dislike tests.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0008",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should cars be banned in the old city centre?</p><p><b>Arguments:</b><br>I. Yes. This will reduce pollution and make the narrow streets safer for walkers.<br>II. No. Shops in the area depend on customers who come by car, and many could lose business.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0009",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should the retirement age be raised to 65 years?</p><p><b>Arguments:</b><br>I. Yes. People live longer and many are fit to work at 60.<br>II. No. Young people would have fewer job openings.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0010",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should students be allowed to grade their teachers?</p><p><b>Arguments:</b><br>I. Yes. It would give teachers useful feedback on their teaching.<br>II. No. Students are young.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0011",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should internet access be provided free in all villages?</p><p><b>Arguments:</b><br>I. Yes. It would help villagers get information, education and government services.<br>II. No. Villagers do not need the internet.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0012",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should junk food be banned in school canteens?</p><p><b>Arguments:</b><br>I. Yes. It harms children's health and encourages poor eating habits.<br>II. No. Children will eat junk food outside school anyway.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0013",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should India host more international sports events?</p><p><b>Arguments:</b><br>I. Yes. It brings prestige and improves sports facilities.<br>II. No. Some events have cost far more than planned and left unused stadiums.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-arg-0014",
+"section": "LR",
+"chapter": "lr-arg",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Decide which of the arguments is a 'strong' argument. A strong argument is important and directly related to the question; a weak one is minor or not directly related.</p><p><b>Question:</b> Should tax be reduced on books?</p><p><b>Arguments:</b><br>I. Yes. Cheaper books would encourage reading.<br>II. No. The government must raise money somehow.</p>",
+"options": [
+"Only argument I is strong",
+"Only argument II is strong",
+"Either argument I or II is strong",
+"Neither argument I nor II is strong",
+"Both arguments I and II are strong"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0001",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> We feel colder on a windy day than on a still day at the same temperature.</p><p><b>Reason (R):</b> Moving air carries heat away from the body faster.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0002",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Ice floats on water.</p><p><b>Reason (R):</b> Ice is denser than water.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0003",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> The sun rises in the east.</p><p><b>Reason (R):</b> The earth rotates from west to east.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0004",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Iron rusts in damp air.</p><p><b>Reason (R):</b> Rusting needs both oxygen and moisture.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0005",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Plants make their own food.</p><p><b>Reason (R):</b> Plants need sunlight for photosynthesis.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0006",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Mumbai has a humid climate.</p><p><b>Reason (R):</b> Mumbai is a hill station.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0007",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> The moon shines at night.</p><p><b>Reason (R):</b> The moon produces its own light.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0008",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Sound cannot travel through a vacuum.</p><p><b>Reason (R):</b> Sound needs a medium such as air or water to travel.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0009",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Deserts are very hot during the day and cold at night.</p><p><b>Reason (R):</b> Sand heats up and cools down quickly.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0010",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> The Ganga is the longest river in Maharashtra.</p><p><b>Reason (R):</b> The Ganga rises in the Himalayas.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0011",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Lightning is seen before thunder is heard.</p><p><b>Reason (R):</b> Light travels much faster than sound.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0012",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Cactus plants have thick, fleshy stems.</p><p><b>Reason (R):</b> Cactus plants grow in many gardens.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0013",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Salt is added to icy roads in cold countries.</p><p><b>Reason (R):</b> Salt lowers the freezing point of water.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0014",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Copper is used in electric wires.</p><p><b>Reason (R):</b> Copper is a good conductor of electricity.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0015",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> The earth has seasons.</p><p><b>Reason (R):</b> The earth is the largest planet in the solar system.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0016",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> India has a federal system of government.</p><p><b>Reason (R):</b> India has both a central government and state governments.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0017",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Penguins can fly long distances.</p><p><b>Reason (R):</b> Penguins are birds.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ar-0018",
+"section": "LR",
+"chapter": "lr-ar",
+"passage_id": null,
+"seq": 0,
+"stem": "<p><b>Assertion (A):</b> Diamonds are used for cutting glass.</p><p><b>Reason (R):</b> Diamond is the hardest natural substance.</p>",
+"options": [
+"Both A and R are true, and R is the correct explanation of A",
+"Both A and R are true, but R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true",
+"Both A and R are false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0002",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0001",
+"seq": 1,
+"stem": "<p><b>Inference:</b> Agriculture employs more workers than its share of output would suggest.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0003",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0001",
+"seq": 2,
+"stem": "<p><b>Inference:</b> Manufacturing has created as many jobs as economists expected.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0004",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0001",
+"seq": 3,
+"stem": "<p><b>Inference:</b> Many farm workers would earn more if they found jobs in services.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0005",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0001",
+"seq": 4,
+"stem": "<p><b>Inference:</b> Most of India's exports come from agriculture.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0006",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0001",
+"seq": 5,
+"stem": "<p><b>Inference:</b> Income per worker in services is lower than in farming.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0008",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0007",
+"seq": 1,
+"stem": "<p><b>Inference:</b> Commuting has become more time-consuming for professionals in these cities.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0009",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0007",
+"seq": 2,
+"stem": "<p><b>Inference:</b> Some employees who are called back to office would prefer hybrid work.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0010",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0007",
+"seq": 3,
+"stem": "<p><b>Inference:</b> Pune has the longest commute of the five cities.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 3,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0011",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0007",
+"seq": 4,
+"stem": "<p><b>Inference:</b> The survey covered professionals in rural areas.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0012",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0007",
+"seq": 5,
+"stem": "<p><b>Inference:</b> Bengaluru has more professionals than any other Indian city.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0014",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0013",
+"seq": 1,
+"stem": "<p><b>Inference:</b> Distance to school was a barrier to education for some girls.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0015",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0013",
+"seq": 2,
+"stem": "<p><b>Inference:</b> Enrolment of girls in class nine fell in districts without the scheme.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0016",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0013",
+"seq": 3,
+"stem": "<p><b>Inference:</b> The scheme is already running in every district of the state.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0017",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0013",
+"seq": 4,
+"stem": "<p><b>Inference:</b> The scheme also improved the girls' exam results.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0018",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0013",
+"seq": 5,
+"stem": "<p><b>Inference:</b> Enrolment of girls rose faster where the scheme was implemented first.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0020",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0019",
+"seq": 1,
+"stem": "<p><b>Inference:</b> Farm incomes were higher this year than in the previous two years.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 1,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0021",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0019",
+"seq": 2,
+"stem": "<p><b>Inference:</b> Two-wheeler demand in rural areas had been weak in recent years.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 0,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0022",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0019",
+"seq": 3,
+"stem": "<p><b>Inference:</b> Rural car sales grew faster than two-wheeler sales.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0023",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0019",
+"seq": 4,
+"stem": "<p><b>Inference:</b> The growth in two-wheeler sales will continue at the same pace next year.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 2,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-ptf-0024",
+"section": "LR",
+"chapter": "lr-ptf",
+"passage_id": "p-lr-ptf-0019",
+"seq": 5,
+"stem": "<p><b>Inference:</b> Finance companies stopped offering loans this festive season.</p>",
+"options": [
+"Definitely true",
+"Probably true",
+"Data inadequate",
+"Probably false",
+"Definitely false"
+],
+"answer": 4,
+"difficulty": 2,
+"source": "claude"
+},
+{
+"id": "lr-cr-0001",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>A study found that people who drink green tea daily have lower rates of heart disease. The author concludes that green tea protects against heart disease. Which of the following, if true, most weakens the conclusion?</p>",
+"options": [
+"Green tea drinkers in the study also exercised more and smoked less than others.",
+"Green tea contains less caffeine than coffee.",
+"Some people dislike the taste of green tea.",
+"Green tea is popular in many Asian countries.",
+"Heart disease is a leading cause of death worldwide."
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0002",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The city installed brighter street lights in one area, and reported crime in that area fell by 30 per cent the next year. The city council concludes that brighter lights reduce crime. Which of the following, if true, most strengthens the conclusion?</p>",
+"options": [
+"The new lights use less electricity than the old ones.",
+"The lights were installed by a private contractor.",
+"Some residents complained the lights were too bright.",
+"In similar areas without new lights, reported crime did not fall during the same period.",
+"Crime is higher in summer than in winter."
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0003",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>A company's sales rose after it hired a famous actor to advertise its shampoo. The marketing head argues that the actor's advertisements caused the rise. Which of the following is an assumption in the argument?</p>",
+"options": [
+"No other major factor, such as a price cut, caused the rise in sales during the period.",
+"Shampoo sales always rise in the summer.",
+"Famous actors charge high fees.",
+"The actor uses the shampoo himself.",
+"Competitors also used famous actors."
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0004",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Students who attend coaching classes score higher in entrance exams than those who do not. Therefore, coaching classes improve exam scores. Which of the following, if true, most weakens this argument?</p>",
+"options": [
+"Entrance exams are held once a year.",
+"Students who join coaching classes are, on average, already better prepared and more motivated before joining.",
+"Some students prefer to study alone.",
+"Many coaching classes are located in big cities.",
+"Coaching classes are expensive."
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0005",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>To reduce the number of road accidents, the government should raise the minimum age for a driving licence from 18 to 21. Which of the following, if true, most supports this proposal?</p>",
+"options": [
+"Driving tests are conducted by the transport office.",
+"Accidents are more common on highways than in cities.",
+"Drivers aged 18 to 21 are involved in a much higher share of accidents than older drivers.",
+"Many people learn to drive after the age of 25.",
+"Most cars on the road are less than ten years old."
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0006",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Online classes save travel time for students. So, all college classes should be held online. Which of the following, if true, most weakens the argument?</p>",
+"options": [
+"Some teachers are good at using technology.",
+"Online platforms are easy to use.",
+"Many students learn better through face-to-face discussion and laboratory work that cannot be done online.",
+"Many students own smartphones.",
+"Travel to college can be tiring."
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0007",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>A restaurant reduced its prices by 10 per cent, and its total revenue increased. The owner concludes that customers in the area are very sensitive to price. Which of the following, if true, most strengthens the owner's conclusion?</p>",
+"options": [
+"The number of customers rose by much more than 10 per cent after the price cut.",
+"The restaurant's costs went up during the period.",
+"The price cut was advertised only on social media.",
+"The restaurant also changed its menu.",
+"Other restaurants in the area raised their prices."
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0008",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The number of people visiting public libraries in the city has fallen by half over ten years. Hence, people in the city are reading less than before. Which of the following, if true, most weakens the argument?</p>",
+"options": [
+"Many libraries are in old buildings.",
+"The city's population has grown slightly.",
+"Sales of e-books and use of online reading apps in the city have grown sharply over the same period.",
+"Libraries in the city have reduced their opening hours.",
+"Some libraries charge a small membership fee."
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0009",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Factory X switched to a four-day working week, and its output per worker rose. The manager says other factories should do the same to raise productivity. Which of the following is an assumption on which the manager's recommendation depends?</p>",
+"options": [
+"Factory X is the largest factory in the region.",
+"Four-day weeks are common in other countries.",
+"Conditions in other factories are similar enough for the same change to have a similar effect.",
+"Workers prefer a five-day week.",
+"Output per worker cannot be measured accurately."
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0010",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>A city found that areas with more trees had fewer cases of heat-related illness. The city plans to plant trees across the city to reduce such illness. Which of the following, if true, most supports the plan?</p>",
+"options": [
+"Trees lower local temperatures by providing shade and releasing moisture into the air.",
+"Trees take several years to grow fully.",
+"The city has many parks already.",
+"Some residents are allergic to pollen.",
+"Planting trees is cheaper than building roads."
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0011",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>'Our toothpaste is recommended by more dentists than any other brand,' claims an advertisement. Which of the following, if true, most weakens the claim's value?</p>",
+"options": [
+"Dentists recommend brushing twice a day.",
+"The toothpaste is available in two flavours.",
+"The company surveyed only dentists who had received free samples from it.",
+"The advertisement was shown on television.",
+"The toothpaste is more expensive than others."
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0012",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Since the new highway opened, businesses in the town along the old road have lost customers. The town council argues that the highway caused the decline. Which of the following, if true, most strengthens the council's argument?</p>",
+"options": [
+"Businesses in other towns are doing well.",
+"The town's population has been stable.",
+"The highway was built ahead of schedule.",
+"The town has a famous temple.",
+"Most of the lost customers were travellers who used to pass through the town on the old road."
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0013",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Employees who take more holidays are rated higher by their managers. So, the company should encourage employees to take more holidays. Which of the following is an assumption in the argument?</p>",
+"options": [
+"Managers like employees who take holidays.",
+"The company has enough staff.",
+"Employees do not like their work.",
+"Holidays are expensive.",
+"Taking holidays leads to better performance, rather than better performers simply taking more holidays."
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0014",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Mobile phone use while driving has increased, and so have road accidents. Therefore, phone use is the main cause of the rise in accidents. Which of the following, if true, most weakens the argument?</p>",
+"options": [
+"Many drivers use phones for navigation.",
+"Accidents are reported more often on television.",
+"Most phones now have a driving mode.",
+"The number of vehicles on the road has doubled during the same period.",
+"Phones are cheaper than before."
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0015",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>A survey shows that people who own pets report being happier. A pet food company concludes that owning a pet makes people happier. Which of the following questions would be most useful in evaluating the conclusion?</p>",
+"options": [
+"How many pets does an average owner have?",
+"Do pet owners live in cities or villages?",
+"How old are most pets?",
+"What brand of pet food do owners buy?",
+"Were people who chose to own pets already happier before getting them?"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0016",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The government plans to cut the tax on fuel to reduce inflation. Which of the following, if true, most supports the plan?</p>",
+"options": [
+"Many people own two-wheelers.",
+"Fuel is imported from many countries.",
+"Tax revenue is used to build roads.",
+"Fuel prices change every day.",
+"Fuel costs make up a large part of transport costs, which affect the prices of most goods."
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0017",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>A shop owner noticed that sales rose on days when soft music was played in the shop. She concludes that music makes customers buy more. Which of the following, if true, most weakens her conclusion?</p>",
+"options": [
+"Music systems are not expensive.",
+"Customers said they liked the music.",
+"The shop sells clothes and shoes.",
+"The music was played at a low volume.",
+"Music was played mainly on weekends and holidays, when the shop is usually busier anyway."
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0018",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>The town's new swimming pool has been crowded every day since it opened. So the town should build a second pool. Which of the following is an assumption in this argument?</p>",
+"options": [
+"The first pool was built cheaply.",
+"Swimming is good for health.",
+"The demand for swimming will remain high and not fall after the novelty wears off.",
+"Other towns have more than one pool.",
+"Swimming lessons are available at the pool."
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0019",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>Since the introduction of a fine for littering, the streets of the city have become cleaner. Therefore, fines are the best way to keep streets clean. Which of the following, if true, most weakens the argument?</p>",
+"options": [
+"The fine is collected by the municipal corporation.",
+"Some streets are cleaner than others.",
+"At the same time, the city doubled the number of street cleaners and dustbins.",
+"Many citizens support the fine.",
+"The fine was introduced in the summer."
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-cr-0020",
+"section": "LR",
+"chapter": "lr-cr",
+"passage_id": null,
+"seq": 0,
+"stem": "<p>People who read the news daily know more about current affairs. So reading the news daily would help MBA aspirants in group discussions. Which of the following, if true, most strengthens the argument?</p>",
+"options": [
+"Group discussions last about fifteen minutes.",
+"Many newspapers are available online.",
+"Some aspirants dislike reading newspapers.",
+"MBA courses are two years long.",
+"Group discussion topics are frequently based on current affairs."
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0002",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0001",
+"seq": 1,
+"stem": "<p>Divya Joshi was born on 6 April 2003. The candidate graduated with 64% marks. The candidate has been working for 2 years since graduation. The candidate scored 50% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0003",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0001",
+"seq": 2,
+"stem": "<p>Divya Rao was born on 22 December 2001. The candidate graduated with 64% marks and completed a postgraduate degree with 70% marks. The candidate has been working for one year since graduation. The candidate scored 70% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0004",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0001",
+"seq": 3,
+"stem": "<p>Qadir Shah was born on 16 January 1999. The candidate graduated with 53% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 3 years since graduation. The candidate scored 50% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0005",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0001",
+"seq": 4,
+"stem": "<p>Divya Shah was born on 21 June 2005. The candidate graduated with 72% marks. The candidate has been working for one year since graduation. The candidate scored 70% in the selection test.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0006",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0001",
+"seq": 5,
+"stem": "<p>Sameer Pawar was born on 7 August 2001. The candidate graduated with 64% marks. The candidate has been working for 2 years since graduation. The candidate scored 45% in the selection test. The candidate scored 35% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0008",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0007",
+"seq": 1,
+"stem": "<p>Zoya Shah was born on 9 January 1996. The candidate graduated with 60% marks and completed a postgraduate degree with 63% marks. The candidate has been working for one year since graduation. The candidate scored 65% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0009",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0007",
+"seq": 2,
+"stem": "<p>Isha Desai was born on 23 December 1993. The candidate graduated with 53% marks. The candidate has been working for one year since graduation. The candidate scored 53% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0010",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0007",
+"seq": 3,
+"stem": "<p>Jatin Mehta was born on 24 September 1996. The candidate graduated with 64% marks. The candidate has been working for 6 years since graduation. The candidate scored 53% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0011",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0007",
+"seq": 4,
+"stem": "<p>Kavya Pawar was born on 24 May 2003. The candidate graduated with 57% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 6 years since graduation. The candidate scored 53% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0012",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0007",
+"seq": 5,
+"stem": "<p>Bhavin Kulkarni was born on 28 September 2002. The candidate graduated with 60% marks. The candidate scored 60% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0014",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0013",
+"seq": 1,
+"stem": "<p>Divya Mehta was born on 14 November 2006. The candidate graduated with 72% marks. The candidate has been working for 3 years since graduation. The candidate scored 50% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0015",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0013",
+"seq": 2,
+"stem": "<p>Lalit Rao was born on 17 August 2000. The candidate graduated with 57% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 6 years since graduation. The candidate scored 50% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0016",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0013",
+"seq": 3,
+"stem": "<p>Qadir Kulkarni was born on 1 November 1999. The candidate graduated with 60% marks. The candidate has been working for one year since graduation. The candidate scored 70% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0017",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0013",
+"seq": 4,
+"stem": "<p>Meera Rao was born on 9 July 2005. The candidate graduated with 60% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 3 years since graduation. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0018",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0013",
+"seq": 5,
+"stem": "<p>Nikhil Rao was born on 21 October 2005. The candidate graduated with 64% marks. The candidate has been working for 4 years since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0020",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0019",
+"seq": 1,
+"stem": "<p>Chirag Naik was born on 3 August 1997. The candidate graduated with 64% marks. The candidate has been working for 0.5 years since graduation. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0021",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0019",
+"seq": 2,
+"stem": "<p>Meera Naik was born on 12 December 1996. The candidate graduated with 72% marks. The candidate has been working for 1.5 years since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0022",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0019",
+"seq": 3,
+"stem": "<p>Sameer Kulkarni was born on 10 June 2002. The candidate graduated with 60% marks and completed a postgraduate degree with 70% marks. The candidate has been working for one year since graduation. The candidate scored 65% in the selection test.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0023",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0019",
+"seq": 4,
+"stem": "<p>Chirag Patil was born on 26 October 2005. The candidate graduated with 53% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 2 years since graduation. The candidate scored 45% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0024",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0019",
+"seq": 5,
+"stem": "<p>Divya Patil was born on 15 January 2003. The candidate graduated with 64% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 5 years since graduation. The candidate scored 60% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0026",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0025",
+"seq": 1,
+"stem": "<p>Asha Iyer was born on 26 November 2001. The candidate graduated with 53% marks. The candidate has been working for one year since graduation. The candidate scored 40% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0027",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0025",
+"seq": 2,
+"stem": "<p>Meera Rao was born on 12 April 1998. The candidate graduated with 64% marks and completed a postgraduate degree with 70% marks. The candidate has been working for one year since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0028",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0025",
+"seq": 3,
+"stem": "<p>Meera Desai was born on 6 August 2003. The candidate graduated with 72% marks. The candidate has been working for 3 years since graduation. The candidate scored 65% in the selection test.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0029",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0025",
+"seq": 4,
+"stem": "<p>Ojas Mehta was born on 9 March 1997. The candidate graduated with 60% marks. The candidate has been working for 5 years since graduation. The candidate scored 45% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0030",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0025",
+"seq": 5,
+"stem": "<p>Ojas Patil was born on 19 May 1998. The candidate graduated with 53% marks and completed a postgraduate degree with 70% marks. The candidate has been working for 5 years since graduation. The candidate scored 53% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0032",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0031",
+"seq": 1,
+"stem": "<p>Asha Shah was born on 14 June 2003. The candidate graduated with 48% marks and completed a postgraduate degree with 65% marks. The candidate has been working for 3 years since graduation. The candidate scored 50% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0033",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0031",
+"seq": 2,
+"stem": "<p>Esha Patil was born on 28 June 2004. The candidate graduated with 67% marks. The candidate has been working for one year since graduation. The candidate scored 65% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0034",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0031",
+"seq": 3,
+"stem": "<p>Tanvi Pawar was born on 10 September 1996. The candidate graduated with 59% marks and completed a postgraduate degree with 58% marks. The candidate scored 65% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0035",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0031",
+"seq": 4,
+"stem": "<p>Asha Desai was born on 10 January 1996. The candidate graduated with 48% marks. The candidate has been working for 1.5 years since graduation. The candidate scored 50% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0036",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0031",
+"seq": 5,
+"stem": "<p>Sameer Mehta was born on 4 January 2004. The candidate graduated with 67% marks. The candidate has been working for 3 years since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0038",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0037",
+"seq": 1,
+"stem": "<p>Ojas Mehta was born on 18 February 1997. The candidate graduated with 59% marks and completed a postgraduate degree with 65% marks. The candidate scored 65% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0039",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0037",
+"seq": 2,
+"stem": "<p>Ojas Shah was born on 19 October 1996. The candidate graduated with 55% marks and completed a postgraduate degree with 58% marks. The candidate has been working for one year since graduation. The candidate scored 70% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0040",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0037",
+"seq": 3,
+"stem": "<p>Varun Joshi was born on 15 March 2004. The candidate graduated with 59% marks. The candidate has been working for 5 years since graduation. The candidate scored 50% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0041",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0037",
+"seq": 4,
+"stem": "<p>Asha Joshi was born on 24 May 1995. The candidate graduated with 52% marks and completed a postgraduate degree with 65% marks. The candidate has been working for 5 years since graduation. The candidate scored 65% in the selection test.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0042",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0037",
+"seq": 5,
+"stem": "<p>Harsh Shah was born on 4 July 2002. The candidate graduated with 48% marks and completed a postgraduate degree with 61% marks. The candidate has been working for 5 years since graduation. The candidate scored 65% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0044",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0043",
+"seq": 1,
+"stem": "<p>Chirag Mehta was born on 16 July 1999. The candidate graduated with 67% marks and completed a postgraduate degree with 58% marks. The candidate has been working for 5 years since graduation. The candidate scored 53% in the selection test. The candidate scored 35% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0045",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0043",
+"seq": 2,
+"stem": "<p>Ojas Rao was born on 24 February 2004. The candidate graduated with 55% marks. The candidate has been working for one year since graduation. The candidate scored 60% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0046",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0043",
+"seq": 3,
+"stem": "<p>Jatin Kulkarni was born on 25 January 2003. The candidate graduated with 52% marks and completed a postgraduate degree with 61% marks. The candidate has been working for 5 years since graduation. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0047",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0043",
+"seq": 4,
+"stem": "<p>Gauri Kulkarni was born on 20 September 1996. The candidate graduated with 48% marks and completed a postgraduate degree with 61% marks. The candidate has been working for 5 years since graduation. The candidate scored 45% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0048",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0043",
+"seq": 5,
+"stem": "<p>Farhan Desai was born on 4 July 2005. The candidate graduated with 67% marks. The candidate has been working for 3 years since graduation. The candidate scored 45% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0050",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0049",
+"seq": 1,
+"stem": "<p>Meera Mehta was born on 15 August 1999. The candidate graduated with 53% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 5 years since graduation. The candidate scored 50% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0051",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0049",
+"seq": 2,
+"stem": "<p>Gauri Desai was born on 7 October 1999. The candidate graduated with 60% marks. The candidate has been working for 3 years since graduation. The candidate scored 70% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0052",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0049",
+"seq": 3,
+"stem": "<p>Uday Shah was born on 13 September 2003. The candidate graduated with 60% marks. The candidate has been working for 1.5 years since graduation. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0053",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0049",
+"seq": 4,
+"stem": "<p>Tanvi Naik was born on 28 March 2000. The candidate graduated with 60% marks. The candidate has been working for one year since graduation. The candidate scored 70% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0054",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0049",
+"seq": 5,
+"stem": "<p>Kavya Naik was born on 24 February 2000. The candidate graduated with 72% marks. The candidate has been working for 2 years since graduation. The candidate scored 65% in the selection test. The candidate scored 35% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0056",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0055",
+"seq": 1,
+"stem": "<p>Bhavin Pawar was born on 19 August 2003. The candidate graduated with 67% marks and completed a postgraduate degree with 65% marks. The candidate has been working for one year since graduation. The candidate scored 70% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0057",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0055",
+"seq": 2,
+"stem": "<p>Isha Naik was born on 24 January 1999. The candidate graduated with 55% marks. The candidate has been working for 5 years since graduation. The candidate scored 70% in the selection test. The candidate scored 45% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0058",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0055",
+"seq": 3,
+"stem": "<p>Asha Rao was born on 24 September 2003. The candidate graduated with 67% marks. The candidate has been working for 3 years since graduation. The candidate scored 70% in the selection test.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0059",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0055",
+"seq": 4,
+"stem": "<p>Divya Pawar was born on 3 June 1997. The candidate graduated with 48% marks and completed a postgraduate degree with 61% marks. The candidate has been working for 3 years since graduation. The candidate scored 50% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0060",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0055",
+"seq": 5,
+"stem": "<p>Nikhil Desai was born on 20 December 1999. The candidate graduated with 55% marks. The candidate has been working for 2 years since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0062",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0061",
+"seq": 1,
+"stem": "<p>Pooja Naik was born on 7 September 1995. The candidate graduated with 55% marks. The candidate has been working for 3 years since graduation. The candidate scored 45% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0063",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0061",
+"seq": 2,
+"stem": "<p>Tanvi Shah was born on 6 September 1998. The candidate graduated with 52% marks and completed a postgraduate degree with 65% marks. The candidate has been working for 2 years since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0064",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0061",
+"seq": 3,
+"stem": "<p>Sameer Shah was born on 28 August 1996. The candidate graduated with 55% marks. The candidate has been working for one year since graduation. The candidate scored 60% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0065",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0061",
+"seq": 4,
+"stem": "<p>Jatin Pawar was born on 26 February 1999. The candidate graduated with 67% marks and completed a postgraduate degree with 65% marks. The candidate has been working for 2 years since graduation. The candidate scored 60% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0066",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0061",
+"seq": 5,
+"stem": "<p>Bhavin Joshi was born on 12 January 1997. The candidate graduated with 67% marks and completed a postgraduate degree with 58% marks. The candidate scored 53% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0068",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0067",
+"seq": 1,
+"stem": "<p>Divya Naik was born on 5 May 1993. The candidate graduated with 64% marks. The candidate has been working for 1.5 years since graduation. The candidate scored 65% in the selection test.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0069",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0067",
+"seq": 2,
+"stem": "<p>Kavya Pawar was born on 22 September 1999. The candidate graduated with 64% marks. The candidate has been working for 6 years since graduation. The candidate scored 58% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0070",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0067",
+"seq": 3,
+"stem": "<p>Isha Joshi was born on 24 April 1996. The candidate graduated with 57% marks and completed a postgraduate degree with 70% marks. The candidate has been working for 6 years since graduation. The candidate scored 70% in the selection test.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0071",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0067",
+"seq": 4,
+"stem": "<p>Bhavin Shah was born on 10 January 1997. The candidate graduated with 60% marks. The candidate has been working for one year since graduation. The candidate scored 70% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0072",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0067",
+"seq": 5,
+"stem": "<p>Kavya Kulkarni was born on 12 December 2002. The candidate graduated with 57% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 6 years since graduation. The candidate scored 50% in the selection test. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0074",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0073",
+"seq": 1,
+"stem": "<p>Kavya Rao was born on 27 March 2002. The candidate graduated with 72% marks. The candidate has been working for one year since graduation. The candidate scored 60% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0075",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0073",
+"seq": 2,
+"stem": "<p>Esha Rao was born on 2 February 2003. The candidate graduated with 60% marks and completed a postgraduate degree with 63% marks. The candidate has been working for 1.5 years since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0076",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0073",
+"seq": 3,
+"stem": "<p>Chirag Shah was born on 26 November 1996. The candidate graduated with 64% marks. The candidate has been working for 2 years since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0077",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0073",
+"seq": 4,
+"stem": "<p>Kavya Kulkarni was born on 14 August 1996. The candidate graduated with 57% marks. The candidate has been working for 1.5 years since graduation. The candidate scored 50% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0078",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0073",
+"seq": 5,
+"stem": "<p>Isha Shah was born on 5 December 1998. The candidate graduated with 53% marks and completed a postgraduate degree with 70% marks. The candidate has been working for 2 years since graduation. The candidate scored 70% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0080",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0079",
+"seq": 1,
+"stem": "<p>Gauri Patil was born on 16 August 2001. The candidate graduated with 64% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 6 years since graduation. The candidate scored 50% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 0,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0081",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0079",
+"seq": 2,
+"stem": "<p>Farhan Shah was born on 10 October 2001. The candidate graduated with 60% marks. The candidate scored 58% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 4,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0082",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0079",
+"seq": 3,
+"stem": "<p>Yash Desai was born on 20 October 1996. The candidate graduated with 60% marks. The candidate has been working for 1.5 years since graduation. The candidate scored 65% in the selection test. The candidate scored 50% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 3,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0083",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0079",
+"seq": 4,
+"stem": "<p>Divya Mehta was born on 1 November 1997. The candidate graduated with 72% marks and completed a postgraduate degree with 66% marks. The candidate has been working for 3 years since graduation. The candidate scored 45% in the selection test. The candidate scored 35% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 1,
+"difficulty": 3,
+"source": "claude"
+},
+{
+"id": "lr-sel-0084",
+"section": "LR",
+"chapter": "lr-sel",
+"passage_id": "p-lr-sel-0079",
+"seq": 5,
+"stem": "<p>Varun Rao was born on 24 May 2003. The candidate graduated with 57% marks and completed a postgraduate degree with 70% marks. The candidate has been working for 3 years since graduation. The candidate scored 65% in the selection test. The candidate scored 40% in the interview.</p>",
+"options": [
+"The candidate is to be selected",
+"The candidate is not to be selected",
+"The case is to be referred to the General Manager",
+"The case is to be referred to the Director",
+"The data provided are not adequate to take a decision"
+],
+"answer": 2,
+"difficulty": 3,
+"source": "claude"
+}
+]
+}
