@@ -124,6 +124,9 @@ def near_numbers(rng, x, n=4, spread=None, integer=True, positive=True):
             v = round(v, 2)
         if v == x or (positive and v <= 0):
             continue
+        gap = spread / 6
+        if not integer and (abs(v - x) < gap or any(abs(v - o) < gap for o in out)):
+            continue
         out.add(v)
     k = 1
     while len(out) < n:
