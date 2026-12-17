@@ -6,9 +6,13 @@ import { testResult } from "@/lib/tests";
 // Read-only export of finished tests, for Claude to analyse results and update the companion page.
 // Needs EXPORT_TOKEN set in Vercel, sent as "Authorization: Bearer <token>". Answers to questions are never included.
 export async function GET(req: Request) {
-  const want = process.env.EXPORT_TOKEN || "";
-  const got = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
-  if (!want || got.length !== want.length || !timingSafeEqual(Buffer.from(got), Buffer.from(want))) {
+  // Trim both sides: a stray space or newline from copy-paste is the most common mismatch.
+  const want = (process.env.EXPORT_TOKEN || "").trim();
+  if (!want) {
+    return NextResponse.json({ error: "EXPORT_TOKEN is not set on the server. Add it in Vercel and redeploy." }, { status: 503 });
+  }
+  const got = (req.headers.get("authorization") || "").trim().replace(/^Bearer\s+/i, "").trim();
+  if (got.length !== want.length || !timingSafeEqual(Buffer.from(got), Buffer.from(want))) {
     return NextResponse.json({ error: "Not allowed" }, { status: 401 });
   }
   const since = new URL(req.url).searchParams.get("since");
