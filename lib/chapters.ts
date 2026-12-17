@@ -1,0 +1,141 @@
+// Chapter ids match the CET 2027 prep companion page, so results can flow into it.
+export type Section = "LR" | "AR" | "QA" | "VA";
+
+export const SECTIONS: { code: Section; name: string; count: number }[] = [
+  { code: "LR", name: "Logical Reasoning", count: 60 },
+  { code: "AR", name: "Abstract Reasoning", count: 10 },
+  { code: "QA", name: "Quantitative Aptitude", count: 40 },
+  { code: "VA", name: "Verbal Ability / Reading Comprehension", count: 40 },
+];
+export const SECTION_NAME: Record<Section, string> = Object.fromEntries(
+  SECTIONS.map((s) => [s.code, s.name]),
+) as Record<Section, string>;
+
+// Full exam: 150 questions in 120 minutes, so 48 seconds a question.
+export const FULL_DURATION_SEC = 120 * 60;
+export const SEC_PER_Q = FULL_DURATION_SEC / 150;
+
+export const CHAPTERS: [id: string, section: Section, name: string][] = [
+  ["qa-calc", "QA", "Calculation techniques"],
+  ["qa-pct", "QA", "Percentages"],
+  ["qa-pl", "QA", "Profit and loss"],
+  ["qa-sici", "QA", "Simple and compound interest"],
+  ["qa-avg", "QA", "Averages"],
+  ["qa-rp", "QA", "Ratio and proportion"],
+  ["qa-part", "QA", "Partnerships"],
+  ["qa-mix", "QA", "Mixtures and alligation"],
+  ["qa-var", "QA", "Variation"],
+  ["qa-tw", "QA", "Time and work"],
+  ["qa-tsd", "QA", "Time and distance"],
+  ["qa-lin", "QA", "Linear equations"],
+  ["qa-age", "QA", "Problems on ages"],
+  ["qa-num", "QA", "Numbers"],
+  ["qa-cc", "QA", "Clocks and calendars"],
+  ["qa-alg", "QA", "Algebraic formulae and operations"],
+  ["qa-quad", "QA", "Quadratic and higher order equations"],
+  ["qa-geo", "QA", "Basics of geometry"],
+  ["qa-area", "QA", "Area and perimeter"],
+  ["qa-vol", "QA", "Surface area and volume"],
+  ["qa-prog", "QA", "Progressions and series"],
+  ["qa-pnc", "QA", "Permutations and combinations"],
+  ["qa-prob", "QA", "Probability"],
+  ["qa-stock", "QA", "Stocks and shares"],
+  ["qa-qc", "QA", "Quantitative comparison"],
+  ["qa-tab", "QA", "Tables"],
+  ["qa-bar", "QA", "Bar graphs"],
+  ["qa-line", "QA", "Line graphs"],
+  ["qa-pie", "QA", "Pie charts"],
+  ["qa-ds", "QA", "Data sufficiency"],
+  ["qa-case", "QA", "Caselets"],
+  ["qa-mg", "QA", "Multiple graphs"],
+  ["lr-ser", "LR", "Series"],
+  ["lr-odd", "LR", "Odd man out"],
+  ["lr-code", "LR", "Coding and decoding"],
+  ["lr-cop", "LR", "Coded operations"],
+  ["lr-ineq", "LR", "Logical inequalities"],
+  ["lr-circ", "LR", "Circular arrangements"],
+  ["lr-lin", "LR", "Linear arrangements"],
+  ["lr-blood", "LR", "Relationships (blood relations)"],
+  ["lr-dir", "LR", "Directions"],
+  ["lr-puz", "LR", "Logical puzzles"],
+  ["lr-syl", "LR", "Syllogisms"],
+  ["lr-sc", "LR", "Statements and conclusions"],
+  ["lr-sa", "LR", "Statements and assumptions"],
+  ["lr-coa", "LR", "Course of action"],
+  ["lr-ce", "LR", "Cause and effect"],
+  ["lr-rank", "LR", "Ranks and ordering"],
+  ["lr-rect", "LR", "Rectangular and square arrangements"],
+  ["lr-ana", "LR", "Analogies"],
+  ["lr-cplx", "LR", "Complex arrangements"],
+  ["lr-word", "LR", "Word puzzles"],
+  ["lr-io", "LR", "Sequential output tracing (input-output)"],
+  ["lr-venn", "LR", "Venn diagrams"],
+  ["lr-sel", "LR", "Selection criteria"],
+  ["lr-arg", "LR", "Strong and weak arguments"],
+  ["lr-ar", "LR", "Assertions and reasons"],
+  ["lr-cr", "LR", "Critical reasoning"],
+  ["lr-ptf", "LR", "Probably true or false"],
+  ["ar-ser", "AR", "Figure series"],
+  ["ar-odd", "AR", "Odd figure out"],
+  ["ar-ana", "AR", "Figure analogies"],
+  ["ar-mir", "AR", "Mirror, water images and paper folding"],
+  ["va-gram", "VA", "Grammar: basics and applications"],
+  ["va-voc", "VA", "Vocabulary"],
+  ["va-fib", "VA", "Fill in the blanks"],
+  ["va-pj", "VA", "Jumbled sentences"],
+  ["va-cloze", "VA", "Cloze passages"],
+  ["va-pc", "VA", "Paragraph completion"],
+  ["va-rc", "VA", "Reading comprehension"],
+];
+export const CHAPTER_NAME: Record<string, string> = Object.fromEntries(CHAPTERS.map((c) => [c[0], c[2]]));
+export const CHAPTER_SECTION: Record<string, Section> = Object.fromEntries(CHAPTERS.map((c) => [c[0], c[1]]));
+
+// How a full mock is put together. Numbers are target counts per chapter group;
+// the builder fills any shortfall from the rest of the section, then trims to the exact section size.
+// Groups marked "sets" are drawn as whole passages (an RC passage, a seating set, a DI chart).
+export type Slot = { chapters: string[]; count: number; sets?: boolean };
+export const BLUEPRINT: Record<Section, Slot[]> = {
+  LR: [
+    { chapters: ["lr-lin", "lr-circ", "lr-rect", "lr-puz", "lr-cplx", "lr-sel"], count: 18, sets: true },
+    { chapters: ["lr-syl"], count: 5 },
+    { chapters: ["lr-ineq"], count: 4 },
+    { chapters: ["lr-code", "lr-cop"], count: 4 },
+    { chapters: ["lr-blood"], count: 3 },
+    { chapters: ["lr-dir"], count: 3 },
+    { chapters: ["lr-rank"], count: 2 },
+    { chapters: ["lr-ser"], count: 3 },
+    { chapters: ["lr-ana", "lr-odd", "lr-word"], count: 3 },
+    { chapters: ["lr-io"], count: 2 },
+    { chapters: ["lr-venn"], count: 1 },
+    { chapters: ["lr-sc", "lr-sa", "lr-coa", "lr-ce"], count: 6 },
+    { chapters: ["lr-arg", "lr-ar", "lr-ptf"], count: 3 },
+    { chapters: ["lr-cr"], count: 3 },
+  ],
+  AR: [
+    { chapters: ["ar-ser"], count: 3 },
+    { chapters: ["ar-odd"], count: 3 },
+    { chapters: ["ar-ana"], count: 2 },
+    { chapters: ["ar-mir"], count: 2 },
+  ],
+  QA: [
+    { chapters: ["qa-tab", "qa-bar", "qa-line", "qa-pie", "qa-case", "qa-mg"], count: 12, sets: true },
+    { chapters: ["qa-pct", "qa-pl", "qa-sici", "qa-stock"], count: 5 },
+    { chapters: ["qa-avg", "qa-rp", "qa-part", "qa-mix", "qa-var", "qa-age"], count: 5 },
+    { chapters: ["qa-tw", "qa-tsd"], count: 4 },
+    { chapters: ["qa-num", "qa-calc", "qa-cc"], count: 3 },
+    { chapters: ["qa-lin", "qa-quad", "qa-alg", "qa-prog"], count: 3 },
+    { chapters: ["qa-geo", "qa-area", "qa-vol"], count: 2 },
+    { chapters: ["qa-pnc", "qa-prob"], count: 2 },
+    { chapters: ["qa-ds"], count: 2 },
+    { chapters: ["qa-qc"], count: 2 },
+  ],
+  VA: [
+    { chapters: ["va-rc"], count: 12, sets: true },
+    { chapters: ["va-cloze"], count: 5, sets: true },
+    { chapters: ["va-gram"], count: 7 },
+    { chapters: ["va-voc"], count: 6 },
+    { chapters: ["va-fib"], count: 4 },
+    { chapters: ["va-pj"], count: 3 },
+    { chapters: ["va-pc"], count: 3 },
+  ],
+};
