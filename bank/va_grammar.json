@@ -17,7 +17,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0002",
@@ -35,7 +36,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0003",
@@ -53,7 +55,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0004",
@@ -71,7 +74,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0005",
@@ -89,7 +93,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0006",
@@ -107,7 +112,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0007",
@@ -125,7 +131,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0008",
@@ -143,7 +150,8 @@
 ],
 "answer": 3,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0009",
@@ -161,7 +169,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0010",
@@ -179,7 +188,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0011",
@@ -197,7 +207,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0012",
@@ -215,7 +226,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0013",
@@ -233,7 +245,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0014",
@@ -251,7 +264,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0015",
@@ -269,7 +283,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0016",
@@ -287,7 +302,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0017",
@@ -305,7 +321,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0018",
@@ -323,7 +340,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0019",
@@ -341,7 +359,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0020",
@@ -359,7 +378,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0021",
@@ -377,7 +397,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0022",
@@ -395,7 +416,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0023",
@@ -413,7 +435,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0024",
@@ -431,7 +454,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0025",
@@ -449,7 +473,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0026",
@@ -467,7 +492,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0027",
@@ -485,7 +511,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0028",
@@ -503,7 +530,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0029",
@@ -521,7 +549,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0030",
@@ -539,7 +568,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0031",
@@ -557,7 +587,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0032",
@@ -575,7 +606,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0033",
@@ -593,7 +625,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0034",
@@ -611,7 +644,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0035",
@@ -629,7 +663,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0036",
@@ -647,7 +682,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0037",
@@ -665,7 +701,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0038",
@@ -683,7 +720,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0039",
@@ -701,7 +739,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0040",
@@ -719,7 +758,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0041",
@@ -737,7 +777,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0042",
@@ -755,7 +796,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0043",
@@ -773,7 +815,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0044",
@@ -791,7 +834,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0045",
@@ -809,7 +853,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0046",
@@ -827,7 +872,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0047",
@@ -845,7 +891,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0048",
@@ -863,7 +910,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0049",
@@ -881,7 +929,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0050",
@@ -899,7 +948,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0051",
@@ -917,7 +967,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0052",
@@ -935,7 +986,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0053",
@@ -953,7 +1005,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0054",
@@ -971,7 +1024,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0055",
@@ -989,7 +1043,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0056",
@@ -1007,7 +1062,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0057",
@@ -1025,7 +1081,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0058",
@@ -1043,7 +1100,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0059",
@@ -1061,7 +1119,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0060",
@@ -1079,7 +1138,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0061",
@@ -1097,7 +1157,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0062",
@@ -1115,7 +1176,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0063",
@@ -1133,7 +1195,8 @@
 ],
 "answer": 3,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0064",
@@ -1151,7 +1214,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0065",
@@ -1169,7 +1233,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0066",
@@ -1187,7 +1252,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0067",
@@ -1205,7 +1271,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0068",
@@ -1223,7 +1290,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0069",
@@ -1241,7 +1309,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0070",
@@ -1259,7 +1328,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0071",
@@ -1277,7 +1347,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0072",
@@ -1295,7 +1366,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0073",
@@ -1313,7 +1385,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0074",
@@ -1331,7 +1404,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0075",
@@ -1349,7 +1423,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0076",
@@ -1367,7 +1442,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0077",
@@ -1385,7 +1461,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0078",
@@ -1403,7 +1480,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0079",
@@ -1421,7 +1499,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0080",
@@ -1439,7 +1518,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0081",
@@ -1457,7 +1537,8 @@
 ],
 "answer": 3,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0082",
@@ -1475,7 +1556,8 @@
 ],
 "answer": 3,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0083",
@@ -1493,7 +1575,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0084",
@@ -1511,7 +1594,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0085",
@@ -1529,7 +1613,8 @@
 ],
 "answer": 3,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0086",
@@ -1547,7 +1632,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0087",
@@ -1565,7 +1651,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0088",
@@ -1583,7 +1670,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0089",
@@ -1601,7 +1689,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0090",
@@ -1619,7 +1708,8 @@
 ],
 "answer": 1,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0091",
@@ -1637,7 +1727,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0092",
@@ -1655,7 +1746,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0093",
@@ -1673,7 +1765,8 @@
 ],
 "answer": 3,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0094",
@@ -1691,7 +1784,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0095",
@@ -1709,7 +1803,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0096",
@@ -1727,7 +1822,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0097",
@@ -1745,7 +1841,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0098",
@@ -1763,7 +1860,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0099",
@@ -1781,7 +1879,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0100",
@@ -1799,7 +1898,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0101",
@@ -1817,7 +1917,8 @@
 ],
 "answer": 3,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0102",
@@ -1835,7 +1936,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0103",
@@ -1853,7 +1955,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0104",
@@ -1871,7 +1974,8 @@
 ],
 "answer": 4,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0105",
@@ -1889,7 +1993,8 @@
 ],
 "answer": 2,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0106",
@@ -1907,7 +2012,8 @@
 ],
 "answer": 3,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 },
 {
 "id": "va-gram-0107",
@@ -1925,7 +2031,8 @@
 ],
 "answer": 0,
 "difficulty": 2,
-"source": "claude"
+"source": "claude",
+"active": true
 }
 ]
 }

@@ -85,6 +85,7 @@ class Bank:
             "answer": answer,
             "difficulty": difficulty,
             "source": "claude",
+            "active": True,
         }
         self.questions.append(q)
         return q

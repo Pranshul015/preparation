@@ -15,19 +15,22 @@ SHAPES = {
     "flag": [(-0.6, -1), (0.8, -0.55), (-0.3, -0.1), (-0.3, 1), (-0.6, 1)],
     "star": [(math.cos(math.radians(-90 + 36 * k)) * (1 if k % 2 == 0 else 0.45), math.sin(math.radians(-90 + 36 * k)) * (1 if k % 2 == 0 else 0.45)) for k in range(10)],
     "plus": [(-0.3, -1), (0.3, -1), (0.3, -0.3), (1, -0.3), (1, 0.3), (0.3, 0.3), (0.3, 1), (-0.3, 1), (-0.3, 0.3), (-1, 0.3), (-1, -0.3), (-0.3, -0.3)],
+    "hex": [(math.cos(math.radians(60 * k)), math.sin(math.radians(60 * k))) for k in range(6)],
     "pent": [(math.cos(math.radians(-90 + 72 * k)), math.sin(math.radians(-90 + 72 * k))) for k in range(5)],
     "circ": None,
     "dot": None,
 }
+OLD_KEYS = [k for k in SHAPES if k != "hex"]  # shapes the first batch drew from (keeps its ids stable)
 ASYM = ["arrow", "ell", "flag", "tri"]
 
 
 class El:
-    def __init__(self, shape, pos, size=11, rot=0, fill=False):
-        self.shape, self.pos, self.size, self.rot, self.fill = shape, pos, size, rot, fill
+    def __init__(self, shape, pos, size=11, rot=0, fill=False, own=(1, 0, 0, 1)):
+        # own: a 2x2 transform of the shape about its own centre (e.g. a reflection), applied before rotation.
+        self.shape, self.pos, self.size, self.rot, self.fill, self.own = shape, pos, size, rot, fill, own
 
     def copy(self, **kw):
-        e = El(self.shape, self.pos, self.size, self.rot, self.fill)
+        e = El(self.shape, self.pos, self.size, self.rot, self.fill, self.own)
         for k, v in kw.items():
             setattr(e, k, v)
         return e
@@ -43,7 +46,9 @@ class El:
             return out[:1], r
         th = math.radians(self.rot)
         out = []
+        oa, ob, oc, od = self.own
         for x, y in SHAPES[self.shape]:
+            x, y = oa * x + ob * y, oc * x + od * y
             xr, yr = x * math.cos(th) - y * math.sin(th), x * math.sin(th) + y * math.cos(th)
             X, Y = x0 + xr * self.size, y0 + yr * self.size
             out.append((a * X + b * Y, c * X + d * Y))
@@ -104,7 +109,7 @@ def random_fig(rng, k=None, asym=True):
     spots = rng.sample(OUTER + [(0, 0)], k)
     els = []
     for i, sp in enumerate(spots):
-        shape = rng.choice(ASYM) if (asym and i == 0) else rng.choice(list(SHAPES))
+        shape = rng.choice(ASYM) if (asym and i == 0) else rng.choice(list(OLD_KEYS))
         els.append(El(shape, sp, size=rng.choice([7, 8]) if shape not in ("dot",) else 4, rot=rng.choice([0, 45, 90, 135, 180, 270]), fill=rng.random() < 0.4))
     return Fig(els)
 
@@ -119,9 +124,9 @@ def figure_series(b, n):
         c0 = rng.choice(corners)
         m1, m2 = rng.sample(mids, 2)
         base = Fig([
-            El(rng.choice(list(SHAPES)), c0, size=7 if True else 7, rot=rng.choice([0, 90]), fill=rng.random() < 0.5),
+            El(rng.choice(list(OLD_KEYS)), c0, size=7 if True else 7, rot=rng.choice([0, 90]), fill=rng.random() < 0.5),
             El(rng.choice(ASYM), m1, size=8, rot=rng.choice([0, 45, 90, 180])),
-            El(rng.choice([s_ for s_ in SHAPES if s_ != "dot"]), m2, size=7, rot=0, fill=rng.random() < 0.5),
+            El(rng.choice([s_ for s_ in OLD_KEYS if s_ != "dot"]), m2, size=7, rot=0, fill=rng.random() < 0.5),
         ])
         if base.els[0].shape == "dot":
             base.els[0].size = 4
@@ -280,6 +285,16 @@ def build(seed=51, scale=1.0):
     odd_figure(b, S(55))
     analogy(b, S(50))
     mirror(b, S(50))
+    # Dec 17: khushi found the first batch too easy. It is kept (ids stay stable) but switched off,
+    # and replaced by harder questions with several rules at once and near-miss options.
+    for q in b.questions:
+        q["active"] = False
+    import ar_hard
+    ar_hard.series_hard(b, S(140))
+    ar_hard.matrix(b, S(80))
+    ar_hard.analogy_hard(b, S(100))
+    ar_hard.odd_hard(b, S(100))
+    ar_hard.mirror_hard(b, S(100))
     b.save()
 
 
